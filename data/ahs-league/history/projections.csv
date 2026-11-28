@@ -2486,3 +2486,65 @@ date,scoring_period,matchup_period,team_id,fantasy_team,player_id,player,injury_
 2026-11-27,39,6,14,T's Top Team,5254165,Keaton Wagler,ACTIVE,25.0,25.0,True
 2026-11-27,39,6,14,T's Top Team,4395625,RJ Barrett,OUT,33.68,0.0,True
 2026-11-27,39,6,14,T's Top Team,6440,Tobias Harris,OUT,28.55,0.0,True
+2026-11-28,40,6,1,Brunson’s Burners,4432639,Jabari Smith Jr.,ACTIVE,29.77,29.77,True
+2026-11-28,40,6,1,Brunson’s Burners,5105623,Kel'el Ware,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,1,Brunson’s Burners,5174983,Aday Mara,OUT,31.36,0.0,True
+2026-11-28,40,6,1,Brunson’s Burners,3135045,Grayson Allen,OUT,27.79,0.0,True
+2026-11-28,40,6,2,"Old Heads, Young Blood",4066320,Desmond Bane,ACTIVE,36.35,36.35,True
+2026-11-28,40,6,2,"Old Heads, Young Blood",3202,Kevin Durant,ACTIVE,36.06,36.06,True
+2026-11-28,40,6,2,"Old Heads, Young Blood",2991230,Fred VanVleet,ACTIVE,32.09,32.09,True
+2026-11-28,40,6,2,"Old Heads, Young Blood",3133628,Myles Turner,ACTIVE,28.58,28.58,True
+2026-11-28,40,6,2,"Old Heads, Young Blood",1966,LeBron James,OUT,41.15,0.0,True
+2026-11-28,40,6,2,"Old Heads, Young Blood",2595516,Norman Powell,OUT,30.1,0.0,True
+2026-11-28,40,6,3,Lil Dicky Ball,3149673,Pascal Siakam,ACTIVE,36.52,36.52,True
+2026-11-28,40,6,3,Lil Dicky Ball,4712849,Anthony Black,DAY_TO_DAY,33.11,33.11,True
+2026-11-28,40,6,3,Lil Dicky Ball,4278067,Nic Claxton,ACTIVE,25.56,25.56,True
+2026-11-28,40,6,5,Aspiration Risk,4277905,Trae Young,ACTIVE,35.18,35.18,True
+2026-11-28,40,6,5,Aspiration Risk,5142718,AJ Dybantsa,ACTIVE,29.98,29.98,True
+2026-11-28,40,6,5,Aspiration Risk,4433249,Moussa Diabate,ACTIVE,29.27,29.27,True
+2026-11-28,40,6,5,Aspiration Risk,4432165,Jalen Suggs,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,5,Aspiration Risk,4432573,Paolo Banchero,OUT,40.3,0.0,True
+2026-11-28,40,6,6,lee lee,4593803,Jalen Williams,OUT,33.41,0.0,True
+2026-11-28,40,6,6,lee lee,4592829,Quenton Jackson,OUT,25.0,0.0,True
+2026-11-28,40,6,7,Victor Krum,5124612,VJ Edgecombe,ACTIVE,36.03,36.03,True
+2026-11-28,40,6,7,Victor Krum,4871145,Josh Giddey,DAY_TO_DAY,35.89,35.89,True
+2026-11-28,40,6,7,Victor Krum,4277847,Wendell Carter Jr.,ACTIVE,27.52,27.52,True
+2026-11-28,40,6,7,Victor Krum,5095151,Caleb Wilson,OUT,31.77,0.0,True
+2026-11-28,40,6,7,Victor Krum,3059318,Joel Embiid,OUT,37.02,0.0,True
+2026-11-28,40,6,8,Jared Dubley,5174563,Kyshawn George,ACTIVE,35.4,35.4,True
+2026-11-28,40,6,8,Jared Dubley,4278104,Michael Porter Jr.,ACTIVE,30.82,30.82,True
+2026-11-28,40,6,8,Jared Dubley,5160992,Alex Sarr,ACTIVE,29.07,29.07,True
+2026-11-28,40,6,8,Jared Dubley,4711294,Matas Buzelis,ACTIVE,28.1,28.1,True
+2026-11-28,40,6,8,Jared Dubley,4395651,Coby White,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,8,Jared Dubley,3133626,Kenrich Williams,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,8,Jared Dubley,4432848,Jaime Jaquez Jr.,OUT,25.0,0.0,True
+2026-11-28,40,6,10,acuffing season,3064514,Julius Randle,ACTIVE,34.52,34.52,True
+2026-11-28,40,6,10,acuffing season,4397189,Jalen Smith,DAY_TO_DAY,32.32,32.32,True
+2026-11-28,40,6,10,acuffing season,4395712,Andrew Nembhard,ACTIVE,30.35,30.35,True
+2026-11-28,40,6,10,acuffing season,4395626,Tre Jones,ACTIVE,26.04,26.04,True
+2026-11-28,40,6,10,acuffing season,5175643,Egor Demin,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,10,acuffing season,4396993,Tyrese Haliburton,OUT,49.79,0.0,True
+2026-11-28,40,6,10,acuffing season,3917376,Jaylen Brown,OUT,37.84,0.0,True
+2026-11-28,40,6,10,acuffing season,4397140,Kevin Porter Jr.,OUT,37.59,0.0,True
+2026-11-28,40,6,11,the emergency room,6583,Anthony Davis,ACTIVE,48.76,48.76,True
+2026-11-28,40,6,11,the emergency room,4684740,Amen Thompson,ACTIVE,34.63,34.63,True
+2026-11-28,40,6,11,the emergency room,4432194,Day'Ron Sharpe,ACTIVE,31.34,31.34,True
+2026-11-28,40,6,11,the emergency room,3133603,Kelly Oubre Jr.,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,11,the emergency room,5061575,Kon Knueppel,OUT,27.94,0.0,True
+2026-11-28,40,6,11,the emergency room,4395725,Tyler Herro,OUT,35.74,0.0,True
+2026-11-28,40,6,12,Only Franz,4566434,Franz Wagner,ACTIVE,46.94,46.94,True
+2026-11-28,40,6,12,Only Franz,4222252,Isaiah Hartenstein,ACTIVE,31.19,31.19,True
+2026-11-28,40,6,12,Only Franz,4433287,Brandon Miller,ACTIVE,29.12,29.12,True
+2026-11-28,40,6,12,Only Franz,4900671,Ajay Mitchell,ACTIVE,28.1,28.1,True
+2026-11-28,40,6,12,Only Franz,4017837,Ivica Zubac,ACTIVE,26.16,26.16,True
+2026-11-28,40,6,12,Only Franz,5082206,Brayden Burries,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,13,BLACK FLAGG,4431678,Tyrese Maxey,ACTIVE,42.59,42.59,True
+2026-11-28,40,6,13,BLACK FLAGG,4683778,Jared McCain,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,13,BLACK FLAGG,5107173,Danny Wolf,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,13,BLACK FLAGG,2990984,Buddy Hield,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,13,BLACK FLAGG,4433255,Chet Holmgren,OUT,36.62,0.0,True
+2026-11-28,40,6,14,T's Top Team,4278073,Shai Gilgeous-Alexander,ACTIVE,51.16,51.16,True
+2026-11-28,40,6,14,T's Top Team,4871144,Alperen Sengun,ACTIVE,46.43,46.43,True
+2026-11-28,40,6,14,T's Top Team,4396971,Naz Reid,ACTIVE,30.06,30.06,True
+2026-11-28,40,6,14,T's Top Team,4711272,Reed Sheppard,ACTIVE,25.0,25.0,True
+2026-11-28,40,6,14,T's Top Team,4278355,Obi Toppin,ACTIVE,25.0,25.0,True
