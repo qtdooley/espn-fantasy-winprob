@@ -3,9 +3,10 @@ name: Daily ESPN pull
 on:
   schedule:
     # GitHub's scheduler is best-effort: runs can start late or be skipped under load.
-    # The second time is a backup; if the first already ran, it re-pulls but won't re-email.
-    - cron: "17 12 * * *"   # 12:17 UTC = 5:17am PDT / 4:17am PST
-    - cron: "43 14 * * *"   # 14:43 UTC = 7:43am PDT / 6:43am PST (backup)
+    # Every 30 min, 1:07am-7:37am PST (2:07am-8:37am PDT). Before ESPN rolls over to the new
+    # day, runs just pull and wait. The first run after the rollover sends the email; later
+    # scheduled runs see today's data and exit within seconds.
+    - cron: "7,37 9-15 * * *"
   workflow_dispatch:         # adds a "Run workflow" button for manual runs
     inputs:
       email:
@@ -62,6 +63,11 @@ jobs:
           PRIOR_GAMES: ${{ vars.PRIOR_GAMES }}
           MATCHUP_END: ${{ vars.MATCHUP_END }}
           MAX_PER_DAY: ${{ vars.MAX_PER_DAY }}
+          STREAM_DROP_PPG_MAX: ${{ vars.STREAM_DROP_PPG_MAX }}
+          STREAM_ADD_PPG_MIN: ${{ vars.STREAM_ADD_PPG_MIN }}
+          STREAM_MIN_GAIN: ${{ vars.STREAM_MIN_GAIN }}
+          STREAM_MAX: ${{ vars.STREAM_MAX }}
+          STREAM_FA_POOL: ${{ vars.STREAM_FA_POOL }}
         run: python run_all.py
 
       - name: Commit data
