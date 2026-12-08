@@ -16,6 +16,8 @@ from pathlib import Path
 
 import pandas as pd
 
+import streaming
+
 HOME, AWAY = "#2a78d6", "#eb6834"            # light-mode series 1 / 2
 HOME_DK, AWAY_DK = "#3987e5", "#d95926"      # dark-mode steps of the same hues
 
@@ -392,7 +394,7 @@ def send_league_emails(leagues, data_dir: Path, today: date, mode: str = "auto",
                 status.append(f"email {slug}: waiting, ESPN still on {meta['espn_day']}")
                 continue
             link = (f'<p><a href="{_e(site_url)}">Open the live page →</a></p>' if site_url else "")
-            body = league_section(meta, wp, hist, slug, email=True) + link + _footer(meta)
+            body = league_section(meta, wp, hist, slug, email=True) + streaming.email_html(d) + link + _footer(meta)
             msg = EmailMessage()
             msg["Subject"] = f"{meta['league_name']}: win odds, {today:%a %b %-d}"
             msg["From"] = user
@@ -400,7 +402,7 @@ def send_league_emails(leagues, data_dir: Path, today: date, mode: str = "auto",
             msg["Bcc"] = ", ".join(to)
             lines = [f"{r.home_team} {float(r.home_win_prob):.0%} – {r.away_team} {float(r.away_win_prob):.0%}"
                      for r in wp.itertuples()]
-            msg.set_content("\n".join(lines) + (f"\n\n{site_url}" if site_url else ""))
+            msg.set_content("\n".join(lines) + "\n\n" + streaming.email_text(d) + (f"\n\n{site_url}" if site_url else ""))
             msg.add_alternative(page(msg["Subject"], body, email=True), subtype="html")
             s.send_message(msg)
             stamp.write_text(str(today))

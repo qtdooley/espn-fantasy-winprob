@@ -25,6 +25,8 @@ from pathlib import Path
 import pandas as pd
 from espn_api.basketball import League
 
+import streaming
+
 from model import (availability, matchup_remaining_periods, model_fppg, period_date_anchor,
                    prior_fppg, team_expected_remaining, win_probability)
 
@@ -181,6 +183,9 @@ def main(league_id=None, out_dir=None, espn_s2=None, swid=None, label=None):
                      ["scoring_period", "team_id", "player_id"], keep="first")
     pd.DataFrame(sched_rows).sort_values(["game_datetime", "player"]).to_csv(
         OUT / "schedule.csv", index=False)
+
+    # ---------- Streaming digest: drop/add suggestions for your team (shown in the email) ----------
+    streaming.run(league, OUT, swid or SWID, YEAR, remaining_periods, now, MAX_PER_DAY)
 
     # ---------- Yesterday's points, credited to whoever rostered the player that day ----------
     yday = cur_period - 1
