@@ -3394,3 +3394,52 @@ date,scoring_period,matchup_period,team_id,fantasy_team,player_id,player,injury_
 2026-12-06,48,7,12,My Sweet Glorious King,4900671,Ajay Mitchell,ACTIVE,28.94,28.94,True
 2026-12-06,48,7,12,My Sweet Glorious King,4873138,Ace Bailey,ACTIVE,28.37,28.37,True
 2026-12-06,48,7,12,My Sweet Glorious King,4277847,Wendell Carter Jr.,ACTIVE,27.63,27.63,True
+2026-12-07,49,8,1,Tyrese's,4396993,Tyrese Haliburton,ACTIVE,45.83,45.83,True
+2026-12-07,49,8,1,Tyrese's,4395628,Zion Williamson,ACTIVE,39.11,39.11,True
+2026-12-07,49,8,1,Tyrese's,4711294,Matas Buzelis,ACTIVE,30.67,30.67,True
+2026-12-07,49,8,1,Tyrese's,4869780,Derik Queen,ACTIVE,25.26,25.26,True
+2026-12-07,49,8,2,Yong,4397189,Jalen Smith,ACTIVE,32.74,32.74,True
+2026-12-07,49,8,2,Yong,5175737,Yaxel Lendeborg,ACTIVE,30.5,30.5,True
+2026-12-07,49,8,2,Yong,4709138,Brandin Podziemski,ACTIVE,28.95,28.95,True
+2026-12-07,49,8,2,Yong,3133603,Kelly Oubre Jr.,ACTIVE,27.82,27.82,True
+2026-12-07,49,8,2,Yong,5093267,Collin Murray-Boyles,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,2,Yong,4997536,Gui Santos,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,2,Yong,5061575,Kon Knueppel,OUT,27.94,0.0,True
+2026-12-07,49,8,2,Yong,2595516,Norman Powell,OUT,35.51,0.0,True
+2026-12-07,49,8,3,Anything Is Possible,5144091,Jeremiah Fears,ACTIVE,31.15,31.15,True
+2026-12-07,49,8,4,Don't Ask,4278053,Davion Mitchell,ACTIVE,38.29,38.29,True
+2026-12-07,49,8,4,Don't Ask,4395626,Tre Jones,ACTIVE,26.79,26.79,True
+2026-12-07,49,8,4,Don't Ask,4871145,Josh Giddey,OUT,36.95,0.0,True
+2026-12-07,49,8,5,you know what to do with that,4278104,Michael Porter Jr.,ACTIVE,32.38,32.38,True
+2026-12-07,49,8,5,you know what to do with that,2530530,T.J. McConnell,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,5,you know what to do with that,4397886,Charles Bassey,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,5,you know what to do with that,4395625,RJ Barrett,OUT,33.99,0.0,True
+2026-12-07,49,8,6,KotaroLivesAlone,4433134,Scottie Barnes,ACTIVE,54.34,54.34,True
+2026-12-07,49,8,6,KotaroLivesAlone,3064514,Julius Randle,ACTIVE,35.8,35.8,True
+2026-12-07,49,8,6,KotaroLivesAlone,4433249,Moussa Diabate,ACTIVE,31.51,31.51,True
+2026-12-07,49,8,7,The Galumphs,4395724,Immanuel Quickley,ACTIVE,35.55,35.55,True
+2026-12-07,49,8,7,The Galumphs,4432194,Day'Ron Sharpe,ACTIVE,34.44,34.44,True
+2026-12-07,49,8,7,The Galumphs,3135045,Grayson Allen,ACTIVE,26.58,26.58,True
+2026-12-07,49,8,7,The Galumphs,2990984,Buddy Hield,ACTIVE,26.2,26.2,True
+2026-12-07,49,8,8,Flashy like Primo,4396971,Naz Reid,ACTIVE,30.2,30.2,True
+2026-12-07,49,8,8,Flashy like Primo,4017837,Ivica Zubac,ACTIVE,27.73,27.73,True
+2026-12-07,49,8,8,Flashy like Primo,4397136,Saddiq Bey,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,8,Flashy like Primo,5095151,Caleb Wilson,OUT,27.63,0.0,True
+2026-12-07,49,8,8,Flashy like Primo,6430,Jimmy Butler III,OUT,38.91,0.0,True
+2026-12-07,49,8,9,MVPKNEE,3975,Stephen Curry,ACTIVE,37.15,37.15,True
+2026-12-07,49,8,9,MVPKNEE,4395651,Coby White,ACTIVE,31.34,31.34,True
+2026-12-07,49,8,9,MVPKNEE,4433287,Brandon Miller,ACTIVE,26.01,26.01,True
+2026-12-07,49,8,9,MVPKNEE,4601025,Pelle Larsson,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,9,MVPKNEE,6450,Kawhi Leonard,OUT,44.44,0.0,True
+2026-12-07,49,8,10,Towns Syndrome,3134908,Jakob Poeltl,ACTIVE,29.47,29.47,True
+2026-12-07,49,8,10,Towns Syndrome,5061589,Yves Missi,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,10,Towns Syndrome,5101761,Mikel Brown Jr.,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,10,Towns Syndrome,6475,Klay Thompson,OUT,26.0,0.0,True
+2026-12-07,49,8,11,The Freak and The Felons,3149673,Pascal Siakam,ACTIVE,38.27,38.27,True
+2026-12-07,49,8,11,The Freak and The Felons,4066436,De'Anthony Melton,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,11,The Freak and The Felons,4576086,Bryce McGowens,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,11,The Freak and The Felons,3032977,Giannis Antetokounmpo,OUT,55.93,0.0,True
+2026-12-07,49,8,12,My Sweet Glorious King,4066261,Bam Adebayo,ACTIVE,41.08,41.08,True
+2026-12-07,49,8,12,My Sweet Glorious King,4397688,Trey Murphy III,ACTIVE,35.8,35.8,True
+2026-12-07,49,8,12,My Sweet Glorious King,4395712,Andrew Nembhard,ACTIVE,27.46,27.46,True
+2026-12-07,49,8,12,My Sweet Glorious King,4437244,Jalen Green,ACTIVE,25.0,25.0,True
