@@ -1,0 +1,7 @@
+run_date,matchup_period,home_team,away_team,home_banked,away_banked,home_exp_remaining,away_exp_remaining,home_exp_games,away_exp_games,home_exp_total,away_exp_total,z,home_win_prob,away_win_prob,sd_pct,sd_basis,matchup_start,matchup_end
+2026-12-07,8,Lil Dicky Ball,Jared Dubley,154.0,89.0,737.1,798.6,22,23,891.1,887.6,0.013,0.5051,0.4949,0.25,remaining,2026-12-07,2026-12-13
+2026-12-07,8,T's Top Team,lee lee,71.0,0.0,728.8,777.2,22,25,799.8,777.2,0.085,0.5338,0.4662,0.25,remaining,2026-12-07,2026-12-13
+2026-12-07,8,"Old Heads, Young Blood",Brunson’s Burners,60.0,55.0,858.1,691.4,24,21,918.1,746.4,0.623,0.7334,0.2666,0.25,remaining,2026-12-07,2026-12-13
+2026-12-07,8,Aspiration Risk,acuffing season,143.0,176.0,708.7,752.7,24,22,851.7,928.7,-0.298,0.383,0.617,0.25,remaining,2026-12-07,2026-12-13
+2026-12-07,8,Victor Krum,Only Franz,79.0,89.0,734.9,770.8,21,22,813.9,859.8,-0.172,0.4316,0.5684,0.25,remaining,2026-12-07,2026-12-13
+2026-12-07,8,BLACK FLAGG,the emergency room,126.0,82.0,709.3,832.4,22,25,835.3,914.4,-0.289,0.3861,0.6139,0.25,remaining,2026-12-07,2026-12-13

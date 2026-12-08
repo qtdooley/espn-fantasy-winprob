@@ -1,0 +1,48 @@
+date,scoring_period,matchup_period,team_id,fantasy_team,player_id,player,injury_status,fppg_model,proj_points,in_top_n
+2026-12-07,49,8,1,Brunson’s Burners,4395724,Immanuel Quickley,ACTIVE,36.27,36.27,True
+2026-12-07,49,8,1,Brunson’s Burners,3135045,Grayson Allen,ACTIVE,28.45,28.45,True
+2026-12-07,49,8,2,"Old Heads, Young Blood",4395628,Zion Williamson,ACTIVE,40.99,40.99,True
+2026-12-07,49,8,2,"Old Heads, Young Blood",5175737,Yaxel Lendeborg,ACTIVE,31.32,31.32,True
+2026-12-07,49,8,2,"Old Heads, Young Blood",4277956,Jordan Poole,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,2,"Old Heads, Young Blood",2595516,Norman Powell,OUT,35.51,0.0,True
+2026-12-07,49,8,3,Lil Dicky Ball,4066261,Bam Adebayo,ACTIVE,41.08,41.08,True
+2026-12-07,49,8,3,Lil Dicky Ball,3149673,Pascal Siakam,ACTIVE,38.27,38.27,True
+2026-12-07,49,8,3,Lil Dicky Ball,4397688,Trey Murphy III,ACTIVE,37.73,37.73,True
+2026-12-07,49,8,3,Lil Dicky Ball,5144091,Jeremiah Fears,ACTIVE,32.64,32.64,True
+2026-12-07,49,8,3,Lil Dicky Ball,6589,Draymond Green,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,5,Aspiration Risk,4433249,Moussa Diabate,ACTIVE,31.78,31.78,True
+2026-12-07,49,8,5,Aspiration Risk,3134908,Jakob Poeltl,ACTIVE,30.4,30.4,True
+2026-12-07,49,8,5,Aspiration Risk,4397886,Charles Bassey,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,5,Aspiration Risk,4437244,Jalen Green,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,5,Aspiration Risk,6450,Kawhi Leonard,OUT,44.44,0.0,True
+2026-12-07,49,8,6,lee lee,3032977,Giannis Antetokounmpo,DAY_TO_DAY,55.93,55.93,True
+2026-12-07,49,8,6,lee lee,4592829,Quenton Jackson,OUT,25.0,0.0,True
+2026-12-07,49,8,7,Victor Krum,4433134,Scottie Barnes,ACTIVE,56.83,56.83,True
+2026-12-07,49,8,7,Victor Krum,4871145,Josh Giddey,OUT,36.95,0.0,True
+2026-12-07,49,8,7,Victor Krum,5095151,Caleb Wilson,OUT,27.63,0.0,True
+2026-12-07,49,8,8,Jared Dubley,4278104,Michael Porter Jr.,ACTIVE,33.49,33.49,True
+2026-12-07,49,8,8,Jared Dubley,4395651,Coby White,ACTIVE,31.14,31.14,True
+2026-12-07,49,8,8,Jared Dubley,4711294,Matas Buzelis,ACTIVE,30.55,30.55,True
+2026-12-07,49,8,8,Jared Dubley,4397136,Saddiq Bey,ACTIVE,25.67,25.67,True
+2026-12-07,49,8,8,Jared Dubley,6430,Jimmy Butler III,OUT,38.91,0.0,True
+2026-12-07,49,8,10,acuffing season,4396993,Tyrese Haliburton,ACTIVE,45.83,45.83,True
+2026-12-07,49,8,10,acuffing season,4278053,Davion Mitchell,ACTIVE,38.29,38.29,True
+2026-12-07,49,8,10,acuffing season,3064514,Julius Randle,ACTIVE,36.5,36.5,True
+2026-12-07,49,8,10,acuffing season,4397189,Jalen Smith,ACTIVE,32.89,32.89,True
+2026-12-07,49,8,10,acuffing season,4395712,Andrew Nembhard,ACTIVE,27.46,27.46,True
+2026-12-07,49,8,10,acuffing season,4395626,Tre Jones,ACTIVE,26.9,26.9,True
+2026-12-07,49,8,11,the emergency room,4432194,Day'Ron Sharpe,ACTIVE,34.79,34.79,True
+2026-12-07,49,8,11,the emergency room,3133603,Kelly Oubre Jr.,ACTIVE,27.99,27.99,True
+2026-12-07,49,8,11,the emergency room,6475,Klay Thompson,DAY_TO_DAY,26.0,26.0,True
+2026-12-07,49,8,11,the emergency room,4869780,Derik Queen,ACTIVE,25.82,25.82,True
+2026-12-07,49,8,11,the emergency room,5061575,Kon Knueppel,OUT,27.94,0.0,True
+2026-12-07,49,8,12,Only Franz,4017837,Ivica Zubac,ACTIVE,27.9,27.9,True
+2026-12-07,49,8,12,Only Franz,4433287,Brandon Miller,ACTIVE,27.78,27.78,True
+2026-12-07,49,8,12,Only Franz,4066436,De'Anthony Melton,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,13,BLACK FLAGG,3975,Stephen Curry,ACTIVE,42.65,42.65,True
+2026-12-07,49,8,13,BLACK FLAGG,4709138,Brandin Podziemski,ACTIVE,29.81,29.81,True
+2026-12-07,49,8,13,BLACK FLAGG,5093267,Collin Murray-Boyles,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,13,BLACK FLAGG,4576060,Ryan Kalkbrenner,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,14,T's Top Team,4396971,Naz Reid,ACTIVE,31.66,31.66,True
+2026-12-07,49,8,14,T's Top Team,4278355,Obi Toppin,ACTIVE,25.0,25.0,True
+2026-12-07,49,8,14,T's Top Team,4395625,RJ Barrett,OUT,33.99,0.0,True
