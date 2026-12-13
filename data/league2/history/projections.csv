@@ -311,3 +311,79 @@ date,scoring_period,matchup_period,team_id,fantasy_team,player_id,player,injury_
 2026-12-12,54,8,14,T's Top Team,4431767,Christian Braun,ACTIVE,30.91,30.91,True
 2026-12-12,54,8,14,T's Top Team,4396971,Naz Reid,ACTIVE,27.99,27.99,True
 2026-12-12,54,8,14,T's Top Team,4576087,Peyton Watson,ACTIVE,25.48,25.48,True
+2026-12-13,55,8,1,Brunson’s Burners,4395724,Immanuel Quickley,ACTIVE,37.44,37.44,True
+2026-12-13,55,8,1,Brunson’s Burners,5174983,Aday Mara,ACTIVE,32.29,32.29,True
+2026-12-13,55,8,1,Brunson’s Burners,4432639,Jabari Smith Jr.,ACTIVE,27.3,27.3,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",5104157,Victor Wembanyama,DAY_TO_DAY,66.28,66.28,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",4395628,Zion Williamson,ACTIVE,43.22,43.22,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",3202,Kevin Durant,ACTIVE,37.62,37.62,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",2991230,Fred VanVleet,ACTIVE,31.49,31.49,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",4594327,Keegan Murray,DAY_TO_DAY,25.52,25.52,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",4277956,Jordan Poole,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",4683778,Jared McCain,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",4396909,Aaron Nesmith,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",2595516,Norman Powell,OUT,32.96,0.0,True
+2026-12-13,55,8,2,"Old Heads, Young Blood",4278562,Paul Reed,OUT,28.21,0.0,True
+2026-12-13,55,8,3,Lil Dicky Ball,4397688,Trey Murphy III,ACTIVE,37.17,37.17,True
+2026-12-13,55,8,3,Lil Dicky Ball,3149673,Pascal Siakam,ACTIVE,35.91,35.91,True
+2026-12-13,55,8,3,Lil Dicky Ball,3064440,Zach LaVine,ACTIVE,31.39,31.39,True
+2026-12-13,55,8,3,Lil Dicky Ball,5144091,Jeremiah Fears,ACTIVE,31.33,31.33,True
+2026-12-13,55,8,3,Lil Dicky Ball,4395702,Isaiah Joe,ACTIVE,30.71,30.71,True
+2026-12-13,55,8,3,Lil Dicky Ball,4395630,Devin Vassell,ACTIVE,30.18,30.18,True
+2026-12-13,55,8,3,Lil Dicky Ball,3448,Brook Lopez,ACTIVE,27.28,27.28,True
+2026-12-13,55,8,3,Lil Dicky Ball,5107173,Danny Wolf,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,3,Lil Dicky Ball,4432166,Cade Cunningham,OUT,44.48,0.0,True
+2026-12-13,55,8,5,Aspiration Risk,5037871,Dylan Harper,DAY_TO_DAY,31.43,31.43,True
+2026-12-13,55,8,5,Aspiration Risk,3134908,Jakob Poeltl,ACTIVE,30.5,30.5,True
+2026-12-13,55,8,5,Aspiration Risk,4437244,Jalen Green,ACTIVE,25.78,25.78,True
+2026-12-13,55,8,5,Aspiration Risk,6450,Kawhi Leonard,OUT,44.44,0.0,True
+2026-12-13,55,8,5,Aspiration Risk,4066354,Payton Pritchard,OUT,27.26,0.0,True
+2026-12-13,55,8,6,lee lee,3155942,Domantas Sabonis,ACTIVE,33.69,33.69,True
+2026-12-13,55,8,6,lee lee,3078576,Derrick White,ACTIVE,31.12,31.12,True
+2026-12-13,55,8,6,lee lee,4592479,Julian Champagnie,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,6,lee lee,2991139,Kris Dunn,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,6,lee lee,4593803,Jalen Williams,OUT,33.41,0.0,True
+2026-12-13,55,8,6,lee lee,4592829,Quenton Jackson,OUT,25.0,0.0,True
+2026-12-13,55,8,7,Victor Krum,4433134,Scottie Barnes,ACTIVE,57.62,57.62,True
+2026-12-13,55,8,7,Victor Krum,4845367,Stephon Castle,ACTIVE,43.92,43.92,True
+2026-12-13,55,8,7,Victor Krum,4871145,Josh Giddey,ACTIVE,37.4,37.4,True
+2026-12-13,55,8,7,Victor Krum,4065732,De'Andre Hunter,ACTIVE,27.74,27.74,True
+2026-12-13,55,8,7,Victor Krum,3157465,Duncan Robinson,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,7,Victor Krum,5095151,Caleb Wilson,OUT,33.57,0.0,True
+2026-12-13,55,8,8,Jared Dubley,4065648,Jayson Tatum,ACTIVE,45.66,45.66,True
+2026-12-13,55,8,8,Jared Dubley,4278104,Michael Porter Jr.,ACTIVE,34.35,34.35,True
+2026-12-13,55,8,8,Jared Dubley,4711294,Matas Buzelis,ACTIVE,31.44,31.44,True
+2026-12-13,55,8,8,Jared Dubley,4397136,Saddiq Bey,ACTIVE,27.6,27.6,True
+2026-12-13,55,8,10,acuffing season,4396993,Tyrese Haliburton,DAY_TO_DAY,42.23,42.23,True
+2026-12-13,55,8,10,acuffing season,3064514,Julius Randle,ACTIVE,39.63,39.63,True
+2026-12-13,55,8,10,acuffing season,4396907,Darius Garland,ACTIVE,34.92,34.92,True
+2026-12-13,55,8,10,acuffing season,5142620,Darius Acuff Jr.,ACTIVE,34.73,34.73,True
+2026-12-13,55,8,10,acuffing season,4397189,Jalen Smith,ACTIVE,30.31,30.31,True
+2026-12-13,55,8,10,acuffing season,4395626,Tre Jones,ACTIVE,28.56,28.56,True
+2026-12-13,55,8,10,acuffing season,4395712,Andrew Nembhard,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,10,acuffing season,5101761,Mikel Brown Jr.,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,11,the emergency room,4684740,Amen Thompson,ACTIVE,35.93,35.93,True
+2026-12-13,55,8,11,the emergency room,4432194,Day'Ron Sharpe,ACTIVE,33.02,33.02,True
+2026-12-13,55,8,11,the emergency room,3133603,Kelly Oubre Jr.,ACTIVE,29.18,29.18,True
+2026-12-13,55,8,11,the emergency room,4869780,Derik Queen,ACTIVE,27.08,27.08,True
+2026-12-13,55,8,11,the emergency room,5107199,Daniss Jenkins,ACTIVE,26.59,26.59,True
+2026-12-13,55,8,12,Only Franz,4684742,Ausar Thompson,ACTIVE,40.39,40.39,True
+2026-12-13,55,8,12,Only Franz,3913176,Brandon Ingram,ACTIVE,34.43,34.43,True
+2026-12-13,55,8,12,Only Franz,4900671,Ajay Mitchell,ACTIVE,30.07,30.07,True
+2026-12-13,55,8,12,Only Franz,4222252,Isaiah Hartenstein,ACTIVE,29.01,29.01,True
+2026-12-13,55,8,12,Only Franz,4017837,Ivica Zubac,ACTIVE,27.09,27.09,True
+2026-12-13,55,8,12,Only Franz,4066648,Rui Hachimura,ACTIVE,26.97,26.97,True
+2026-12-13,55,8,12,Only Franz,3908845,John Collins,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,12,Only Franz,4433621,Jalen Duren,OUT,37.93,0.0,True
+2026-12-13,55,8,13,BLACK FLAGG,4251,Paul George,DAY_TO_DAY,31.05,31.05,True
+2026-12-13,55,8,13,BLACK FLAGG,5093267,Collin Murray-Boyles,DAY_TO_DAY,25.0,25.0,True
+2026-12-13,55,8,13,BLACK FLAGG,2991350,Alex Caruso,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,13,BLACK FLAGG,4433255,Chet Holmgren,OUT,36.62,0.0,True
+2026-12-13,55,8,14,T's Top Team,4278073,Shai Gilgeous-Alexander,ACTIVE,51.92,51.92,True
+2026-12-13,55,8,14,T's Top Team,4871144,Alperen Sengun,ACTIVE,47.09,47.09,True
+2026-12-13,55,8,14,T's Top Team,4395625,RJ Barrett,ACTIVE,29.57,29.57,True
+2026-12-13,55,8,14,T's Top Team,4711272,Reed Sheppard,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,14,T's Top Team,4278355,Obi Toppin,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,14,T's Top Team,5254165,Keaton Wagler,ACTIVE,25.0,25.0,True
+2026-12-13,55,8,14,T's Top Team,4066259,De'Aaron Fox,OUT,25.0,0.0,True
+2026-12-13,55,8,14,T's Top Team,6440,Tobias Harris,OUT,28.55,0.0,True
