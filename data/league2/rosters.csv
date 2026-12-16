@@ -1,176 +1,176 @@
 fantasy_team,team_id,player,player_id,nba_team,position,lineup_slot,injury_status,injured,expected_return,games_played,fppg_season,fppg_last30,fppg_projected,fppg_last_season,fppg_prior,fppg_model,games_left_this_matchup
-Brunson’s Burners,1,Luka Doncic,3945274,LAL,PG,IR,DAY_TO_DAY,False,,21,59.33,52.2,60.63,59.14,59.89,53.68,3
-Brunson’s Burners,1,Karl-Anthony Towns,3136195,NYK,C,C,ACTIVE,False,,24,45.83,47.92,44.09,39.29,41.69,46.85,2
-Brunson’s Burners,1,Evan Mobley,4432158,CLE,PF,PF,DAY_TO_DAY,False,,14,35.29,26.0,43.33,40.89,42.11,30.24,4
-Brunson’s Burners,1,Damian Lillard,6606,POR,PG,IR,OUT,True,,18,31.06,30.83,38.62,,38.62,32.52,3
-Brunson’s Burners,1,Lauri Markkanen,4066336,UTA,PF,F,ACTIVE,False,,11,29.0,24.67,38.68,42.05,40.36,29.57,3
+Brunson’s Burners,1,Luka Doncic,3945274,LAL,PG,UT,DAY_TO_DAY,False,,21,59.33,50.78,60.63,59.14,59.89,52.53,3
+Brunson’s Burners,1,Karl-Anthony Towns,3136195,NYK,C,C,ACTIVE,False,,24,45.83,48.0,44.09,39.29,41.69,46.91,2
+Brunson’s Burners,1,Evan Mobley,4432158,CLE,PF,PF,ACTIVE,False,,15,34.8,26.67,43.33,40.89,42.11,30.53,3
+Brunson’s Burners,1,Damian Lillard,6606,POR,PG,IR,OUT,True,,18,31.06,30.83,38.62,,38.62,32.52,2
+Brunson’s Burners,1,Lauri Markkanen,4066336,UTA,PF,SF,ACTIVE,False,,11,29.0,24.67,38.68,42.05,40.36,29.57,3
 Brunson’s Burners,1,Rudy Gobert,3032976,MIN,C,UT,ACTIVE,False,,25,25.12,27.85,34.31,33.01,33.66,28.82,2
-Brunson’s Burners,1,Immanuel Quickley,4395724,TOR,PG,SG,ACTIVE,False,,22,34.95,35.5,34.92,35.49,35.2,35.45,3
-Brunson’s Burners,1,Jabari Smith Jr.,4432639,HOU,PF,BE,ACTIVE,False,,26,30.69,27.77,27.64,30.64,29.14,27.99,3
-Brunson’s Burners,1,Darryn Peterson,5041955,UTA,SG,BE,OUT,True,,27,30.15,27.71,29.07,,29.07,27.92,3
-Brunson’s Burners,1,Aday Mara,5174983,OKC,C,BE,ACTIVE,False,,20,27.05,35.43,0.0,,0.0,35.43,3
-Brunson’s Burners,1,Kel'el Ware,5105623,MIL,C,UT,ACTIVE,False,,27,26.44,33.43,33.78,28.71,31.25,33.09,3
-Brunson’s Burners,1,Mikal Bridges,3147657,NYK,SF,G,ACTIVE,False,,26,24.85,31.36,32.84,33.3,33.07,31.64,2
-Brunson’s Burners,1,Scoot Henderson,4683678,POR,PG,PG,ACTIVE,False,,25,17.0,24.62,25.36,23.8,24.58,25.0,3
-Brunson’s Burners,1,Brice Sensabaugh,5105839,UTA,SF,SF,ACTIVE,False,,27,21.19,28.57,20.6,22.76,21.68,27.49,3
-Brunson’s Burners,1,Grayson Allen,3135045,CHA,SG,UT,ACTIVE,False,,20,25.2,23.38,26.6,30.47,28.54,25.0,3
-"Old Heads, Young Blood",2,Victor Wembanyama,5104157,SAS,C,C,ACTIVE,False,,24,69.04,73.27,60.51,55.41,57.96,70.63,4
-"Old Heads, Young Blood",2,Devin Booker,3136193,PHO,PG,PG,ACTIVE,False,,25,37.36,34.5,43.24,39.22,41.23,35.62,3
-"Old Heads, Young Blood",2,Kevin Durant,3202,HOU,PF,F,ACTIVE,False,,26,36.23,37.54,42.9,43.83,43.36,38.48,3
+Brunson’s Burners,1,Immanuel Quickley,4395724,TOR,PG,PG,ACTIVE,False,,22,34.95,35.27,34.92,35.49,35.2,35.26,3
+Brunson’s Burners,1,Jabari Smith Jr.,4432639,HOU,PF,F,ACTIVE,False,,26,30.69,28.5,27.64,30.64,29.14,28.6,3
+Brunson’s Burners,1,Darryn Peterson,5041955,UTA,SG,IR,OUT,True,,27,30.15,27.46,29.07,,29.07,27.71,3
+Brunson’s Burners,1,Aday Mara,5174983,OKC,C,BE,ACTIVE,False,,20,27.05,36.0,0.0,,0.0,36.0,3
+Brunson’s Burners,1,Kel'el Ware,5105623,MIL,C,UT,ACTIVE,False,,27,26.52,33.85,33.78,28.71,31.25,33.44,3
+Brunson’s Burners,1,Mikal Bridges,3147657,NYK,SF,G,ACTIVE,False,,26,24.85,31.92,32.84,33.3,33.07,32.11,2
+Brunson’s Burners,1,Scoot Henderson,4683678,POR,PG,BE,ACTIVE,False,,26,17.0,24.07,25.36,23.8,24.58,25.0,2
+Brunson’s Burners,1,Brice Sensabaugh,5105839,UTA,SF,BE,ACTIVE,False,,27,21.19,28.92,20.6,22.76,21.68,27.79,3
+Brunson’s Burners,1,Grayson Allen,3135045,CHA,SG,SG,ACTIVE,False,,20,25.2,23.43,26.6,30.47,28.54,25.0,3
+"Old Heads, Young Blood",2,Victor Wembanyama,5104157,SAS,C,C,ACTIVE,False,,25,68.72,72.45,60.51,55.41,57.96,70.04,3
+"Old Heads, Young Blood",2,Devin Booker,3136193,PHO,PG,PG,ACTIVE,False,,25,37.36,34.77,43.24,39.22,41.23,35.85,3
+"Old Heads, Young Blood",2,Kevin Durant,3202,HOU,PF,UT,ACTIVE,False,,26,36.23,37.08,42.9,43.83,43.36,38.09,3
 "Old Heads, Young Blood",2,Desmond Bane,4066320,ORL,SG,SG,ACTIVE,False,,23,32.52,35.33,38.25,35.62,36.94,35.62,3
-"Old Heads, Young Blood",2,LeBron James,1966,PHL,SF,SF,ACTIVE,False,,21,39.19,42.27,42.48,42.92,42.7,42.35,1
-"Old Heads, Young Blood",2,Zion Williamson,4395628,NOP,PF,PF,ACTIVE,False,,24,42.08,44.0,39.97,35.6,37.78,42.93,3
-"Old Heads, Young Blood",2,Norman Powell,2595516,CHI,SG,BE,ACTIVE,False,,15,29.47,29.2,35.97,32.53,34.25,30.46,3
-"Old Heads, Young Blood",2,Fred VanVleet,2991230,HOU,PG,G,DAY_TO_DAY,False,,21,31.9,31.1,33.43,,33.43,31.55,3
-"Old Heads, Young Blood",2,Myles Turner,3133628,MIL,C,IR,OUT,True,,19,26.16,28.57,28.41,27.42,27.91,28.43,3
-"Old Heads, Young Blood",2,Yaxel Lendeborg,5175737,GSW,SF,UT,ACTIVE,False,,25,35.4,35.67,33.73,,33.73,35.35,3
+"Old Heads, Young Blood",2,LeBron James,1966,PHL,SF,BE,ACTIVE,False,,21,39.19,42.0,42.48,42.92,42.7,42.13,1
+"Old Heads, Young Blood",2,Zion Williamson,4395628,NOP,PF,F,ACTIVE,False,,24,42.08,44.0,39.97,35.6,37.78,42.93,3
+"Old Heads, Young Blood",2,Norman Powell,2595516,CHI,SG,SF,ACTIVE,False,,15,29.47,29.2,35.97,32.53,34.25,30.46,3
+"Old Heads, Young Blood",2,Fred VanVleet,2991230,HOU,PG,G,ACTIVE,False,,21,31.9,31.1,33.43,,33.43,31.55,3
+"Old Heads, Young Blood",2,Myles Turner,3133628,MIL,C,IR,OUT,True,,19,26.16,29.67,28.41,27.42,27.91,29.3,3
+"Old Heads, Young Blood",2,Yaxel Lendeborg,5175737,GSW,SF,PF,ACTIVE,False,,25,35.4,35.67,33.73,,33.73,35.35,3
 "Old Heads, Young Blood",2,Paul Reed,4278562,DET,C,IR,OUT,True,,21,28.86,31.11,20.4,21.0,20.7,29.11,3
 "Old Heads, Young Blood",2,Jordan Poole,4277956,BKN,SG,BE,ACTIVE,False,,21,20.71,22.54,21.98,20.9,21.44,25.0,3
-"Old Heads, Young Blood",2,Keegan Murray,4594327,SAC,PF,BE,DAY_TO_DAY,False,,16,22.62,22.73,29.28,29.87,29.58,25.0,3
-"Old Heads, Young Blood",2,Jared McCain,4683778,OKC,SG,UT,ACTIVE,False,,25,22.64,23.67,24.23,14.06,19.14,25.0,3
-"Old Heads, Young Blood",2,Aaron Nesmith,4396909,IND,SF,BE,ACTIVE,False,,22,21.41,24.36,24.61,23.29,23.95,25.0,3
+"Old Heads, Young Blood",2,Keegan Murray,4594327,SAC,PF,UT,DAY_TO_DAY,False,,16,22.62,24.4,29.28,29.87,29.58,25.63,3
+"Old Heads, Young Blood",2,Jared McCain,4683778,OKC,SG,UT,ACTIVE,False,,25,22.64,24.45,24.23,14.06,19.14,25.0,3
+"Old Heads, Young Blood",2,Aaron Nesmith,4396909,IND,SF,BE,ACTIVE,False,,22,21.41,24.9,24.61,23.29,23.95,25.0,3
 Lil Dicky Ball,3,Cade Cunningham,4432166,DET,PG,IR,OUT,True,,15,47.87,38.33,50.45,50.41,50.43,41.35,3
-Lil Dicky Ball,3,Jamal Murray,3936299,DEN,PG,PG,ACTIVE,False,,22,48.41,47.82,43.93,46.64,45.28,47.35,3
-Lil Dicky Ball,3,Bam Adebayo,4066261,MIA,C,PF,ACTIVE,False,,25,41.12,39.08,39.63,39.23,39.43,39.14,3
-Lil Dicky Ball,3,Pascal Siakam,3149673,IND,PF,F,ACTIVE,False,,24,37.12,37.25,41.11,39.03,40.07,37.74,3
-Lil Dicky Ball,3,Trey Murphy III,4397688,BKN,SF,UT,DAY_TO_DAY,False,,17,32.0,34.25,36.75,40.5,38.62,35.24,3
+Lil Dicky Ball,3,Jamal Murray,3936299,DEN,PG,BE,ACTIVE,False,,23,47.57,46.25,43.93,46.64,45.28,46.08,2
+Lil Dicky Ball,3,Bam Adebayo,4066261,MIA,C,UT,ACTIVE,False,,25,41.12,39.08,39.63,39.23,39.43,39.14,3
+Lil Dicky Ball,3,Pascal Siakam,3149673,IND,PF,F,ACTIVE,False,,24,37.12,36.73,41.11,39.03,40.07,37.31,3
+Lil Dicky Ball,3,Trey Murphy III,4397688,BKN,SF,SF,ACTIVE,False,,17,32.0,34.25,36.75,40.5,38.62,35.24,3
 Lil Dicky Ball,3,Cameron Boozer,5041935,MEM,PF,IR,OUT,True,,16,35.69,47.33,34.33,,34.33,44.23,3
-Lil Dicky Ball,3,Jeremiah Fears,5144091,NOP,SG,UT,ACTIVE,False,,27,30.07,30.31,27.3,25.56,26.43,29.7,3
-Lil Dicky Ball,3,Zach LaVine,3064440,SAC,SG,SF,ACTIVE,False,,17,32.41,32.8,32.02,28.13,30.08,32.18,3
-Lil Dicky Ball,3,Anthony Black,4712849,ORL,PG,BE,ACTIVE,False,,20,32.7,29.45,28.16,29.84,29.0,29.36,3
-Lil Dicky Ball,3,Jrue Holiday,3995,POR,PG,G,OUT,True,,22,29.14,31.7,28.07,33.08,30.57,31.49,3
-Lil Dicky Ball,3,Devin Vassell,4395630,SAS,SG,SG,ACTIVE,False,,24,29.33,32.0,26.83,26.72,26.77,31.1,4
-Lil Dicky Ball,3,Isaiah Joe,4395702,DET,SG,BE,ACTIVE,False,,15,28.47,32.92,20.07,20.1,20.09,29.71,3
-Lil Dicky Ball,3,P.J. Washington,4278078,DAL,PF,BE,DAY_TO_DAY,False,,22,26.82,29.11,26.91,28.71,27.81,28.87,3
-Lil Dicky Ball,3,Brook Lopez,3448,LAC,C,C,ACTIVE,False,,24,26.29,24.92,26.21,20.33,23.27,25.0,3
-Lil Dicky Ball,3,Aaron Gordon,3064290,DEN,PF,UT,ACTIVE,False,,22,22.05,22.09,28.91,29.22,29.06,25.0,3
+Lil Dicky Ball,3,Jeremiah Fears,5144091,NOP,SG,G,ACTIVE,False,,27,30.07,30.31,27.3,25.56,26.43,29.7,3
+Lil Dicky Ball,3,Zach LaVine,3064440,SAC,SG,UT,ACTIVE,False,,17,32.41,32.8,32.02,28.13,30.08,32.18,3
+Lil Dicky Ball,3,Anthony Black,4712849,ORL,PG,PG,ACTIVE,False,,20,32.7,29.45,28.16,29.84,29.0,29.36,3
+Lil Dicky Ball,3,Jrue Holiday,3995,POR,PG,BE,OUT,True,,22,29.14,31.7,28.07,33.08,30.57,31.49,2
+Lil Dicky Ball,3,Devin Vassell,4395630,SAS,SG,SG,ACTIVE,False,,25,29.08,32.31,26.83,26.72,26.77,31.39,3
+Lil Dicky Ball,3,Isaiah Joe,4395702,DET,SG,UT,ACTIVE,False,,15,28.47,32.92,20.07,20.1,20.09,29.71,3
+Lil Dicky Ball,3,P.J. Washington,4278078,DAL,PF,PF,DAY_TO_DAY,False,,22,26.82,31.12,26.91,28.71,27.81,30.51,3
+Lil Dicky Ball,3,Brook Lopez,3448,LAC,C,C,ACTIVE,False,,24,26.29,24.58,26.21,20.33,23.27,25.0,3
+Lil Dicky Ball,3,Aaron Gordon,3064290,DEN,PF,BE,ACTIVE,False,,23,22.22,22.42,28.91,29.22,29.06,25.0,2
 Aspiration Risk,5,Anthony Edwards,4594268,MIN,SG,IR,OUT,True,,4,51.25,0.0,47.22,45.57,46.39,48.55,2
-Aspiration Risk,5,Trae Young,4277905,WAS,PG,G,ACTIVE,False,,26,36.88,36.77,44.35,34.4,39.38,37.19,3
+Aspiration Risk,5,Trae Young,4277905,WAS,PG,PG,ACTIVE,False,,26,36.88,38.67,44.35,34.4,39.38,38.78,3
 Aspiration Risk,5,Kawhi Leonard,6450,TOR,SF,IR,OUT,True,,2,37.5,0.0,45.77,48.66,47.22,44.44,3
-Aspiration Risk,5,Paolo Banchero,4432573,ORL,PF,SF,OUT,True,,2,45.0,0.0,38.98,37.86,38.42,40.3,3
-Aspiration Risk,5,Nickeil Alexander-Walker,4278039,ATL,SG,SG,ACTIVE,False,,25,31.72,29.67,34.05,36.38,35.22,30.59,3
-Aspiration Risk,5,Dylan Harper,5037871,SAS,PG,PG,DAY_TO_DAY,False,,20,34.25,33.14,32.26,25.09,28.67,32.25,4
-Aspiration Risk,5,AJ Dybantsa,5142718,WAS,SF,F,ACTIVE,False,,22,29.18,32.62,32.92,,32.92,32.68,3
-Aspiration Risk,5,Payton Pritchard,4066354,BOS,PG,UT,DAY_TO_DAY,False,,24,25.42,26.17,31.56,33.48,32.52,27.26,3
-Aspiration Risk,5,Moussa Diabate,4433249,CHA,PF,PF,ACTIVE,False,,21,31.9,35.36,24.0,25.95,24.98,33.36,3
-Aspiration Risk,5,Aaron Wiggins,4397183,ATL,SG,UT,ACTIVE,False,,25,24.84,22.92,19.24,18.78,19.01,25.0,3
-Aspiration Risk,5,Cam Spencer,4433083,MEM,SG,UT,ACTIVE,False,,27,31.26,35.64,0.0,27.15,27.15,34.31,3
-Aspiration Risk,5,Jakob Poeltl,3134908,TOR,C,C,ACTIVE,False,,23,26.83,29.92,31.65,27.41,29.53,29.85,3
-Aspiration Risk,5,Jalen Suggs,4432165,ORL,PG,BE,ACTIVE,False,,16,25.69,27.67,29.21,33.79,31.5,28.58,3
-Aspiration Risk,5,Charles Bassey,4397886,GSW,C,BE,ACTIVE,False,,23,21.74,24.92,14.53,15.69,15.11,25.0,3
-Aspiration Risk,5,Jalen Green,4437244,NOP,SG,BE,ACTIVE,False,,24,22.17,24.69,32.43,26.84,29.63,25.54,3
+Aspiration Risk,5,Paolo Banchero,4432573,ORL,PF,UT,OUT,True,,2,45.0,0.0,38.98,37.86,38.42,40.3,3
+Aspiration Risk,5,Nickeil Alexander-Walker,4278039,ATL,SG,BE,ACTIVE,False,,25,31.72,29.0,34.05,36.38,35.22,30.04,3
+Aspiration Risk,5,Dylan Harper,5037871,SAS,PG,UT,DAY_TO_DAY,False,,20,34.25,30.5,32.26,25.09,28.67,30.14,3
+Aspiration Risk,5,AJ Dybantsa,5142718,WAS,SF,SF,ACTIVE,False,,22,29.18,33.75,32.92,,32.92,33.6,3
+Aspiration Risk,5,Payton Pritchard,4066354,BOS,PG,BE,DAY_TO_DAY,False,,24,25.42,26.0,31.56,33.48,32.52,27.12,3
+Aspiration Risk,5,Moussa Diabate,4433249,CHA,PF,PF,ACTIVE,False,,21,31.9,35.2,24.0,25.95,24.98,33.23,3
+Aspiration Risk,5,Aaron Wiggins,4397183,ATL,SG,BE,ACTIVE,False,,25,24.84,23.91,19.24,18.78,19.01,25.0,3
+Aspiration Risk,5,Cam Spencer,4433083,MEM,SG,G,ACTIVE,False,,27,31.26,35.64,0.0,27.15,27.15,34.31,3
+Aspiration Risk,5,Jakob Poeltl,3134908,TOR,C,UT,ACTIVE,False,,23,26.83,30.5,31.65,27.41,29.53,30.33,3
+Aspiration Risk,5,Jalen Suggs,4432165,ORL,PG,SG,ACTIVE,False,,16,25.69,27.67,29.21,33.79,31.5,28.58,3
+Aspiration Risk,5,Charles Bassey,4397886,GSW,C,C,ACTIVE,False,,23,21.74,24.92,14.53,15.69,15.11,25.0,3
+Aspiration Risk,5,Jalen Green,4437244,NOP,SG,F,ACTIVE,False,,24,22.17,25.5,32.43,26.84,29.63,26.21,3
 lee lee,6,Giannis Antetokounmpo,3032977,MIA,PF,C,ACTIVE,False,,23,54.09,54.6,57.55,49.36,53.45,54.4,3
-lee lee,6,Domantas Sabonis,3155942,SAC,C,BE,ACTIVE,False,,23,34.0,29.92,46.7,34.84,40.77,31.86,3
-lee lee,6,James Harden,3992,CLE,PG,UT,ACTIVE,False,,23,34.61,37.0,42.08,43.5,42.79,38.03,4
+lee lee,6,Domantas Sabonis,3155942,SAC,C,BE,ACTIVE,False,,23,34.0,30.18,46.7,34.84,40.77,32.07,3
+lee lee,6,James Harden,3992,CLE,PG,UT,ACTIVE,False,,24,34.96,37.55,42.08,43.5,42.79,38.45,3
 lee lee,6,Jalen Williams,4593803,OKC,PF,IR,OUT,True,,3,26.33,0.0,41.0,34.3,37.65,33.41,3
-lee lee,6,Derrick White,3078576,BOS,SG,BE,ACTIVE,False,,25,30.6,31.08,37.01,37.21,37.11,32.09,3
-lee lee,6,Onyeka Okongwu,4431680,ATL,C,BE,ACTIVE,False,,25,32.44,31.58,34.81,35.11,34.96,32.14,3
-lee lee,6,Miles Bridges,4066383,PHO,SF,PF,ACTIVE,False,,25,32.4,31.0,33.92,30.92,32.42,31.24,3
-lee lee,6,Julian Champagnie,4592479,SAS,SF,UT,ACTIVE,False,,26,23.27,22.54,23.34,24.23,23.79,25.0,4
-lee lee,6,Bones Hyland,4592492,MIN,PG,PG,ACTIVE,False,,27,25.11,28.86,17.13,17.82,17.48,27.08,2
-lee lee,6,Quentin Grimes,4397014,LAL,SG,SF,ACTIVE,False,,23,22.7,28.58,28.11,25.11,26.61,28.23,3
-lee lee,6,Kris Dunn,2991139,LAC,PG,G,ACTIVE,False,,24,22.88,18.31,20.0,22.6,21.3,25.0,3
-lee lee,6,Quenton Jackson,4592829,IND,PG,IR,OUT,True,,21,22.33,22.75,0.0,17.69,17.69,25.0,3
+lee lee,6,Derrick White,3078576,BOS,SG,BE,DAY_TO_DAY,False,,25,30.6,30.58,37.01,37.21,37.11,31.67,3
+lee lee,6,Onyeka Okongwu,4431680,ATL,C,BE,ACTIVE,False,,25,32.44,31.09,34.81,35.11,34.96,31.73,3
+lee lee,6,Miles Bridges,4066383,PHO,SF,PF,ACTIVE,False,,25,32.4,31.38,33.92,30.92,32.42,31.55,3
+lee lee,6,Julian Champagnie,4592479,SAS,SF,UT,ACTIVE,False,,27,22.81,23.08,23.34,24.23,23.79,25.0,3
+lee lee,6,Bones Hyland,4592492,MIN,PG,PG,ACTIVE,False,,27,25.26,29.14,17.13,17.82,17.48,27.32,2
+lee lee,6,Quentin Grimes,4397014,LAL,SG,SF,ACTIVE,False,,23,22.7,27.55,28.11,25.11,26.61,27.38,3
+lee lee,6,Kris Dunn,2991139,LAC,PG,G,ACTIVE,False,,24,22.88,18.5,20.0,22.6,21.3,25.0,3
+lee lee,6,Quenton Jackson,4592829,IND,PG,IR,OUT,True,,21,22.33,20.71,0.0,17.69,17.69,25.0,3
 lee lee,6,Jusuf Nurkic,3102530,UTA,C,UT,ACTIVE,False,,8,32.0,32.0,27.59,32.54,30.06,31.26,3
-lee lee,6,Brayden Burries,5082206,MIL,SG,SG,ACTIVE,False,,27,24.15,29.5,22.23,,22.23,28.36,3
-lee lee,6,Dillon Brooks,3155526,PHO,SF,F,ACTIVE,False,,25,25.64,26.93,26.87,28.04,27.45,27.02,3
-Victor Krum,7,Josh Giddey,4871145,CHI,PG,UT,ACTIVE,False,,23,31.52,33.73,46.16,41.94,44.05,35.57,3
-Victor Krum,7,Scottie Barnes,4433134,TOR,SF,SG,ACTIVE,False,,19,52.26,59.45,43.68,44.05,43.86,56.2,3
-Victor Krum,7,Stephon Castle,4845367,SAS,PG,PG,ACTIVE,False,,25,36.92,43.17,36.86,35.01,35.94,41.96,4
-Victor Krum,7,Dyson Daniels,4869342,ATL,SG,G,ACTIVE,False,,25,37.92,38.0,35.65,36.46,36.05,37.68,3
-Victor Krum,7,VJ Edgecombe,5124612,PHL,SG,UT,ACTIVE,False,,26,33.58,33.64,33.69,34.0,33.84,33.67,1
-Victor Krum,7,Caleb Wilson,5095151,CHI,SF,SF,OUT,True,,10,32.9,0.0,34.9,,34.9,33.57,3
-Victor Krum,7,Joel Embiid,3059318,PHL,C,C,ACTIVE,False,,20,37.15,45.89,45.35,43.5,44.42,45.6,1
-Victor Krum,7,OG Anunoby,3934719,NYK,SF,PF,ACTIVE,False,,20,31.45,38.75,33.09,33.04,33.06,37.61,2
-Victor Krum,7,Wendell Carter Jr.,4277847,ORL,C,UT,ACTIVE,False,,24,28.54,26.5,23.04,26.64,24.84,26.21,3
-Victor Krum,7,Jaylen Wells,5112087,MEM,SF,BE,ACTIVE,False,,27,20.22,19.57,19.28,20.8,20.04,25.0,3
-Victor Krum,7,Duncan Robinson,3157465,DET,SF,F,ACTIVE,False,,18,26.0,18.5,21.61,22.71,22.16,25.0,3
-Victor Krum,7,Zaccharie Risacher,5211175,DAL,SF,BE,ACTIVE,False,,24,21.12,19.64,20.31,19.84,20.07,25.0,3
-Victor Krum,7,De'Andre Hunter,4065732,SAC,SF,BE,ACTIVE,False,,22,23.64,26.73,23.88,21.0,22.44,25.94,3
-Jared Dubley,8,Jayson Tatum,4065648,BOS,PF,IR,DAY_TO_DAY,False,,23,45.96,46.5,48.1,42.62,45.36,46.3,3
-Jared Dubley,8,Donovan Mitchell,3908809,CLE,SG,PG,ACTIVE,False,,24,43.67,47.18,46.48,46.9,46.69,47.1,4
-Jared Dubley,8,Deni Avdija,4683021,POR,SF,SF,ACTIVE,False,,23,42.52,43.82,40.38,41.24,40.81,43.28,3
-Jared Dubley,8,Keyonte George,4433627,UTA,PG,G,ACTIVE,False,,26,35.81,37.14,36.76,39.07,37.91,37.27,3
-Jared Dubley,8,Michael Porter Jr.,4278104,NOP,SF,PF,ACTIVE,False,,24,33.79,32.92,38.93,39.31,39.12,33.99,3
-Jared Dubley,8,Donovan Clingan,5105565,POR,C,C,ACTIVE,False,,25,35.6,37.0,33.86,35.1,34.48,36.58,3
-Jared Dubley,8,Alex Sarr,5160992,WAS,C,BE,ACTIVE,False,,25,26.2,24.38,36.61,36.48,36.55,26.41,3
-Jared Dubley,8,Coby White,4395651,CHA,PG,UT,ACTIVE,False,,17,27.47,34.5,32.86,26.12,29.49,33.36,3
-Jared Dubley,8,Jaime Jaquez Jr.,4432848,MIL,SF,BE,DAY_TO_DAY,False,,24,25.58,23.27,28.22,29.81,29.02,25.0,3
-Jared Dubley,8,Kyshawn George,5174563,WAS,SG,SG,ACTIVE,False,,26,35.54,36.85,30.15,31.23,30.69,35.86,3
-Jared Dubley,8,Daniel Gafford,4278049,DAL,C,UT,ACTIVE,False,,24,30.0,34.64,29.32,25.15,27.23,33.36,3
+lee lee,6,Brayden Burries,5082206,MIL,SG,SG,ACTIVE,False,,27,24.15,29.38,22.23,,22.23,28.26,3
+lee lee,6,Dillon Brooks,3155526,PHO,SF,F,ACTIVE,False,,25,25.64,29.62,26.87,28.04,27.45,29.26,3
+Victor Krum,7,Josh Giddey,4871145,CHI,PG,G,ACTIVE,False,,23,31.52,33.73,46.16,41.94,44.05,35.57,3
+Victor Krum,7,Scottie Barnes,4433134,TOR,SF,F,ACTIVE,False,,19,52.26,59.5,43.68,44.05,43.86,56.24,3
+Victor Krum,7,Stephon Castle,4845367,SAS,PG,PG,ACTIVE,False,,26,37.5,43.0,36.86,35.01,35.94,41.86,3
+Victor Krum,7,Dyson Daniels,4869342,ATL,SG,BE,ACTIVE,False,,25,37.92,38.82,35.65,36.46,36.05,38.36,3
+Victor Krum,7,VJ Edgecombe,5124612,PHL,SG,BE,ACTIVE,False,,26,33.58,34.15,33.69,34.0,33.84,34.1,1
+Victor Krum,7,Caleb Wilson,5095151,CHI,SF,UT,OUT,True,,10,32.9,0.0,34.9,,34.9,33.57,3
+Victor Krum,7,Joel Embiid,3059318,PHL,C,BE,ACTIVE,False,,20,37.15,45.89,45.35,43.5,44.42,45.6,1
+Victor Krum,7,OG Anunoby,3934719,NYK,SF,UT,ACTIVE,False,,20,31.45,38.71,33.09,33.04,33.06,37.58,2
+Victor Krum,7,Wendell Carter Jr.,4277847,ORL,C,C,ACTIVE,False,,24,28.54,26.5,23.04,26.64,24.84,26.21,3
+Victor Krum,7,Jaylen Wells,5112087,MEM,SF,UT,ACTIVE,False,,27,20.22,19.57,19.28,20.8,20.04,25.0,3
+Victor Krum,7,Duncan Robinson,3157465,DET,SF,SG,ACTIVE,False,,18,26.0,18.5,21.61,22.71,22.16,25.0,3
+Victor Krum,7,Zaccharie Risacher,5211175,DAL,SF,SF,ACTIVE,False,,24,21.12,18.8,20.31,19.84,20.07,25.0,3
+Victor Krum,7,De'Andre Hunter,4065732,SAC,SF,PF,ACTIVE,False,,22,23.64,26.73,23.88,21.0,22.44,25.94,3
+Jared Dubley,8,Jayson Tatum,4065648,BOS,PF,SF,ACTIVE,False,,23,45.96,45.82,48.1,42.62,45.36,45.74,3
+Jared Dubley,8,Donovan Mitchell,3908809,CLE,SG,PG,ACTIVE,False,,25,43.84,47.25,46.48,46.9,46.69,47.16,3
+Jared Dubley,8,Deni Avdija,4683021,POR,SF,BE,ACTIVE,False,,24,42.29,43.25,40.38,41.24,40.81,42.83,2
+Jared Dubley,8,Keyonte George,4433627,UTA,PG,UT,ACTIVE,False,,26,35.81,38.54,36.76,39.07,37.91,38.44,3
+Jared Dubley,8,Michael Porter Jr.,4278104,NOP,SF,UT,ACTIVE,False,,24,33.79,32.92,38.93,39.31,39.12,33.99,3
+Jared Dubley,8,Donovan Clingan,5105565,POR,C,BE,ACTIVE,False,,26,35.46,36.64,33.86,35.1,34.48,36.29,2
+Jared Dubley,8,Alex Sarr,5160992,WAS,C,PF,DAY_TO_DAY,False,,25,26.2,22.08,36.61,36.48,36.55,25.0,3
+Jared Dubley,8,Coby White,4395651,CHA,PG,SG,ACTIVE,False,,17,27.47,35.64,32.86,26.12,29.49,34.24,3
+Jared Dubley,8,Jaime Jaquez Jr.,4432848,MIL,SF,IR,OUT,True,,24,25.58,24.0,28.22,29.81,29.02,25.0,3
+Jared Dubley,8,Kyshawn George,5174563,WAS,SG,G,ACTIVE,False,,26,35.54,37.33,30.15,31.23,30.69,36.26,3
+Jared Dubley,8,Daniel Gafford,4278049,DAL,C,C,ACTIVE,False,,24,30.0,36.2,29.32,25.15,27.23,34.65,3
 Jared Dubley,8,Jimmy Butler III,6430,GSW,SF,IR,OUT,True,,0,0.0,0.0,38.77,39.05,38.91,38.91,3
 Jared Dubley,8,Matas Buzelis,4711294,CHI,SF,F,ACTIVE,False,,25,26.44,30.77,32.54,31.55,32.05,30.98,3
 Jared Dubley,8,Maxime Raynaud,4898371,SAC,C,BE,ACTIVE,False,,4,21.0,21.0,0.0,25.42,25.42,25.0,3
-Jared Dubley,8,Meleek Thomas,5041951,CLE,SG,UT,ACTIVE,False,,20,23.25,21.67,0.0,,0.0,25.0,4
-acuffing season,10,LaMelo Ball,4432816,MIN,PG,BE,ACTIVE,False,,20,34.7,31.71,46.43,39.69,43.06,33.98,2
+Jared Dubley,8,Meleek Thomas,5041951,CLE,SG,UT,ACTIVE,False,,21,23.1,21.5,0.0,,0.0,25.0,3
+acuffing season,10,LaMelo Ball,4432816,MIN,PG,UT,ACTIVE,False,,20,34.7,31.71,46.43,39.69,43.06,33.98,2
 acuffing season,10,Tyrese Haliburton,4396993,IND,PG,PG,DAY_TO_DAY,False,,7,45.43,37.67,48.62,,48.62,42.23,3
-acuffing season,10,Jaylen Brown,3917376,PHL,SF,IR,OUT,True,,16,36.44,35.0,38.61,43.59,41.1,36.45,1
+acuffing season,10,Jaylen Brown,3917376,PHL,SF,IR,OUT,True,,16,36.44,34.0,38.61,43.59,41.1,35.69,1
 acuffing season,10,Julius Randle,3064514,BKN,PF,PF,ACTIVE,False,,25,35.0,38.54,37.04,37.23,37.13,38.31,3
-acuffing season,10,Walker Kessler,4433136,LAL,C,C,ACTIVE,False,,24,38.88,36.0,38.61,40.6,39.61,36.62,3
-acuffing season,10,Darius Garland,4396907,LAC,PG,UT,ACTIVE,False,,24,32.21,33.92,40.38,34.42,37.4,34.52,3
-acuffing season,10,Darius Acuff Jr.,5142620,SAC,PG,G,ACTIVE,False,,24,38.71,38.08,30.4,,30.4,36.76,3
+acuffing season,10,Walker Kessler,4433136,LAL,C,C,ACTIVE,False,,24,38.88,35.3,38.61,40.6,39.61,36.04,3
+acuffing season,10,Darius Garland,4396907,LAC,PG,UT,ACTIVE,False,,24,32.21,33.25,40.38,34.42,37.4,33.97,3
+acuffing season,10,Darius Acuff Jr.,5142620,SAC,PG,G,ACTIVE,False,,24,38.71,40.0,30.4,,30.4,38.34,3
 acuffing season,10,Jaden McDaniels,4431671,MIN,SF,SF,ACTIVE,False,,26,38.04,40.69,29.73,30.75,30.24,39.0,2
 acuffing season,10,Andrew Nembhard,4395712,IND,PG,SG,ACTIVE,False,,21,28.62,24.7,28.18,34.05,31.11,25.93,3
 acuffing season,10,Davion Mitchell,4278053,MIA,PG,UT,ACTIVE,False,,25,38.56,35.17,25.52,27.19,26.36,33.7,3
 acuffing season,10,Jalen Smith,4397189,CHI,PF,F,ACTIVE,False,,22,30.27,29.73,22.36,23.17,22.77,28.44,3
 acuffing season,10,Tre Jones,4395626,CHI,PG,BE,ACTIVE,False,,25,24.84,28.62,25.76,31.57,28.66,28.63,3
-acuffing season,10,Tristan da Silva,4702382,ORL,SF,UT,ACTIVE,False,,22,24.86,26.0,17.17,20.45,18.81,25.0,3
+acuffing season,10,Tristan da Silva,4702382,ORL,SF,BE,ACTIVE,False,,22,24.86,26.0,17.17,20.45,18.81,25.0,3
 acuffing season,10,Mikel Brown Jr.,5101761,BKN,PG,BE,ACTIVE,False,,21,23.24,25.62,24.03,,24.03,25.31,3
-the emergency room,11,Jalen Johnson,4701230,ATL,PF,F,OUT,True,,21,38.24,35.73,49.99,48.56,49.28,38.33,3
-the emergency room,11,Amen Thompson,4684740,HOU,SF,SF,ACTIVE,False,,25,35.08,39.17,39.96,40.43,40.2,39.34,3
-the emergency room,11,Anthony Davis,6583,WAS,C,PF,ACTIVE,False,,23,47.61,49.08,49.56,43.5,46.53,48.62,3
+the emergency room,11,Jalen Johnson,4701230,ATL,PF,BE,OUT,True,,21,38.24,37.3,49.99,48.56,49.28,39.6,3
+the emergency room,11,Amen Thompson,4684740,HOU,SF,UT,ACTIVE,False,,25,35.08,37.45,39.96,40.43,40.2,37.91,3
+the emergency room,11,Anthony Davis,6583,WAS,C,PF,ACTIVE,False,,23,47.61,50.18,49.56,43.5,46.53,49.53,3
 the emergency room,11,Kon Knueppel,5061575,CHA,SF,IR,OUT,True,,1,-2.0,0.0,35.17,32.69,33.93,27.94,3
 the emergency room,11,Ty Jerome,4065733,MEM,SG,IR,OUT,True,,19,35.37,29.75,43.52,37.13,40.33,31.95,3
-the emergency room,11,Tyler Herro,4395725,MIL,SG,SG,ACTIVE,False,,25,34.32,33.69,38.81,35.55,37.18,34.27,3
-the emergency room,11,Derik Queen,4869780,NOP,C,BE,ACTIVE,False,,27,26.41,28.69,30.49,28.33,29.41,28.8,3
+the emergency room,11,Tyler Herro,4395725,MIL,SG,UT,ACTIVE,False,,25,34.32,36.42,38.81,35.55,37.18,36.55,3
+the emergency room,11,Derik Queen,4869780,NOP,C,UT,ACTIVE,False,,27,26.41,28.69,30.49,28.33,29.41,28.8,3
 the emergency room,11,Ayo Dosunmu,4397002,MIN,SG,G,ACTIVE,False,,27,33.63,31.86,30.36,28.97,29.66,31.52,2
-the emergency room,11,Jonathan Kuminga,4433247,MIN,PF,UT,ACTIVE,False,,26,26.54,25.77,26.25,21.67,23.96,25.48,2
-the emergency room,11,Ace Bailey,4873138,UTA,SF,UT,ACTIVE,False,,27,28.7,28.43,26.75,24.89,25.82,28.02,3
+the emergency room,11,Jonathan Kuminga,4433247,MIN,PF,F,ACTIVE,False,,26,26.54,25.77,26.25,21.67,23.96,25.48,2
+the emergency room,11,Ace Bailey,4873138,UTA,SF,SF,ACTIVE,False,,27,28.7,29.15,26.75,24.89,25.82,28.63,3
 the emergency room,11,Klay Thompson,6475,MIA,SG,BE,ACTIVE,False,,24,25.17,24.92,19.5,18.46,18.98,25.0,3
-the emergency room,11,Day'Ron Sharpe,4432194,BKN,C,C,ACTIVE,False,,25,31.68,34.62,27.03,23.15,25.09,33.03,3
-the emergency room,11,Daniss Jenkins,5107199,DET,PG,UT,ACTIVE,False,,25,28.48,29.31,0.0,19.74,19.74,27.71,3
-the emergency room,11,Kelly Oubre Jr.,3133603,IND,SF,BE,ACTIVE,False,,23,25.09,30.0,23.22,27.26,25.24,29.15,3
-the emergency room,11,Ja'Kobi Gillespie,5107968,SAS,PG,PG,ACTIVE,False,,6,12.33,17.0,0.0,,0.0,25.0,4
-Only Franz,12,Nikola Jokic,3112335,DEN,C,UT,ACTIVE,False,,23,56.39,53.92,67.19,66.31,66.75,56.21,3
+the emergency room,11,Day'Ron Sharpe,4432194,BKN,C,C,DAY_TO_DAY,False,,25,31.52,34.31,27.03,23.15,25.09,32.77,3
+the emergency room,11,Daniss Jenkins,5107199,DET,PG,PG,ACTIVE,False,,25,28.48,29.31,0.0,19.74,19.74,27.71,3
+the emergency room,11,Kelly Oubre Jr.,3133603,IND,SF,SG,ACTIVE,False,,23,25.09,30.09,23.22,27.26,25.24,29.22,3
+the emergency room,11,Ja'Kobi Gillespie,5107968,SAS,PG,BE,ACTIVE,False,,7,11.0,14.2,0.0,,0.0,25.0,3
+Only Franz,12,Nikola Jokic,3112335,DEN,C,BE,ACTIVE,False,,24,55.75,52.92,67.19,66.31,66.75,55.3,2
 Only Franz,12,Jalen Duren,4433621,DET,C,IR,OUT,True,,2,31.5,0.0,42.22,38.77,40.5,37.93,3
 Only Franz,12,Austin Reaves,4066457,LAL,SG,SG,ACTIVE,False,,19,38.16,37.43,43.33,40.06,41.7,38.32,3
 Only Franz,12,Franz Wagner,4566434,ORL,SF,IR,OUT,True,,23,44.74,45.36,38.64,33.88,36.26,43.73,3
-Only Franz,12,Brandon Miller,4433287,CHA,SF,G,ACTIVE,False,,22,28.64,28.42,37.41,34.18,35.8,29.79,3
-Only Franz,12,Ja Morant,4279888,POR,PG,UT,ACTIVE,False,,10,28.1,24.83,37.54,34.4,35.97,28.54,3
-Only Franz,12,Ivica Zubac,4017837,IND,C,C,ACTIVE,False,,20,25.65,27.5,35.46,31.44,33.45,28.69,3
+Only Franz,12,Brandon Miller,4433287,CHA,SF,G,ACTIVE,False,,22,28.64,30.18,37.41,34.18,35.8,31.22,3
+Only Franz,12,Ja Morant,4279888,POR,PG,BE,ACTIVE,False,,11,28.91,26.57,37.54,34.4,35.97,29.51,2
+Only Franz,12,Ivica Zubac,4017837,IND,C,C,ACTIVE,False,,20,25.65,28.64,35.46,31.44,33.45,29.6,3
 Only Franz,12,Ausar Thompson,4684742,DET,SF,SF,ACTIVE,False,,24,37.33,41.62,30.8,29.97,30.38,39.68,3
-Only Franz,12,Brandon Ingram,3913176,LAC,SF,BE,ACTIVE,False,,8,32.88,32.88,38.47,35.61,37.04,34.48,3
-Only Franz,12,Isaiah Hartenstein,4222252,OKC,C,BE,DAY_TO_DAY,False,,24,28.17,26.27,30.52,30.0,30.26,26.96,3
-Only Franz,12,Ajay Mitchell,4900671,OKC,PG,PG,ACTIVE,False,,23,31.48,30.08,32.85,27.93,30.39,30.14,3
-Only Franz,12,Rui Hachimura,4066648,LAC,PF,BE,ACTIVE,False,,21,26.57,29.25,23.97,20.37,22.17,27.89,3
-Only Franz,12,Josh Hart,3062679,NYK,SF,F,ACTIVE,False,,21,25.95,26.58,33.01,31.8,32.41,27.7,2
+Only Franz,12,Brandon Ingram,3913176,LAC,SF,UT,ACTIVE,False,,8,32.88,32.88,38.47,35.61,37.04,34.48,3
+Only Franz,12,Isaiah Hartenstein,4222252,OKC,C,UT,DAY_TO_DAY,False,,24,28.17,27.3,30.52,30.0,30.26,27.81,3
+Only Franz,12,Ajay Mitchell,4900671,OKC,PG,PG,ACTIVE,False,,23,31.48,29.91,32.85,27.93,30.39,30.0,3
+Only Franz,12,Rui Hachimura,4066648,LAC,PF,PF,ACTIVE,False,,21,26.57,32.18,23.97,20.37,22.17,30.25,3
+Only Franz,12,Josh Hart,3062679,NYK,SF,F,ACTIVE,False,,21,25.95,27.91,33.01,31.8,32.41,28.77,2
 Only Franz,12,Kingston Flemings,5149077,ATL,SG,UT,ACTIVE,False,,21,19.9,21.44,22.25,,22.25,25.0,3
-Only Franz,12,Cameron Johnson,3138196,DEN,SF,PF,ACTIVE,False,,20,24.2,24.92,26.09,25.06,25.57,25.05,3
-BLACK FLAGG,13,Cooper Flagg,5041939,DAL,SF,PF,ACTIVE,False,,23,52.17,55.91,45.36,39.69,42.52,53.52,3
-BLACK FLAGG,13,Tyrese Maxey,4431678,PHL,PG,SG,ACTIVE,False,,26,41.27,36.31,45.13,52.16,48.64,38.3,1
-BLACK FLAGG,13,Stephen Curry,3975,GSW,PG,PG,ACTIVE,False,,14,46.29,51.75,43.05,42.93,42.99,49.44,3
+Only Franz,12,Cameron Johnson,3138196,DEN,SF,BE,ACTIVE,False,,21,24.29,25.0,26.09,25.06,25.57,25.11,2
+BLACK FLAGG,13,Cooper Flagg,5041939,DAL,SF,SF,ACTIVE,False,,23,52.17,58.8,45.36,39.69,42.52,55.89,3
+BLACK FLAGG,13,Tyrese Maxey,4431678,PHL,PG,BE,ACTIVE,False,,26,41.27,35.33,45.13,52.16,48.64,37.48,1
+BLACK FLAGG,13,Stephen Curry,3975,GSW,PG,PG,DAY_TO_DAY,False,,14,46.29,51.75,43.05,42.93,42.99,49.44,3
 BLACK FLAGG,13,Kyrie Irving,6442,DAL,PG,IR,DAY_TO_DAY,False,,19,37.0,32.12,44.2,,44.2,34.64,3
 BLACK FLAGG,13,Dejounte Murray,3907497,PHO,SG,UT,ACTIVE,False,,12,26.25,15.67,39.04,36.0,37.52,25.0,3
 BLACK FLAGG,13,Chet Holmgren,4433255,OKC,C,IR,OUT,True,,3,34.33,0.0,37.94,38.04,37.99,36.62,3
 BLACK FLAGG,13,Jaren Jackson Jr.,4277961,UTA,C,BE,ACTIVE,False,,5,24.4,21.0,38.07,34.88,36.48,28.74,3
-BLACK FLAGG,13,Paul George,4251,BOS,SF,F,ACTIVE,False,,21,34.76,28.36,38.47,35.27,36.87,30.0,3
+BLACK FLAGG,13,Paul George,4251,BOS,SF,PF,ACTIVE,False,,21,34.76,28.6,38.47,35.27,36.87,30.19,3
 BLACK FLAGG,13,Cedric Coward,4903027,MEM,SF,UT,ACTIVE,False,,26,36.46,38.43,29.74,26.39,28.06,36.76,3
-BLACK FLAGG,13,Brandin Podziemski,4709138,GSW,SG,UT,ACTIVE,False,,23,31.96,29.58,30.84,28.49,29.66,29.6,3
-BLACK FLAGG,13,Alex Caruso,2991350,OKC,SG,BE,ACTIVE,False,,19,24.05,26.0,24.04,17.5,20.77,25.0,3
-BLACK FLAGG,13,Toumani Camara,4431736,POR,PF,SF,DAY_TO_DAY,False,,25,25.12,25.46,23.77,27.11,25.44,25.46,3
+BLACK FLAGG,13,Brandin Podziemski,4709138,GSW,SG,SG,ACTIVE,False,,23,31.96,29.58,30.84,28.49,29.66,29.6,3
+BLACK FLAGG,13,Alex Caruso,2991350,OKC,SG,UT,ACTIVE,False,,19,24.05,25.0,24.04,17.5,20.77,25.0,3
+BLACK FLAGG,13,Toumani Camara,4431736,POR,PF,BE,ACTIVE,False,,26,24.69,24.64,23.77,27.11,25.44,25.0,2
 BLACK FLAGG,13,Dominick Barlow,4870562,PHL,PF,C,ACTIVE,False,,9,24.89,24.89,0.0,20.08,20.08,25.0,1
-BLACK FLAGG,13,Tari Eason,4433192,HOU,SF,BE,ACTIVE,False,,26,24.62,25.77,23.24,23.33,23.28,25.37,3
-BLACK FLAGG,13,Sam Merrill,4066757,CLE,SG,G,ACTIVE,False,,19,19.53,20.3,19.98,23.69,21.84,25.0,4
-T's Top Team,14,Shai Gilgeous-Alexander,4278073,OKC,PG,G,ACTIVE,False,,24,48.17,50.64,56.84,55.49,56.17,51.59,3
-T's Top Team,14,Jalen Brunson,3934672,NYK,PG,UT,ACTIVE,False,,26,38.65,37.43,43.83,42.18,43.0,38.33,2
-T's Top Team,14,Alperen Sengun,4871144,HOU,C,UT,DAY_TO_DAY,False,,23,48.26,45.0,43.01,43.86,43.44,44.72,3
-T's Top Team,14,De'Aaron Fox,4066259,SAS,PG,PG,OUT,True,,22,28.27,22.67,38.15,36.71,37.43,25.4,4
-T's Top Team,14,Naz Reid,4396971,CHA,C,UT,ACTIVE,False,,24,27.79,27.42,35.51,29.6,32.55,28.31,3
-T's Top Team,14,Jarrett Allen,4066328,CLE,C,C,ACTIVE,False,,22,30.77,30.27,36.86,33.3,35.08,31.16,4
-T's Top Team,14,RJ Barrett,4395625,TOR,SF,F,DAY_TO_DAY,False,,16,32.88,27.25,32.56,32.02,32.29,28.45,3
-T's Top Team,14,Reed Sheppard,4711272,HOU,SG,BE,ACTIVE,False,,23,19.48,19.54,29.92,29.73,29.83,25.0,3
-T's Top Team,14,Tobias Harris,6440,SAS,PF,PF,ACTIVE,False,,1,15.0,15.0,30.07,27.03,28.55,26.29,4
-T's Top Team,14,Peyton Watson,4576087,CLE,SF,SF,ACTIVE,False,,21,24.71,26.1,29.25,28.74,28.99,26.66,4
-T's Top Team,14,Christian Braun,4431767,DEN,SG,SG,ACTIVE,False,,22,30.55,31.09,23.14,24.89,24.02,29.78,3
-T's Top Team,14,Obi Toppin,4278355,IND,PF,BE,ACTIVE,False,,22,19.14,17.08,21.86,21.88,21.87,25.0,3
-T's Top Team,14,Keaton Wagler,5254165,LAC,PG,BE,ACTIVE,False,,24,16.92,14.0,24.36,,24.36,25.0,3
+BLACK FLAGG,13,Tari Eason,4433192,HOU,SF,BE,ACTIVE,False,,26,24.62,24.58,23.24,23.33,23.28,25.0,3
+BLACK FLAGG,13,Sam Merrill,4066757,CLE,SG,G,ACTIVE,False,,20,19.7,20.55,19.98,23.69,21.84,25.0,3
+T's Top Team,14,Shai Gilgeous-Alexander,4278073,OKC,PG,UT,ACTIVE,False,,24,48.17,50.4,56.84,55.49,56.17,51.39,3
+T's Top Team,14,Jalen Brunson,3934672,NYK,PG,G,ACTIVE,False,,26,38.65,36.85,43.83,42.18,43.0,37.84,2
+T's Top Team,14,Alperen Sengun,4871144,HOU,C,UT,DAY_TO_DAY,False,,23,48.26,44.45,43.01,43.86,43.44,44.27,3
+T's Top Team,14,De'Aaron Fox,4066259,SAS,PG,PG,OUT,True,,22,28.27,22.67,38.15,36.71,37.43,25.4,3
+T's Top Team,14,Naz Reid,4396971,CHA,C,PF,ACTIVE,False,,24,27.79,27.73,35.51,29.6,32.55,28.56,3
+T's Top Team,14,Jarrett Allen,4066328,CLE,C,C,ACTIVE,False,,23,30.87,30.5,36.86,33.3,35.08,31.32,3
+T's Top Team,14,RJ Barrett,4395625,TOR,SF,SG,ACTIVE,False,,16,32.88,29.0,32.56,32.02,32.29,29.78,3
+T's Top Team,14,Reed Sheppard,4711272,HOU,SG,UT,ACTIVE,False,,23,19.48,18.5,29.92,29.73,29.83,25.0,3
+T's Top Team,14,Tobias Harris,6440,SAS,PF,BE,ACTIVE,False,,2,21.0,21.0,30.07,27.03,28.55,26.39,3
+T's Top Team,14,Peyton Watson,4576087,CLE,SF,SF,ACTIVE,False,,22,23.95,24.45,29.25,28.74,28.99,25.29,3
+T's Top Team,14,Christian Braun,4431767,DEN,SG,BE,ACTIVE,False,,23,30.04,30.08,23.14,24.89,24.02,29.0,2
+T's Top Team,14,Obi Toppin,4278355,IND,PF,F,ACTIVE,False,,22,19.14,18.09,21.86,21.88,21.87,25.0,3
+T's Top Team,14,Keaton Wagler,5254165,LAC,PG,BE,ACTIVE,False,,24,16.92,12.67,24.36,,24.36,25.0,3
