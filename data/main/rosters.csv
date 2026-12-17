@@ -1,6 +1,6 @@
 fantasy_team,team_id,player,player_id,nba_team,position,lineup_slot,injury_status,injured,expected_return,games_played,fppg_season,fppg_last30,fppg_projected,fppg_last_season,fppg_prior,fppg_model,games_left_this_matchup
-Tyrese's,1,Tyrese Haliburton,4396993,IND,PG,G,DAY_TO_DAY,False,,8,43.25,35.25,48.62,,48.62,40.39,2
-Tyrese's,1,Kyrie Irving,6442,DAL,PG,G,DAY_TO_DAY,False,,20,35.6,29.56,44.2,,44.2,32.49,2
+Tyrese's,1,Tyrese Haliburton,4396993,IND,PG,G,OUT,True,,8,43.25,35.25,48.62,,48.62,40.39,2
+Tyrese's,1,Kyrie Irving,6442,DAL,PG,G,OUT,True,,20,35.6,29.56,44.2,,44.2,32.49,2
 Tyrese's,1,Zion Williamson,4395628,NOP,PF,F,ACTIVE,False,,25,41.72,44.09,39.97,35.6,37.78,43.04,2
 Tyrese's,1,Ausar Thompson,4684742,DET,SF,F,ACTIVE,False,,25,37.32,41.29,30.8,29.97,30.38,39.47,2
 Tyrese's,1,Cedric Coward,4903027,MEM,SF,F,ACTIVE,False,,27,36.67,38.0,29.74,26.39,28.06,36.45,2
@@ -73,7 +73,7 @@ you know what to do with that,5,Donovan Clingan,5105565,POR,C,C,ACTIVE,False,,26
 you know what to do with that,5,RJ Barrett,4395625,TOR,SF,G,ACTIVE,False,,17,31.94,26.0,32.56,32.02,32.29,27.43,2
 you know what to do with that,5,Toumani Camara,4431736,POR,PF,F,ACTIVE,False,,26,24.69,26.31,23.77,27.11,25.44,26.17,2
 you know what to do with that,5,Alex Caruso,2991350,OKC,SG,BE,DAY_TO_DAY,False,,20,23.45,23.56,24.04,17.5,20.77,25.0,2
-you know what to do with that,5,T.J. McConnell,2530530,IND,PG,G,ACTIVE,False,,13,21.08,22.0,24.36,25.09,24.73,25.0,2
+you know what to do with that,5,T.J. McConnell,2530530,IND,PG,G,DAY_TO_DAY,False,,13,21.08,22.0,24.36,25.09,24.73,25.0,2
 you know what to do with that,5,De'Andre Hunter,4065732,SAC,SF,BE,ACTIVE,False,,23,23.78,26.75,23.88,21.0,22.44,25.98,2
 you know what to do with that,5,Tre Jones,4395626,CHI,PG,BE,ACTIVE,False,,26,25.23,27.85,25.76,31.57,28.66,27.98,2
 KotaroLivesAlone,6,Scottie Barnes,4433134,TOR,SF,F,DAY_TO_DAY,False,,20,50.8,56.18,43.68,44.05,43.86,53.72,2
@@ -126,20 +126,20 @@ Flashy like Primo,8,Tristan da Silva,4702382,ORL,SF,BE,ACTIVE,False,,23,23.87,23
 Flashy like Primo,8,Zaccharie Risacher,5211175,DAL,SF,F,ACTIVE,False,,25,21.32,19.45,20.31,19.84,20.07,25.0,2
 MVPKNEE,9,Jayson Tatum,4065648,BOS,PF,F,ACTIVE,False,,24,46.12,46.55,48.1,42.62,45.36,46.34,2
 MVPKNEE,9,Jamal Murray,3936299,DEN,PG,G,ACTIVE,False,,23,47.57,46.64,43.93,46.64,45.28,46.4,2
-MVPKNEE,9,Stephen Curry,3975,GSW,PG,G,DAY_TO_DAY,False,,14,46.29,51.75,43.05,42.93,42.99,49.44,2
+MVPKNEE,9,Stephen Curry,3975,GSW,PG,UT,DAY_TO_DAY,False,,14,46.29,51.75,43.05,42.93,42.99,49.44,2
 MVPKNEE,9,Kawhi Leonard,6450,TOR,SF,IR,OUT,True,,2,37.5,0.0,45.77,48.66,47.22,44.44,2
 MVPKNEE,9,Brandon Miller,4433287,CHA,SF,F,ACTIVE,False,,23,29.3,31.33,37.41,34.18,35.8,32.13,2
 MVPKNEE,9,Joel Embiid,3059318,PHL,C,C,ACTIVE,False,,20,37.15,44.75,45.35,43.5,44.42,44.69,1
-MVPKNEE,9,Coby White,4395651,CHA,PG,UT,ACTIVE,False,,18,27.61,35.17,32.86,26.12,29.49,33.94,2
+MVPKNEE,9,Coby White,4395651,CHA,PG,BE,ACTIVE,False,,18,27.61,35.17,32.86,26.12,29.49,33.94,2
 MVPKNEE,9,Fred VanVleet,2991230,HOU,PG,UT,ACTIVE,False,,22,32.23,32.1,33.43,,33.43,32.35,2
 MVPKNEE,9,Jaime Jaquez Jr.,4432848,MIL,SF,IR,DAY_TO_DAY,False,,24,25.58,24.0,28.22,29.81,29.02,25.0,2
 MVPKNEE,9,Isaiah Hartenstein,4222252,OKC,C,UT,DAY_TO_DAY,False,,24,28.17,27.3,30.52,30.0,30.26,27.81,2
 MVPKNEE,9,Brayden Burries,5082206,MIL,SG,BE,ACTIVE,False,,28,24.82,30.36,22.23,,22.23,29.13,2
-MVPKNEE,9,Pelle Larsson,4601025,MIA,SG,BE,ACTIVE,False,,22,22.18,20.27,0.0,22.63,22.63,25.0,2
+MVPKNEE,9,Pelle Larsson,4601025,MIA,SG,F,ACTIVE,False,,22,22.18,20.27,0.0,22.63,22.63,25.0,2
 MVPKNEE,9,Kingston Flemings,5149077,ATL,SG,G,ACTIVE,False,,21,19.9,21.44,22.25,,22.25,25.0,3
 MVPKNEE,9,Sam Merrill,4066757,CLE,SG,BE,ACTIVE,False,,21,20.48,21.83,19.98,23.69,21.84,25.0,2
-MVPKNEE,9,Ja'Kobi Gillespie,5107968,SAS,PG,BE,ACTIVE,False,,8,10.25,12.67,0.0,,0.0,25.0,2
 MVPKNEE,9,De'Anthony Melton,4066436,GSW,PG,BE,DAY_TO_DAY,False,,24,24.96,28.4,24.0,23.86,23.93,27.63,2
+MVPKNEE,9,Luguentz Dort,4397020,ATL,SG,G,ACTIVE,False,,23,18.26,19.0,21.17,17.87,19.52,25.0,3
 Towns Syndrome,10,Shai Gilgeous-Alexander,4278073,OKC,PG,G,ACTIVE,False,,25,47.72,49.18,56.84,55.49,56.17,50.34,2
 Towns Syndrome,10,LaMelo Ball,4432816,MIN,PG,UT,ACTIVE,False,,21,35.57,38.0,46.43,39.69,43.06,38.97,1
 Towns Syndrome,10,Karl-Anthony Towns,3136195,NYK,C,C,ACTIVE,False,,25,45.44,47.0,44.09,39.29,41.69,46.12,1
