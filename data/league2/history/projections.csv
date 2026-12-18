@@ -729,3 +729,139 @@ date,scoring_period,matchup_period,team_id,fantasy_team,player_id,player,injury_
 2026-12-17,59,9,14,T's Top Team,4431767,Christian Braun,ACTIVE,29.01,29.01,True
 2026-12-17,59,9,14,T's Top Team,4278355,Obi Toppin,ACTIVE,25.0,25.0,True
 2026-12-17,59,9,13,BLACK FLAGG,4873153,Morez Johnson Jr.,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,1,Brunson’s Burners,3945274,Luka Doncic,DAY_TO_DAY,52.29,52.29,True
+2026-12-18,60,9,1,Brunson’s Burners,3136195,Karl-Anthony Towns,ACTIVE,45.58,45.58,True
+2026-12-18,60,9,1,Brunson’s Burners,5174983,Aday Mara,ACTIVE,39.86,39.86,True
+2026-12-18,60,9,1,Brunson’s Burners,4432158,Evan Mobley,ACTIVE,34.6,34.6,True
+2026-12-18,60,9,1,Brunson’s Burners,4395724,Immanuel Quickley,ACTIVE,34.58,34.58,True
+2026-12-18,60,9,1,Brunson’s Burners,5105623,Kel'el Ware,ACTIVE,32.9,32.9,True
+2026-12-18,60,9,1,Brunson’s Burners,3147657,Mikal Bridges,ACTIVE,30.8,30.8,True
+2026-12-18,60,9,1,Brunson’s Burners,3032976,Rudy Gobert,ACTIVE,29.68,29.68,True
+2026-12-18,60,9,1,Brunson’s Burners,4432639,Jabari Smith Jr.,ACTIVE,29.65,29.65,True
+2026-12-18,60,9,1,Brunson’s Burners,4066336,Lauri Markkanen,ACTIVE,26.87,26.87,True
+2026-12-18,60,9,1,Brunson’s Burners,5105839,Brice Sensabaugh,ACTIVE,25.0,25.0,False
+2026-12-18,60,9,1,Brunson’s Burners,3135045,Grayson Allen,ACTIVE,25.0,25.0,False
+2026-12-18,60,9,1,Brunson’s Burners,5041955,Darryn Peterson,OUT,29.1,0.0,False
+2026-12-18,60,9,2,"Old Heads, Young Blood",5104157,Victor Wembanyama,ACTIVE,71.79,71.79,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",4395628,Zion Williamson,ACTIVE,43.04,43.04,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",3202,Kevin Durant,ACTIVE,37.64,37.64,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",3136193,Devin Booker,ACTIVE,36.97,36.97,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",4066320,Desmond Bane,ACTIVE,34.57,34.57,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",5175737,Yaxel Lendeborg,ACTIVE,33.26,33.26,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",2991230,Fred VanVleet,ACTIVE,32.35,32.35,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",4397424,Neemias Queta,ACTIVE,28.97,28.97,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",2595516,Norman Powell,ACTIVE,28.73,28.73,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",4277956,Jordan Poole,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,2,"Old Heads, Young Blood",4683778,Jared McCain,ACTIVE,25.0,25.0,False
+2026-12-18,60,9,2,"Old Heads, Young Blood",3133628,Myles Turner,OUT,29.31,0.0,False
+2026-12-18,60,9,2,"Old Heads, Young Blood",4278562,Paul Reed,OUT,27.9,0.0,False
+2026-12-18,60,9,3,Lil Dicky Ball,4066261,Bam Adebayo,ACTIVE,41.38,41.38,True
+2026-12-18,60,9,3,Lil Dicky Ball,4397688,Trey Murphy III,ACTIVE,34.66,34.66,True
+2026-12-18,60,9,3,Lil Dicky Ball,3064440,Zach LaVine,ACTIVE,32.23,32.23,True
+2026-12-18,60,9,3,Lil Dicky Ball,4395630,Devin Vassell,ACTIVE,31.48,31.48,True
+2026-12-18,60,9,3,Lil Dicky Ball,4395702,Isaiah Joe,DAY_TO_DAY,29.71,29.71,True
+2026-12-18,60,9,3,Lil Dicky Ball,5144091,Jeremiah Fears,ACTIVE,28.61,28.61,True
+2026-12-18,60,9,3,Lil Dicky Ball,4712849,Anthony Black,ACTIVE,27.17,27.17,True
+2026-12-18,60,9,3,Lil Dicky Ball,3448,Brook Lopez,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,3,Lil Dicky Ball,4432166,Cade Cunningham,OUT,39.6,0.0,True
+2026-12-18,60,9,3,Lil Dicky Ball,5041935,Cameron Boozer,OUT,43.53,0.0,True
+2026-12-18,60,9,3,Lil Dicky Ball,3064290,Aaron Gordon,OUT,25.0,0.0,False
+2026-12-18,60,9,5,Aspiration Risk,4277905,Trae Young,ACTIVE,38.15,38.15,True
+2026-12-18,60,9,5,Aspiration Risk,4433083,Cam Spencer,ACTIVE,35.45,35.45,True
+2026-12-18,60,9,5,Aspiration Risk,5142718,AJ Dybantsa,ACTIVE,33.08,33.08,True
+2026-12-18,60,9,5,Aspiration Risk,4433249,Moussa Diabate,ACTIVE,32.74,32.74,True
+2026-12-18,60,9,5,Aspiration Risk,3134908,Jakob Poeltl,ACTIVE,31.99,31.99,True
+2026-12-18,60,9,5,Aspiration Risk,5037871,Dylan Harper,ACTIVE,31.09,31.09,True
+2026-12-18,60,9,5,Aspiration Risk,4432165,Jalen Suggs,ACTIVE,27.19,27.19,True
+2026-12-18,60,9,5,Aspiration Risk,4437244,Jalen Green,ACTIVE,25.78,25.78,True
+2026-12-18,60,9,5,Aspiration Risk,4397886,Charles Bassey,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,5,Aspiration Risk,4594268,Anthony Edwards,OUT,48.55,0.0,True
+2026-12-18,60,9,5,Aspiration Risk,6450,Kawhi Leonard,OUT,44.46,0.0,False
+2026-12-18,60,9,5,Aspiration Risk,4432573,Paolo Banchero,OUT,40.3,0.0,False
+2026-12-18,60,9,5,Aspiration Risk,4066354,Payton Pritchard,OUT,26.21,0.0,False
+2026-12-18,60,9,6,lee lee,3032977,Giannis Antetokounmpo,ACTIVE,53.0,53.0,True
+2026-12-18,60,9,6,lee lee,3992,James Harden,ACTIVE,40.32,40.32,True
+2026-12-18,60,9,6,lee lee,3078576,Derrick White,ACTIVE,33.08,33.08,True
+2026-12-18,60,9,6,lee lee,3155942,Domantas Sabonis,ACTIVE,31.24,31.24,True
+2026-12-18,60,9,6,lee lee,4066383,Miles Bridges,ACTIVE,30.65,30.65,True
+2026-12-18,60,9,6,lee lee,3155526,Dillon Brooks,ACTIVE,30.3,30.3,True
+2026-12-18,60,9,6,lee lee,3102530,Jusuf Nurkic,ACTIVE,30.09,30.09,True
+2026-12-18,60,9,6,lee lee,5082206,Brayden Burries,ACTIVE,29.32,29.32,True
+2026-12-18,60,9,6,lee lee,4592492,Bones Hyland,DAY_TO_DAY,29.1,29.1,True
+2026-12-18,60,9,6,lee lee,4397014,Quentin Grimes,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,6,lee lee,4593803,Jalen Williams,OUT,33.41,0.0,False
+2026-12-18,60,9,7,Victor Krum,4845367,Stephon Castle,ACTIVE,44.01,44.01,True
+2026-12-18,60,9,7,Victor Krum,3934719,OG Anunoby,ACTIVE,37.97,37.97,True
+2026-12-18,60,9,7,Victor Krum,4871145,Josh Giddey,ACTIVE,37.09,37.09,True
+2026-12-18,60,9,7,Victor Krum,4277847,Wendell Carter Jr.,ACTIVE,27.12,27.12,True
+2026-12-18,60,9,7,Victor Krum,4065732,De'Andre Hunter,ACTIVE,25.98,25.98,True
+2026-12-18,60,9,7,Victor Krum,5112087,Jaylen Wells,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,7,Victor Krum,3157465,Duncan Robinson,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,7,Victor Krum,4433134,Scottie Barnes,OUT,55.33,0.0,True
+2026-12-18,60,9,7,Victor Krum,5095151,Caleb Wilson,OUT,34.55,0.0,True
+2026-12-18,60,9,8,Jared Dubley,4065648,Jayson Tatum,ACTIVE,46.34,46.34,True
+2026-12-18,60,9,8,Jared Dubley,3908809,Donovan Mitchell,ACTIVE,45.06,45.06,True
+2026-12-18,60,9,8,Jared Dubley,5174563,Kyshawn George,ACTIVE,35.38,35.38,True
+2026-12-18,60,9,8,Jared Dubley,4433627,Keyonte George,ACTIVE,35.19,35.19,True
+2026-12-18,60,9,8,Jared Dubley,4278104,Michael Porter Jr.,ACTIVE,33.06,33.06,True
+2026-12-18,60,9,8,Jared Dubley,4711294,Matas Buzelis,ACTIVE,31.24,31.24,True
+2026-12-18,60,9,8,Jared Dubley,5160992,Alex Sarr,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,8,Jared Dubley,5041951,Meleek Thomas,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,8,Jared Dubley,4593841,Baylor Scheierman,DAY_TO_DAY,25.0,25.0,True
+2026-12-18,60,9,8,Jared Dubley,4395651,Coby White,OUT,34.01,0.0,True
+2026-12-18,60,9,8,Jared Dubley,4432848,Jaime Jaquez Jr.,OUT,25.0,0.0,False
+2026-12-18,60,9,8,Jared Dubley,6430,Jimmy Butler III,OUT,38.93,0.0,False
+2026-12-18,60,9,10,acuffing season,4432816,LaMelo Ball,ACTIVE,40.73,40.73,True
+2026-12-18,60,9,10,acuffing season,4431671,Jaden McDaniels,ACTIVE,38.26,38.26,True
+2026-12-18,60,9,10,acuffing season,5142620,Darius Acuff Jr.,ACTIVE,37.75,37.75,True
+2026-12-18,60,9,10,acuffing season,3064514,Julius Randle,ACTIVE,37.54,37.54,True
+2026-12-18,60,9,10,acuffing season,4433136,Walker Kessler,ACTIVE,35.92,35.92,True
+2026-12-18,60,9,10,acuffing season,4396907,Darius Garland,ACTIVE,33.17,33.17,True
+2026-12-18,60,9,10,acuffing season,4278053,Davion Mitchell,ACTIVE,33.04,33.04,True
+2026-12-18,60,9,10,acuffing season,4395626,Tre Jones,ACTIVE,27.98,27.98,True
+2026-12-18,60,9,10,acuffing season,5101761,Mikel Brown Jr.,ACTIVE,26.96,26.96,True
+2026-12-18,60,9,10,acuffing season,4397189,Jalen Smith,ACTIVE,26.92,26.92,True
+2026-12-18,60,9,10,acuffing season,4702382,Tristan da Silva,ACTIVE,25.0,25.0,False
+2026-12-18,60,9,11,the emergency room,6583,Anthony Davis,ACTIVE,51.13,51.13,True
+2026-12-18,60,9,11,the emergency room,4684740,Amen Thompson,ACTIVE,37.03,37.03,True
+2026-12-18,60,9,11,the emergency room,4395725,Tyler Herro,DAY_TO_DAY,34.9,34.9,True
+2026-12-18,60,9,11,the emergency room,4432194,Day'Ron Sharpe,ACTIVE,33.4,33.4,True
+2026-12-18,60,9,11,the emergency room,4397002,Ayo Dosunmu,ACTIVE,33.34,33.34,True
+2026-12-18,60,9,11,the emergency room,4873138,Ace Bailey,ACTIVE,28.45,28.45,True
+2026-12-18,60,9,11,the emergency room,4869780,Derik Queen,ACTIVE,27.69,27.69,True
+2026-12-18,60,9,11,the emergency room,5107199,Daniss Jenkins,ACTIVE,26.6,26.6,True
+2026-12-18,60,9,11,the emergency room,4433247,Jonathan Kuminga,DAY_TO_DAY,25.55,25.55,True
+2026-12-18,60,9,11,the emergency room,6475,Klay Thompson,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,11,the emergency room,5061575,Kon Knueppel,OUT,27.97,0.0,False
+2026-12-18,60,9,11,the emergency room,4065733,Ty Jerome,OUT,31.96,0.0,False
+2026-12-18,60,9,12,Only Franz,4066457,Austin Reaves,ACTIVE,39.94,39.94,True
+2026-12-18,60,9,12,Only Franz,4684742,Ausar Thompson,ACTIVE,38.01,38.01,True
+2026-12-18,60,9,12,Only Franz,4433621,Jalen Duren,ACTIVE,33.54,33.54,True
+2026-12-18,60,9,12,Only Franz,3913176,Brandon Ingram,ACTIVE,32.64,32.64,True
+2026-12-18,60,9,12,Only Franz,4433287,Brandon Miller,ACTIVE,31.63,31.63,True
+2026-12-18,60,9,12,Only Franz,3062679,Josh Hart,ACTIVE,29.78,29.78,True
+2026-12-18,60,9,12,Only Franz,4900671,Ajay Mitchell,ACTIVE,29.59,29.59,True
+2026-12-18,60,9,12,Only Franz,4222252,Isaiah Hartenstein,ACTIVE,27.81,27.81,True
+2026-12-18,60,9,12,Only Franz,3907498,Matisse Thybulle,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,12,Only Franz,4566434,Franz Wagner,OUT,44.43,0.0,True
+2026-12-18,60,9,13,BLACK FLAGG,3975,Stephen Curry,DAY_TO_DAY,49.46,49.46,True
+2026-12-18,60,9,13,BLACK FLAGG,4903027,Cedric Coward,ACTIVE,36.45,36.45,True
+2026-12-18,60,9,13,BLACK FLAGG,4277961,Jaren Jackson Jr.,ACTIVE,32.4,32.4,True
+2026-12-18,60,9,13,BLACK FLAGG,4709138,Brandin Podziemski,ACTIVE,31.18,31.18,True
+2026-12-18,60,9,13,BLACK FLAGG,4251,Paul George,ACTIVE,29.08,29.08,True
+2026-12-18,60,9,13,BLACK FLAGG,4591725,Ryan Rollins,ACTIVE,28.81,28.81,True
+2026-12-18,60,9,13,BLACK FLAGG,4433192,Tari Eason,ACTIVE,25.85,25.85,True
+2026-12-18,60,9,13,BLACK FLAGG,3907497,Dejounte Murray,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,13,BLACK FLAGG,4066757,Sam Merrill,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,13,BLACK FLAGG,4433255,Chet Holmgren,OUT,36.62,0.0,True
+2026-12-18,60,9,14,T's Top Team,4278073,Shai Gilgeous-Alexander,ACTIVE,50.34,50.34,True
+2026-12-18,60,9,14,T's Top Team,4871144,Alperen Sengun,ACTIVE,44.73,44.73,True
+2026-12-18,60,9,14,T's Top Team,3934672,Jalen Brunson,ACTIVE,37.42,37.42,True
+2026-12-18,60,9,14,T's Top Team,4066328,Jarrett Allen,ACTIVE,30.94,30.94,True
+2026-12-18,60,9,14,T's Top Team,6440,Tobias Harris,ACTIVE,26.39,26.39,True
+2026-12-18,60,9,14,T's Top Team,4576087,Peyton Watson,ACTIVE,25.26,25.26,True
+2026-12-18,60,9,14,T's Top Team,4396971,Naz Reid,ACTIVE,25.13,25.13,True
+2026-12-18,60,9,14,T's Top Team,4395625,RJ Barrett,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,14,T's Top Team,4711272,Reed Sheppard,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,14,T's Top Team,5254165,Keaton Wagler,ACTIVE,25.0,25.0,True
+2026-12-18,60,9,14,T's Top Team,4066259,De'Aaron Fox,OUT,26.69,0.0,False
