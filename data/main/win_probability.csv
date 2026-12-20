@@ -1,7 +1,7 @@
 run_date,matchup_period,home_team,away_team,home_banked,away_banked,home_exp_remaining,away_exp_remaining,home_exp_games,away_exp_games,home_exp_total,away_exp_total,z,home_win_prob,away_win_prob,sd_pct,sd_basis,matchup_start,matchup_end
-2026-12-19,9,Flashy like Primo,you know what to do with that,788.0,713.0,426.0,435.2,13,13,1214.0,1148.2,0.432,0.6672,0.3328,0.25,remaining,2026-12-14,2026-12-20
-2026-12-19,9,Towns Syndrome,Anything Is Possible,1020.0,956.0,314.5,373.9,10,12,1334.5,1329.9,0.038,0.515,0.485,0.25,remaining,2026-12-14,2026-12-20
-2026-12-19,9,My Sweet Glorious King,The Freak and The Felons,1243.0,999.0,424.5,381.0,13,12,1667.5,1380.0,2.016,0.9781,0.0219,0.25,remaining,2026-12-14,2026-12-20
-2026-12-19,9,KotaroLivesAlone,The Galumphs,788.0,1062.0,328.6,469.7,10,14,1116.6,1531.7,-2.896,0.0019,0.9981,0.25,remaining,2026-12-14,2026-12-20
-2026-12-19,9,Yong,MVPKNEE,984.0,1121.0,379.2,480.0,13,15,1363.2,1601.0,-1.554,0.06,0.94,0.25,remaining,2026-12-14,2026-12-20
-2026-12-19,9,Don't Ask,Tyrese's,1068.0,954.0,376.7,436.8,12,14,1444.7,1390.8,0.374,0.6458,0.3542,0.25,remaining,2026-12-14,2026-12-20
+2026-12-20,9,Flashy like Primo,you know what to do with that,899.0,945.0,295.4,217.0,9,7,1194.4,1162.0,0.353,0.638,0.362,0.25,remaining,2026-12-14,2026-12-20
+2026-12-20,9,Towns Syndrome,Anything Is Possible,1032.0,1047.0,312.8,308.3,10,10,1344.8,1355.3,-0.096,0.4617,0.5383,0.25,remaining,2026-12-14,2026-12-20
+2026-12-20,9,My Sweet Glorious King,The Freak and The Felons,1357.0,1059.0,289.2,298.6,9,9,1646.2,1357.6,2.776,0.9973,0.0027,0.25,remaining,2026-12-14,2026-12-20
+2026-12-20,9,KotaroLivesAlone,The Galumphs,869.0,1209.0,133.9,351.3,4,10,1002.9,1560.3,-5.93,0.0,1.0,0.25,remaining,2026-12-14,2026-12-20
+2026-12-20,9,Yong,MVPKNEE,1111.0,1298.0,238.9,318.6,8,10,1349.9,1616.6,-2.679,0.0037,0.9963,0.25,remaining,2026-12-14,2026-12-20
+2026-12-20,9,Don't Ask,Tyrese's,1126.0,1104.0,215.5,294.7,7,9,1341.5,1398.7,-0.627,0.2654,0.7346,0.25,remaining,2026-12-14,2026-12-20
