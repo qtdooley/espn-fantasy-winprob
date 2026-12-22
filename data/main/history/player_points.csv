@@ -11314,12 +11314,12 @@ date,scoring_period,fantasy_team,team_id,player,player_id,slot,opponent,points,c
 2026-12-19,61,Tyrese's,1,Aaron Nesmith,4396909,BE,,0.0,False
 2026-12-19,61,Tyrese's,1,Morez Johnson Jr.,4873153,F,CHI,51.0,True
 2026-12-19,61,Tyrese's,1,DeMar DeRozan,3978,F,LAL,15.0,True
-2026-12-20,62,Flashy like Primo,8,Luka Doncic,3945274,BE,None,0.0,False
+2026-12-20,62,Flashy like Primo,8,Luka Doncic,3945274,BE,,0.0,False
 2026-12-20,62,Flashy like Primo,8,Devin Booker,3136193,G,MEM,59.0,True
 2026-12-20,62,Flashy like Primo,8,Anthony Davis,6583,F,BKN,60.0,True
-2026-12-20,62,Flashy like Primo,8,Naz Reid,4396971,BE,None,0.0,False
+2026-12-20,62,Flashy like Primo,8,Naz Reid,4396971,BE,,0.0,False
 2026-12-20,62,Flashy like Primo,8,Tyler Herro,4395725,G,GSW,0.0,True
-2026-12-20,62,Flashy like Primo,8,Caleb Wilson,5095151,IR,None,0.0,False
+2026-12-20,62,Flashy like Primo,8,Caleb Wilson,5095151,IR,,0.0,False
 2026-12-20,62,Flashy like Primo,8,Ivica Zubac,4017837,C,LAC,37.0,True
 2026-12-20,62,Flashy like Primo,8,CJ McCollum,2490149,UT,OKC,0.0,True
 2026-12-20,62,Flashy like Primo,8,Darius Acuff Jr.,5142620,G,MIA,53.0,True
@@ -11328,43 +11328,43 @@ date,scoring_period,fantasy_team,team_id,player,player_id,slot,opponent,points,c
 2026-12-20,62,Flashy like Primo,8,Jared McCain,4683778,UT,ATL,32.0,True
 2026-12-20,62,Flashy like Primo,8,Saddiq Bey,4397136,F,SAS,10.0,True
 2026-12-20,62,Flashy like Primo,8,Isaiah Joe,4395702,UT,BOS,6.0,True
-2026-12-20,62,Flashy like Primo,8,Tristan da Silva,4702382,BE,None,0.0,False
-2026-12-20,62,Flashy like Primo,8,Zaccharie Risacher,5211175,BE,None,0.0,False
-2026-12-20,62,you know what to do with that,5,Nikola Jokic,3112335,UT,None,0.0,True
+2026-12-20,62,Flashy like Primo,8,Tristan da Silva,4702382,BE,,0.0,False
+2026-12-20,62,Flashy like Primo,8,Zaccharie Risacher,5211175,BE,,0.0,False
+2026-12-20,62,you know what to do with that,5,Nikola Jokic,3112335,UT,,0.0,True
 2026-12-20,62,you know what to do with that,5,Alperen Sengun,4871144,C,TOR,60.0,True
-2026-12-20,62,you know what to do with that,5,Deni Avdija,4683021,UT,None,0.0,True
+2026-12-20,62,you know what to do with that,5,Deni Avdija,4683021,UT,,0.0,True
 2026-12-20,62,you know what to do with that,5,Nickeil Alexander-Walker,4278039,G,OKC,22.0,True
 2026-12-20,62,you know what to do with that,5,Michael Porter Jr.,4278104,F,SAS,27.0,True
 2026-12-20,62,you know what to do with that,5,De'Aaron Fox,4066259,IR,NOP,0.0,False
-2026-12-20,62,you know what to do with that,5,Donovan Clingan,5105565,UT,None,0.0,True
+2026-12-20,62,you know what to do with that,5,Donovan Clingan,5105565,UT,,0.0,True
 2026-12-20,62,you know what to do with that,5,RJ Barrett,4395625,F,HOU,30.0,True
-2026-12-20,62,you know what to do with that,5,Toumani Camara,4431736,BE,None,0.0,False
+2026-12-20,62,you know what to do with that,5,Toumani Camara,4431736,BE,,0.0,False
 2026-12-20,62,you know what to do with that,5,De'Andre Hunter,4065732,F,MIA,32.0,True
-2026-12-20,62,you know what to do with that,5,Tre Jones,4395626,BE,None,0.0,False
-2026-12-20,62,you know what to do with that,5,Naji Marshall,4278594,BE,None,0.0,False
+2026-12-20,62,you know what to do with that,5,Tre Jones,4395626,BE,,0.0,False
+2026-12-20,62,you know what to do with that,5,Naji Marshall,4278594,BE,,0.0,False
 2026-12-20,62,you know what to do with that,5,Reed Sheppard,4711272,G,TOR,19.0,True
 2026-12-20,62,you know what to do with that,5,Duncan Robinson,3157465,G,BOS,39.0,True
 2026-12-20,62,Towns Syndrome,10,Shai Gilgeous-Alexander,4278073,G,ATL,61.0,True
-2026-12-20,62,Towns Syndrome,10,LaMelo Ball,4432816,BE,None,0.0,False
-2026-12-20,62,Towns Syndrome,10,Karl-Anthony Towns,3136195,BE,None,0.0,False
+2026-12-20,62,Towns Syndrome,10,LaMelo Ball,4432816,BE,,0.0,False
+2026-12-20,62,Towns Syndrome,10,Karl-Anthony Towns,3136195,BE,,0.0,False
 2026-12-20,62,Towns Syndrome,10,Lauri Markkanen,4066336,F,CLE,34.0,True
 2026-12-20,62,Towns Syndrome,10,Stephon Castle,4845367,G,NOP,43.0,True
 2026-12-20,62,Towns Syndrome,10,Cameron Boozer,5041935,IR,PHO,0.0,False
-2026-12-20,62,Towns Syndrome,10,VJ Edgecombe,5124612,BE,None,0.0,False
+2026-12-20,62,Towns Syndrome,10,VJ Edgecombe,5124612,BE,,0.0,False
 2026-12-20,62,Towns Syndrome,10,Dillon Brooks,3155526,G,MEM,0.0,True
 2026-12-20,62,Towns Syndrome,10,Jakob Poeltl,3134908,C,HOU,0.0,True
 2026-12-20,62,Towns Syndrome,10,Klay Thompson,6475,F,SAC,22.0,True
 2026-12-20,62,Towns Syndrome,10,Miles Bridges,4066383,F,MEM,35.0,True
 2026-12-20,62,Towns Syndrome,10,Mikel Brown Jr.,5101761,UT,WAS,38.0,True
-2026-12-20,62,Towns Syndrome,10,Bones Hyland,4592492,BE,None,0.0,False
+2026-12-20,62,Towns Syndrome,10,Bones Hyland,4592492,BE,,0.0,False
 2026-12-20,62,Towns Syndrome,10,Keaton Wagler,5254165,UT,IND,23.0,True
 2026-12-20,62,Towns Syndrome,10,Precious Achiuwa,4431679,UT,MIA,11.0,True
 2026-12-20,62,Anything Is Possible,3,Cade Cunningham,4432166,IR,BOS,0.0,False
 2026-12-20,62,Anything Is Possible,3,Domantas Sabonis,3155942,UT,MIA,43.0,True
 2026-12-20,62,Anything Is Possible,3,James Harden,3992,G,UTA,43.0,True
-2026-12-20,62,Anything Is Possible,3,Paolo Banchero,4432573,IR,None,0.0,False
+2026-12-20,62,Anything Is Possible,3,Paolo Banchero,4432573,IR,,0.0,False
 2026-12-20,62,Anything Is Possible,3,Dyson Daniels,4869342,G,OKC,34.0,True
-2026-12-20,62,Anything Is Possible,3,Mikal Bridges,3147657,BE,None,0.0,False
+2026-12-20,62,Anything Is Possible,3,Mikal Bridges,3147657,BE,,0.0,False
 2026-12-20,62,Anything Is Possible,3,Alex Sarr,5160992,C,BKN,33.0,True
 2026-12-20,62,Anything Is Possible,3,AJ Dybantsa,5142718,F,BKN,32.0,True
 2026-12-20,62,Anything Is Possible,3,John Collins,3908845,UT,BOS,30.0,True
@@ -11373,35 +11373,35 @@ date,scoring_period,fantasy_team,team_id,player,player_id,slot,opponent,points,c
 2026-12-20,62,Anything Is Possible,3,Jeremiah Fears,5144091,G,SAS,9.0,True
 2026-12-20,62,Anything Is Possible,3,Julian Champagnie,4592479,BE,NOP,40.0,False
 2026-12-20,62,Anything Is Possible,3,Jaxson Hayes,4397077,BE,CLE,41.0,False
-2026-12-20,62,Anything Is Possible,3,Quentin Grimes,4397014,BE,None,0.0,False
+2026-12-20,62,Anything Is Possible,3,Quentin Grimes,4397014,BE,,0.0,False
 2026-12-20,62,Anything Is Possible,3,Charles Bassey,4397886,UT,MIL,35.0,True
-2026-12-20,62,My Sweet Glorious King,12,Cooper Flagg,5041939,BE,None,0.0,False
+2026-12-20,62,My Sweet Glorious King,12,Cooper Flagg,5041939,BE,,0.0,False
 2026-12-20,62,My Sweet Glorious King,12,Donovan Mitchell,3908809,G,UTA,46.0,True
 2026-12-20,62,My Sweet Glorious King,12,Bam Adebayo,4066261,C,SAC,57.0,True
-2026-12-20,62,My Sweet Glorious King,12,LeBron James,1966,BE,None,0.0,False
+2026-12-20,62,My Sweet Glorious King,12,LeBron James,1966,BE,,0.0,False
 2026-12-20,62,My Sweet Glorious King,12,Trey Murphy III,4397688,G,WAS,39.0,True
 2026-12-20,62,My Sweet Glorious King,12,Kel'el Ware,5105623,UT,GSW,36.0,True
 2026-12-20,62,My Sweet Glorious King,12,Payton Pritchard,4066354,UT,DET,22.0,True
-2026-12-20,62,My Sweet Glorious King,12,Jaden McDaniels,4431671,BE,None,0.0,False
+2026-12-20,62,My Sweet Glorious King,12,Jaden McDaniels,4431671,BE,,0.0,False
 2026-12-20,62,My Sweet Glorious King,12,Jalen Green,4437244,F,SAS,32.0,True
 2026-12-20,62,My Sweet Glorious King,12,Ace Bailey,4873138,F,CLE,39.0,True
 2026-12-20,62,My Sweet Glorious King,12,Andrew Nembhard,4395712,UT,LAC,40.0,True
 2026-12-20,62,My Sweet Glorious King,12,Ajay Mitchell,4900671,IR,ATL,0.0,False
-2026-12-20,62,My Sweet Glorious King,12,Wendell Carter Jr.,4277847,BE,None,0.0,False
+2026-12-20,62,My Sweet Glorious King,12,Wendell Carter Jr.,4277847,BE,,0.0,False
 2026-12-20,62,My Sweet Glorious King,12,Danny Wolf,5107173,F,WAS,19.0,True
-2026-12-20,62,My Sweet Glorious King,12,Landry Shamet,3914044,IR,None,0.0,False
-2026-12-20,62,My Sweet Glorious King,12,Isaac Okoro,4432822,BE,None,0.0,False
+2026-12-20,62,My Sweet Glorious King,12,Landry Shamet,3914044,IR,,0.0,False
+2026-12-20,62,My Sweet Glorious King,12,Isaac Okoro,4432822,BE,,0.0,False
 2026-12-20,62,The Freak and The Felons,11,Giannis Antetokounmpo,3032977,C,SAC,86.0,True
 2026-12-20,62,The Freak and The Felons,11,Trae Young,4277905,G,BKN,33.0,True
 2026-12-20,62,The Freak and The Felons,11,Pascal Siakam,3149673,F,LAC,34.0,True
-2026-12-20,62,The Freak and The Felons,11,Damian Lillard,6606,IR,None,0.0,False
-2026-12-20,62,The Freak and The Felons,11,Ja Morant,4279888,BE,None,0.0,False
+2026-12-20,62,The Freak and The Felons,11,Damian Lillard,6606,IR,,0.0,False
+2026-12-20,62,The Freak and The Felons,11,Ja Morant,4279888,BE,,0.0,False
 2026-12-20,62,The Freak and The Felons,11,Zach LaVine,3064440,G,MIA,41.0,True
-2026-12-20,62,The Freak and The Felons,11,Jonathan Kuminga,4433247,BE,None,0.0,False
+2026-12-20,62,The Freak and The Felons,11,Jonathan Kuminga,4433247,BE,,0.0,False
 2026-12-20,62,The Freak and The Felons,11,Daniss Jenkins,5107199,UT,BOS,36.0,True
 2026-12-20,62,The Freak and The Felons,11,Brice Sensabaugh,5105839,F,CLE,16.0,True
 2026-12-20,62,The Freak and The Felons,11,Ryan Rollins,4591725,UT,GSW,55.0,True
-2026-12-20,62,The Freak and The Felons,11,Tyrese Maxey,4431678,BE,None,0.0,False
+2026-12-20,62,The Freak and The Felons,11,Tyrese Maxey,4431678,BE,,0.0,False
 2026-12-20,62,The Freak and The Felons,11,Keyonte George,4433627,G,CLE,51.0,True
 2026-12-20,62,The Freak and The Felons,11,Neemias Queta,4397424,UT,DET,0.0,True
 2026-12-20,62,The Freak and The Felons,11,Aaron Gordon,3064290,BE,IND,0.0,False
@@ -11410,21 +11410,21 @@ date,scoring_period,fantasy_team,team_id,player,player_id,slot,opponent,points,c
 2026-12-20,62,KotaroLivesAlone,6,Amen Thompson,4684740,G,TOR,4.0,True
 2026-12-20,62,KotaroLivesAlone,6,Derrick White,3078576,UT,DET,34.0,True
 2026-12-20,62,KotaroLivesAlone,6,Julius Randle,3064514,F,WAS,28.0,True
-2026-12-20,62,KotaroLivesAlone,6,Franz Wagner,4566434,BE,None,0.0,False
-2026-12-20,62,KotaroLivesAlone,6,Josh Hart,3062679,BE,None,0.0,False
+2026-12-20,62,KotaroLivesAlone,6,Franz Wagner,4566434,BE,,0.0,False
+2026-12-20,62,KotaroLivesAlone,6,Josh Hart,3062679,BE,,0.0,False
 2026-12-20,62,KotaroLivesAlone,6,Darryn Peterson,5041955,G,CLE,0.0,True
 2026-12-20,62,KotaroLivesAlone,6,Myles Turner,3133628,IR,GSW,0.0,False
-2026-12-20,62,KotaroLivesAlone,6,Moussa Diabate,4433249,C,None,0.0,True
-2026-12-20,62,KotaroLivesAlone,6,Christian Braun,4431767,UT,None,0.0,True
-2026-12-20,62,KotaroLivesAlone,6,P.J. Washington,4278078,IR,None,0.0,False
-2026-12-20,62,KotaroLivesAlone,6,Rui Hachimura,4066648,F,None,0.0,True
+2026-12-20,62,KotaroLivesAlone,6,Moussa Diabate,4433249,C,,0.0,True
+2026-12-20,62,KotaroLivesAlone,6,Christian Braun,4431767,UT,,0.0,True
+2026-12-20,62,KotaroLivesAlone,6,P.J. Washington,4278078,IR,,0.0,False
+2026-12-20,62,KotaroLivesAlone,6,Rui Hachimura,4066648,F,,0.0,True
 2026-12-20,62,KotaroLivesAlone,6,Aaron Wiggins,4397183,F,OKC,0.0,True
-2026-12-20,62,KotaroLivesAlone,6,Cameron Johnson,3138196,BE,None,0.0,False
+2026-12-20,62,KotaroLivesAlone,6,Cameron Johnson,3138196,BE,,0.0,False
 2026-12-20,62,KotaroLivesAlone,6,Ousmane Dieng,4997526,UT,GSW,36.0,True
-2026-12-20,62,KotaroLivesAlone,6,Sidy Cissoko,5081727,BE,None,0.0,False
+2026-12-20,62,KotaroLivesAlone,6,Sidy Cissoko,5081727,BE,,0.0,False
 2026-12-20,62,The Galumphs,7,Victor Wembanyama,5104157,UT,NOP,49.0,True
 2026-12-20,62,The Galumphs,7,Kevin Durant,3202,F,TOR,30.0,True
-2026-12-20,62,The Galumphs,7,Austin Reaves,4066457,BE,None,0.0,False
+2026-12-20,62,The Galumphs,7,Austin Reaves,4066457,BE,,0.0,False
 2026-12-20,62,The Galumphs,7,Dejounte Murray,3907497,G,MEM,30.0,True
 2026-12-20,62,The Galumphs,7,Chet Holmgren,4433255,IR,ATL,0.0,False
 2026-12-20,62,The Galumphs,7,Jaren Jackson Jr.,4277961,IR,CLE,22.0,False
@@ -11432,35 +11432,35 @@ date,scoring_period,fantasy_team,team_id,player,player_id,slot,opponent,points,c
 2026-12-20,62,The Galumphs,7,Immanuel Quickley,4395724,G,HOU,39.0,True
 2026-12-20,62,The Galumphs,7,Zach Edey,4600663,UT,PHO,34.0,True
 2026-12-20,62,The Galumphs,7,Day'Ron Sharpe,4432194,C,WAS,21.0,True
-2026-12-20,62,The Galumphs,7,Grayson Allen,3135045,BE,None,0.0,False
-2026-12-20,62,The Galumphs,7,Jrue Holiday,3995,BE,None,0.0,False
+2026-12-20,62,The Galumphs,7,Grayson Allen,3135045,BE,,0.0,False
+2026-12-20,62,The Galumphs,7,Jrue Holiday,3995,BE,,0.0,False
 2026-12-20,62,The Galumphs,7,Cam Spencer,4433083,G,PHO,24.0,True
-2026-12-20,62,The Galumphs,7,Jake LaRavia,4592691,BE,None,0.0,False
-2026-12-20,62,The Galumphs,7,Buddy Hield,2990984,F,None,0.0,True
+2026-12-20,62,The Galumphs,7,Jake LaRavia,4592691,BE,,0.0,False
+2026-12-20,62,The Galumphs,7,Buddy Hield,2990984,F,,0.0,True
 2026-12-20,62,The Galumphs,7,Meleek Thomas,5041951,UT,UTA,7.0,True
-2026-12-20,62,Yong,2,Anthony Edwards,4594268,IR,None,0.0,False
-2026-12-20,62,Yong,2,Jalen Brunson,3934672,BE,None,0.0,False
-2026-12-20,62,Yong,2,Desmond Bane,4066320,BE,None,0.0,False
-2026-12-20,62,Yong,2,Jaylen Brown,3917376,BE,None,0.0,False
-2026-12-20,62,Yong,2,Kon Knueppel,5061575,IR,None,0.0,False
+2026-12-20,62,Yong,2,Anthony Edwards,4594268,IR,,0.0,False
+2026-12-20,62,Yong,2,Jalen Brunson,3934672,BE,,0.0,False
+2026-12-20,62,Yong,2,Desmond Bane,4066320,BE,,0.0,False
+2026-12-20,62,Yong,2,Jaylen Brown,3917376,BE,,0.0,False
+2026-12-20,62,Yong,2,Kon Knueppel,5061575,IR,,0.0,False
 2026-12-20,62,Yong,2,Jarrett Allen,4066328,C,UTA,31.0,True
-2026-12-20,62,Yong,2,Norman Powell,2595516,UT,None,0.0,True
+2026-12-20,62,Yong,2,Norman Powell,2595516,UT,,0.0,True
 2026-12-20,62,Yong,2,Brandin Podziemski,4709138,G,MIL,27.0,True
 2026-12-20,62,Yong,2,Yaxel Lendeborg,5175737,F,MIL,50.0,True
 2026-12-20,62,Yong,2,Kyshawn George,5174563,G,BKN,20.0,True
-2026-12-20,62,Yong,2,Anthony Black,4712849,BE,None,0.0,False
-2026-12-20,62,Yong,2,Jalen Smith,4397189,BE,None,0.0,False
+2026-12-20,62,Yong,2,Anthony Black,4712849,BE,,0.0,False
+2026-12-20,62,Yong,2,Jalen Smith,4397189,BE,,0.0,False
 2026-12-20,62,Yong,2,Kelly Oubre Jr.,3133603,G,LAC,29.0,True
 2026-12-20,62,Yong,2,Tari Eason,4433192,F,TOR,33.0,True
 2026-12-20,62,Yong,2,Jock Landale,3146557,UT,OKC,5.0,True
 2026-12-20,62,Yong,2,Jalen Slawson,4398207,F,LAC,2.0,True
 2026-12-20,62,MVPKNEE,9,Jayson Tatum,4065648,F,DET,50.0,True
-2026-12-20,62,MVPKNEE,9,Jamal Murray,3936299,BE,None,0.0,False
+2026-12-20,62,MVPKNEE,9,Jamal Murray,3936299,BE,,0.0,False
 2026-12-20,62,MVPKNEE,9,Stephen Curry,3975,G,MIL,47.0,True
 2026-12-20,62,MVPKNEE,9,Kawhi Leonard,6450,IR,HOU,0.0,False
-2026-12-20,62,MVPKNEE,9,Brandon Miller,4433287,BE,None,0.0,False
-2026-12-20,62,MVPKNEE,9,Joel Embiid,3059318,BE,None,0.0,False
-2026-12-20,62,MVPKNEE,9,Coby White,4395651,BE,None,0.0,False
+2026-12-20,62,MVPKNEE,9,Brandon Miller,4433287,BE,,0.0,False
+2026-12-20,62,MVPKNEE,9,Joel Embiid,3059318,BE,,0.0,False
+2026-12-20,62,MVPKNEE,9,Coby White,4395651,BE,,0.0,False
 2026-12-20,62,MVPKNEE,9,Fred VanVleet,2991230,G,TOR,37.0,True
 2026-12-20,62,MVPKNEE,9,Jaime Jaquez Jr.,4432848,IR,GSW,0.0,False
 2026-12-20,62,MVPKNEE,9,Isaiah Hartenstein,4222252,C,ATL,37.0,True
@@ -11471,34 +11471,222 @@ date,scoring_period,fantasy_team,team_id,player,player_id,slot,opponent,points,c
 2026-12-20,62,MVPKNEE,9,Luguentz Dort,4397020,UT,OKC,29.0,True
 2026-12-20,62,MVPKNEE,9,Collin Murray-Boyles,5093267,F,HOU,66.0,True
 2026-12-20,62,Don't Ask,4,Jalen Johnson,4701230,IR,OKC,0.0,False
-2026-12-20,62,Don't Ask,4,Josh Giddey,4871145,BE,None,0.0,False
+2026-12-20,62,Don't Ask,4,Josh Giddey,4871145,BE,,0.0,False
 2026-12-20,62,Don't Ask,4,Evan Mobley,4432158,C,UTA,18.0,True
 2026-12-20,62,Don't Ask,4,Darius Garland,4396907,G,IND,35.0,True
-2026-12-20,62,Don't Ask,4,Walker Kessler,4433136,UT,None,0.0,True
-2026-12-20,62,Don't Ask,4,Rudy Gobert,3032976,BE,None,0.0,False
+2026-12-20,62,Don't Ask,4,Walker Kessler,4433136,UT,,0.0,True
+2026-12-20,62,Don't Ask,4,Rudy Gobert,3032976,BE,,0.0,False
 2026-12-20,62,Don't Ask,4,Dylan Harper,5037871,G,NOP,24.0,True
-2026-12-20,62,Don't Ask,4,OG Anunoby,3934719,BE,None,0.0,False
-2026-12-20,62,Don't Ask,4,Ayo Dosunmu,4397002,G,None,0.0,True
-2026-12-20,62,Don't Ask,4,Daniel Gafford,4278049,BE,None,0.0,False
+2026-12-20,62,Don't Ask,4,OG Anunoby,3934719,BE,,0.0,False
+2026-12-20,62,Don't Ask,4,Ayo Dosunmu,4397002,G,,0.0,True
+2026-12-20,62,Don't Ask,4,Daniel Gafford,4278049,BE,,0.0,False
 2026-12-20,62,Don't Ask,4,Brandon Ingram,3913176,F,IND,40.0,True
 2026-12-20,62,Don't Ask,4,Davion Mitchell,4278053,UT,SAC,28.0,True
 2026-12-20,62,Don't Ask,4,Jusuf Nurkic,3102530,UT,CLE,23.0,True
 2026-12-20,62,Don't Ask,4,Tobias Harris,6440,IR,NOP,0.0,False
 2026-12-20,62,Don't Ask,4,Obi Toppin,4278355,F,LAC,33.0,True
-2026-12-20,62,Don't Ask,4,Christian Anderson,5060701,BE,None,0.0,False
+2026-12-20,62,Don't Ask,4,Christian Anderson,5060701,BE,,0.0,False
 2026-12-20,62,Tyrese's,1,Tyrese Haliburton,4396993,IR,LAC,0.0,False
-2026-12-20,62,Tyrese's,1,Kyrie Irving,6442,G,None,0.0,True
+2026-12-20,62,Tyrese's,1,Kyrie Irving,6442,G,,0.0,True
 2026-12-20,62,Tyrese's,1,Zion Williamson,4395628,F,SAS,32.0,True
 2026-12-20,62,Tyrese's,1,Ausar Thompson,4684742,F,BOS,34.0,True
 2026-12-20,62,Tyrese's,1,Cedric Coward,4903027,G,PHO,43.0,True
-2026-12-20,62,Tyrese's,1,Jalen Suggs,4432165,BE,None,0.0,False
+2026-12-20,62,Tyrese's,1,Jalen Suggs,4432165,BE,,0.0,False
 2026-12-20,62,Tyrese's,1,Aday Mara,5174983,UT,ATL,34.0,True
 2026-12-20,62,Tyrese's,1,Derik Queen,4869780,F,SAS,16.0,True
-2026-12-20,62,Tyrese's,1,Matas Buzelis,4711294,BE,None,0.0,False
+2026-12-20,62,Tyrese's,1,Matas Buzelis,4711294,BE,,0.0,False
 2026-12-20,62,Tyrese's,1,Khaman Maluach,5203685,C,MEM,13.0,True
 2026-12-20,62,Tyrese's,1,Onyeka Okongwu,4431680,UT,OKC,61.0,True
 2026-12-20,62,Tyrese's,1,Jalen Duren,4433621,UT,BOS,0.0,True
 2026-12-20,62,Tyrese's,1,Ty Jerome,4065733,IR,PHO,0.0,False
 2026-12-20,62,Tyrese's,1,Aaron Nesmith,4396909,G,LAC,23.0,True
-2026-12-20,62,Tyrese's,1,Morez Johnson Jr.,4873153,BE,None,0.0,False
-2026-12-20,62,Tyrese's,1,DeMar DeRozan,3978,BE,None,0.0,False
+2026-12-20,62,Tyrese's,1,Morez Johnson Jr.,4873153,BE,,0.0,False
+2026-12-20,62,Tyrese's,1,DeMar DeRozan,3978,BE,,0.0,False
+2026-12-21,63,The Galumphs,7,Victor Wembanyama,5104157,IR,MIL,0.0,False
+2026-12-21,63,The Galumphs,7,Kevin Durant,3202,BE,None,0.0,False
+2026-12-21,63,The Galumphs,7,Austin Reaves,4066457,G,IND,16.0,True
+2026-12-21,63,The Galumphs,7,Dejounte Murray,3907497,UT,MIN,30.0,True
+2026-12-21,63,The Galumphs,7,Chet Holmgren,4433255,IR,None,0.0,False
+2026-12-21,63,The Galumphs,7,Jaren Jackson Jr.,4277961,BE,None,0.0,False
+2026-12-21,63,The Galumphs,7,Paul George,4251,F,None,0.0,True
+2026-12-21,63,The Galumphs,7,Immanuel Quickley,4395724,BE,None,0.0,False
+2026-12-21,63,The Galumphs,7,Zach Edey,4600663,UT,NOP,22.0,True
+2026-12-21,63,The Galumphs,7,Day'Ron Sharpe,4432194,C,POR,0.0,True
+2026-12-21,63,The Galumphs,7,Grayson Allen,3135045,UT,PHL,45.0,True
+2026-12-21,63,The Galumphs,7,Jrue Holiday,3995,G,BKN,50.0,True
+2026-12-21,63,The Galumphs,7,Cam Spencer,4433083,G,NOP,34.0,True
+2026-12-21,63,The Galumphs,7,Jake LaRavia,4592691,F,IND,23.0,True
+2026-12-21,63,The Galumphs,7,Buddy Hield,2990984,F,MIA,0.0,True
+2026-12-21,63,The Galumphs,7,Meleek Thomas,5041951,BE,NYK,14.0,False
+2026-12-21,63,Yong,2,Anthony Edwards,4594268,IR,PHO,0.0,False
+2026-12-21,63,Yong,2,Jalen Brunson,3934672,BE,CLE,0.0,False
+2026-12-21,63,Yong,2,Desmond Bane,4066320,G,SAC,54.0,True
+2026-12-21,63,Yong,2,Jaylen Brown,3917376,G,CHA,33.0,True
+2026-12-21,63,Yong,2,Kon Knueppel,5061575,IR,PHL,0.0,False
+2026-12-21,63,Yong,2,Jarrett Allen,4066328,C,NYK,40.0,True
+2026-12-21,63,Yong,2,Norman Powell,2595516,F,MIA,49.0,True
+2026-12-21,63,Yong,2,Brandin Podziemski,4709138,BE,None,0.0,False
+2026-12-21,63,Yong,2,Yaxel Lendeborg,5175737,BE,None,0.0,False
+2026-12-21,63,Yong,2,Kyshawn George,5174563,UT,None,0.0,True
+2026-12-21,63,Yong,2,Anthony Black,4712849,G,SAC,26.0,True
+2026-12-21,63,Yong,2,Jalen Smith,4397189,BE,MIA,0.0,False
+2026-12-21,63,Yong,2,Kelly Oubre Jr.,3133603,F,LAL,22.0,True
+2026-12-21,63,Yong,2,Tari Eason,4433192,UT,None,0.0,True
+2026-12-21,63,Yong,2,Kevin Huerter,4066372,BE,None,0.0,False
+2026-12-21,63,Yong,2,Jose Alvarado,4277869,UT,CLE,31.0,True
+2026-12-21,63,MVPKNEE,9,Jayson Tatum,4065648,UT,None,0.0,True
+2026-12-21,63,MVPKNEE,9,Jamal Murray,3936299,G,LAC,27.0,True
+2026-12-21,63,MVPKNEE,9,Stephen Curry,3975,UT,None,0.0,True
+2026-12-21,63,MVPKNEE,9,Brandon Miller,4433287,F,PHL,20.0,True
+2026-12-21,63,MVPKNEE,9,Joel Embiid,3059318,IR,CHA,0.0,False
+2026-12-21,63,MVPKNEE,9,Coby White,4395651,G,PHL,22.0,True
+2026-12-21,63,MVPKNEE,9,Fred VanVleet,2991230,BE,None,0.0,False
+2026-12-21,63,MVPKNEE,9,Jaime Jaquez Jr.,4432848,IR,SAS,0.0,False
+2026-12-21,63,MVPKNEE,9,Isaiah Hartenstein,4222252,BE,None,0.0,False
+2026-12-21,63,MVPKNEE,9,Brayden Burries,5082206,G,SAS,22.0,True
+2026-12-21,63,MVPKNEE,9,Pelle Larsson,4601025,F,CHI,32.0,True
+2026-12-21,63,MVPKNEE,9,Kingston Flemings,5149077,BE,None,0.0,False
+2026-12-21,63,MVPKNEE,9,Sam Merrill,4066757,UT,NYK,48.0,True
+2026-12-21,63,MVPKNEE,9,Collin Murray-Boyles,5093267,BE,None,0.0,False
+2026-12-21,63,MVPKNEE,9,Ryan Kalkbrenner,4576060,C,PHL,26.0,True
+2026-12-21,63,MVPKNEE,9,Derrick Jones Jr.,3936099,F,LAC,40.0,True
+2026-12-21,63,Towns Syndrome,10,Shai Gilgeous-Alexander,4278073,BE,None,0.0,False
+2026-12-21,63,Towns Syndrome,10,LaMelo Ball,4432816,G,PHO,71.0,True
+2026-12-21,63,Towns Syndrome,10,Karl-Anthony Towns,3136195,C,CLE,54.0,True
+2026-12-21,63,Towns Syndrome,10,Lauri Markkanen,4066336,BE,None,0.0,False
+2026-12-21,63,Towns Syndrome,10,Stephon Castle,4845367,G,MIL,36.0,True
+2026-12-21,63,Towns Syndrome,10,Cameron Boozer,5041935,F,NOP,17.0,True
+2026-12-21,63,Towns Syndrome,10,VJ Edgecombe,5124612,G,CHA,25.0,True
+2026-12-21,63,Towns Syndrome,10,Dillon Brooks,3155526,IR,MIN,0.0,False
+2026-12-21,63,Towns Syndrome,10,Jakob Poeltl,3134908,IR,None,0.0,False
+2026-12-21,63,Towns Syndrome,10,Klay Thompson,6475,F,CHI,51.0,True
+2026-12-21,63,Towns Syndrome,10,Miles Bridges,4066383,F,MIN,40.0,True
+2026-12-21,63,Towns Syndrome,10,Mikel Brown Jr.,5101761,UT,POR,0.0,True
+2026-12-21,63,Towns Syndrome,10,Bones Hyland,4592492,BE,PHO,0.0,False
+2026-12-21,63,Towns Syndrome,10,Keaton Wagler,5254165,UT,DEN,-3.0,True
+2026-12-21,63,Towns Syndrome,10,Kenrich Williams,3133626,BE,None,0.0,False
+2026-12-21,63,Towns Syndrome,10,Robert Williams III,4066211,UT,BKN,6.0,True
+2026-12-21,63,Anything Is Possible,3,Cade Cunningham,4432166,IR,None,0.0,False
+2026-12-21,63,Anything Is Possible,3,Domantas Sabonis,3155942,C,ORL,26.0,True
+2026-12-21,63,Anything Is Possible,3,James Harden,3992,G,NYK,32.0,True
+2026-12-21,63,Anything Is Possible,3,Paolo Banchero,4432573,IR,SAC,0.0,False
+2026-12-21,63,Anything Is Possible,3,Dyson Daniels,4869342,UT,None,0.0,True
+2026-12-21,63,Anything Is Possible,3,Mikal Bridges,3147657,F,CLE,43.0,True
+2026-12-21,63,Anything Is Possible,3,Alex Sarr,5160992,BE,None,0.0,False
+2026-12-21,63,Anything Is Possible,3,AJ Dybantsa,5142718,UT,None,0.0,True
+2026-12-21,63,Anything Is Possible,3,John Collins,3908845,BE,None,0.0,False
+2026-12-21,63,Anything Is Possible,3,Jabari Smith Jr.,4432639,UT,None,0.0,True
+2026-12-21,63,Anything Is Possible,3,Devin Vassell,4395630,G,MIL,0.0,True
+2026-12-21,63,Anything Is Possible,3,Jeremiah Fears,5144091,G,MEM,51.0,True
+2026-12-21,63,Anything Is Possible,3,Julian Champagnie,4592479,F,MIL,17.0,True
+2026-12-21,63,Anything Is Possible,3,Jaxson Hayes,4397077,BE,None,0.0,False
+2026-12-21,63,Anything Is Possible,3,Quentin Grimes,4397014,F,IND,1.0,True
+2026-12-21,63,Anything Is Possible,3,Charles Bassey,4397886,BE,None,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Scottie Barnes,4433134,UT,None,0.0,True
+2026-12-21,63,KotaroLivesAlone,6,Amen Thompson,4684740,BE,None,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Derrick White,3078576,BE,None,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Julius Randle,3064514,F,POR,11.0,True
+2026-12-21,63,KotaroLivesAlone,6,Franz Wagner,4566434,UT,SAC,0.0,True
+2026-12-21,63,KotaroLivesAlone,6,Josh Hart,3062679,G,CLE,25.0,True
+2026-12-21,63,KotaroLivesAlone,6,Darryn Peterson,5041955,BE,None,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Myles Turner,3133628,IR,SAS,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Moussa Diabate,4433249,C,PHL,15.0,True
+2026-12-21,63,KotaroLivesAlone,6,Christian Braun,4431767,G,LAC,11.0,True
+2026-12-21,63,KotaroLivesAlone,6,P.J. Washington,4278078,IR,None,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Rui Hachimura,4066648,F,LAC,34.0,True
+2026-12-21,63,KotaroLivesAlone,6,Aaron Wiggins,4397183,BE,None,0.0,False
+2026-12-21,63,KotaroLivesAlone,6,Cameron Johnson,3138196,F,LAC,22.0,True
+2026-12-21,63,KotaroLivesAlone,6,Ousmane Dieng,4997526,UT,SAS,24.0,True
+2026-12-21,63,KotaroLivesAlone,6,Egor Demin,5175643,G,POR,27.0,True
+2026-12-21,63,The Freak and The Felons,11,Giannis Antetokounmpo,3032977,C,CHI,34.0,True
+2026-12-21,63,The Freak and The Felons,11,Trae Young,4277905,UT,None,0.0,True
+2026-12-21,63,The Freak and The Felons,11,Pascal Siakam,3149673,F,LAL,36.0,True
+2026-12-21,63,The Freak and The Felons,11,Damian Lillard,6606,IR,BKN,0.0,False
+2026-12-21,63,The Freak and The Felons,11,Ja Morant,4279888,G,BKN,21.0,True
+2026-12-21,63,The Freak and The Felons,11,Zach LaVine,3064440,G,ORL,14.0,True
+2026-12-21,63,The Freak and The Felons,11,Jonathan Kuminga,4433247,F,PHO,16.0,True
+2026-12-21,63,The Freak and The Felons,11,Daniss Jenkins,5107199,BE,None,0.0,False
+2026-12-21,63,The Freak and The Felons,11,Brice Sensabaugh,5105839,BE,None,0.0,False
+2026-12-21,63,The Freak and The Felons,11,Ryan Rollins,4591725,UT,SAS,42.0,True
+2026-12-21,63,The Freak and The Felons,11,Tyrese Maxey,4431678,G,CHA,27.0,True
+2026-12-21,63,The Freak and The Felons,11,Keyonte George,4433627,UT,None,0.0,True
+2026-12-21,63,The Freak and The Felons,11,Neemias Queta,4397424,BE,None,0.0,False
+2026-12-21,63,The Freak and The Felons,11,Aaron Gordon,3064290,F,DEN,15.0,True
+2026-12-21,63,The Freak and The Felons,11,Paul Reed,4278562,BE,None,0.0,False
+2026-12-21,63,Flashy like Primo,8,Luka Doncic,3945274,G,IND,59.0,True
+2026-12-21,63,Flashy like Primo,8,Devin Booker,3136193,G,MIN,47.0,True
+2026-12-21,63,Flashy like Primo,8,Anthony Davis,6583,UT,None,0.0,True
+2026-12-21,63,Flashy like Primo,8,Naz Reid,4396971,C,PHL,32.0,True
+2026-12-21,63,Flashy like Primo,8,Tyler Herro,4395725,UT,SAS,0.0,True
+2026-12-21,63,Flashy like Primo,8,Caleb Wilson,5095151,IR,MIA,0.0,False
+2026-12-21,63,Flashy like Primo,8,Ivica Zubac,4017837,UT,LAL,15.0,True
+2026-12-21,63,Flashy like Primo,8,CJ McCollum,2490149,BE,None,0.0,False
+2026-12-21,63,Flashy like Primo,8,Darius Acuff Jr.,5142620,G,ORL,26.0,True
+2026-12-21,63,Flashy like Primo,8,Peyton Watson,4576087,F,NYK,0.0,True
+2026-12-21,63,Flashy like Primo,8,Jimmy Butler III,6430,IR,None,0.0,False
+2026-12-21,63,Flashy like Primo,8,Jared McCain,4683778,BE,None,0.0,False
+2026-12-21,63,Flashy like Primo,8,Saddiq Bey,4397136,F,MEM,23.0,True
+2026-12-21,63,Flashy like Primo,8,Isaiah Joe,4395702,BE,None,0.0,False
+2026-12-21,63,Flashy like Primo,8,Tristan da Silva,4702382,F,SAC,25.0,True
+2026-12-21,63,Flashy like Primo,8,Zaccharie Risacher,5211175,BE,None,0.0,False
+2026-12-21,63,Tyrese's,1,Tyrese Haliburton,4396993,IR,LAL,0.0,False
+2026-12-21,63,Tyrese's,1,Kyrie Irving,6442,UT,None,0.0,True
+2026-12-21,63,Tyrese's,1,Zion Williamson,4395628,C,MEM,20.0,True
+2026-12-21,63,Tyrese's,1,Ausar Thompson,4684742,UT,None,0.0,True
+2026-12-21,63,Tyrese's,1,Cedric Coward,4903027,G,NOP,36.0,True
+2026-12-21,63,Tyrese's,1,Jalen Suggs,4432165,G,SAC,49.0,True
+2026-12-21,63,Tyrese's,1,Aday Mara,5174983,BE,None,0.0,False
+2026-12-21,63,Tyrese's,1,Derik Queen,4869780,F,MEM,19.0,True
+2026-12-21,63,Tyrese's,1,Matas Buzelis,4711294,F,MIA,29.0,True
+2026-12-21,63,Tyrese's,1,Khaman Maluach,5203685,UT,MIN,25.0,True
+2026-12-21,63,Tyrese's,1,Onyeka Okongwu,4431680,BE,None,0.0,False
+2026-12-21,63,Tyrese's,1,Jalen Duren,4433621,BE,None,0.0,False
+2026-12-21,63,Tyrese's,1,Ty Jerome,4065733,IR,NOP,0.0,False
+2026-12-21,63,Tyrese's,1,Aaron Nesmith,4396909,G,LAL,42.0,True
+2026-12-21,63,Tyrese's,1,Morez Johnson Jr.,4873153,BE,None,0.0,False
+2026-12-21,63,Tyrese's,1,DeMar DeRozan,3978,F,LAC,16.0,True
+2026-12-21,63,My Sweet Glorious King,12,Cooper Flagg,5041939,BE,None,0.0,False
+2026-12-21,63,My Sweet Glorious King,12,Donovan Mitchell,3908809,G,NYK,27.0,True
+2026-12-21,63,My Sweet Glorious King,12,Bam Adebayo,4066261,UT,CHI,36.0,True
+2026-12-21,63,My Sweet Glorious King,12,LeBron James,1966,F,CHA,51.0,True
+2026-12-21,63,My Sweet Glorious King,12,Trey Murphy III,4397688,IR,POR,0.0,False
+2026-12-21,63,My Sweet Glorious King,12,Kel'el Ware,5105623,UT,SAS,30.0,True
+2026-12-21,63,My Sweet Glorious King,12,Payton Pritchard,4066354,BE,None,0.0,False
+2026-12-21,63,My Sweet Glorious King,12,Jaden McDaniels,4431671,F,PHO,23.0,True
+2026-12-21,63,My Sweet Glorious King,12,Jalen Green,4437244,F,MEM,31.0,True
+2026-12-21,63,My Sweet Glorious King,12,Ace Bailey,4873138,BE,None,0.0,False
+2026-12-21,63,My Sweet Glorious King,12,Andrew Nembhard,4395712,G,LAL,30.0,True
+2026-12-21,63,My Sweet Glorious King,12,Wendell Carter Jr.,4277847,C,SAC,32.0,True
+2026-12-21,63,My Sweet Glorious King,12,Landry Shamet,3914044,IR,CLE,0.0,False
+2026-12-21,63,My Sweet Glorious King,12,Isaac Okoro,4432822,G,MIA,4.0,True
+2026-12-21,63,My Sweet Glorious King,12,Ja'Kobe Walter,4684272,BE,None,0.0,False
+2026-12-21,63,My Sweet Glorious King,12,Brook Lopez,3448,UT,DEN,28.0,True
+2026-12-21,63,you know what to do with that,5,Nikola Jokic,3112335,UT,LAC,54.0,True
+2026-12-21,63,you know what to do with that,5,Alperen Sengun,4871144,UT,None,0.0,True
+2026-12-21,63,you know what to do with that,5,Deni Avdija,4683021,F,BKN,17.0,True
+2026-12-21,63,you know what to do with that,5,Nickeil Alexander-Walker,4278039,G,None,0.0,True
+2026-12-21,63,you know what to do with that,5,Michael Porter Jr.,4278104,F,MEM,15.0,True
+2026-12-21,63,you know what to do with that,5,De'Aaron Fox,4066259,IR,MIL,0.0,False
+2026-12-21,63,you know what to do with that,5,Donovan Clingan,5105565,C,BKN,27.0,True
+2026-12-21,63,you know what to do with that,5,RJ Barrett,4395625,G,None,0.0,True
+2026-12-21,63,you know what to do with that,5,Toumani Camara,4431736,F,BKN,19.0,True
+2026-12-21,63,you know what to do with that,5,De'Andre Hunter,4065732,UT,ORL,30.0,True
+2026-12-21,63,you know what to do with that,5,Tre Jones,4395626,G,MIA,19.0,True
+2026-12-21,63,you know what to do with that,5,Naji Marshall,4278594,BE,None,0.0,False
+2026-12-21,63,you know what to do with that,5,Reed Sheppard,4711272,BE,None,0.0,False
+2026-12-21,63,you know what to do with that,5,Duncan Robinson,3157465,BE,None,0.0,False
+2026-12-21,63,Don't Ask,4,Jalen Johnson,4701230,IR,None,0.0,False
+2026-12-21,63,Don't Ask,4,Josh Giddey,4871145,UT,MIA,57.0,True
+2026-12-21,63,Don't Ask,4,Evan Mobley,4432158,F,NYK,46.0,True
+2026-12-21,63,Don't Ask,4,Darius Garland,4396907,G,DEN,0.0,True
+2026-12-21,63,Don't Ask,4,Walker Kessler,4433136,UT,IND,51.0,True
+2026-12-21,63,Don't Ask,4,Rudy Gobert,3032976,C,PHO,35.0,True
+2026-12-21,63,Don't Ask,4,Dylan Harper,5037871,G,MIL,50.0,True
+2026-12-21,63,Don't Ask,4,OG Anunoby,3934719,F,CLE,24.0,True
+2026-12-21,63,Don't Ask,4,Ayo Dosunmu,4397002,G,PHO,4.0,True
+2026-12-21,63,Don't Ask,4,Daniel Gafford,4278049,BE,None,0.0,False
+2026-12-21,63,Don't Ask,4,Brandon Ingram,3913176,F,DEN,6.0,True
+2026-12-21,63,Don't Ask,4,Davion Mitchell,4278053,UT,CHI,29.0,True
+2026-12-21,63,Don't Ask,4,Jusuf Nurkic,3102530,BE,None,0.0,False
+2026-12-21,63,Don't Ask,4,Tobias Harris,6440,BE,MIL,32.0,False
+2026-12-21,63,Don't Ask,4,Bennett Stirtz,5241364,BE,None,0.0,False

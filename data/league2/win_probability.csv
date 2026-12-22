@@ -1,7 +1,7 @@
 run_date,matchup_period,home_team,away_team,home_banked,away_banked,home_exp_remaining,away_exp_remaining,home_exp_games,away_exp_games,home_exp_total,away_exp_total,z,home_win_prob,away_win_prob,sd_pct,sd_basis,matchup_start,matchup_end
-2026-12-21,10,Lil Dicky Ball,"Old Heads, Young Blood",0.0,0.0,1248.9,1230.1,39,38,1248.9,1230.1,0.043,0.5171,0.4829,0.25,remaining,2026-12-21,2026-12-27
-2026-12-21,10,Aspiration Risk,T's Top Team,0.0,0.0,1174.4,1088.5,38,36,1174.4,1088.5,0.215,0.585,0.415,0.25,remaining,2026-12-21,2026-12-27
-2026-12-21,10,Victor Krum,Jared Dubley,0.0,0.0,1129.0,1429.4,36,40,1129.0,1429.4,-0.66,0.2547,0.7453,0.25,remaining,2026-12-21,2026-12-27
-2026-12-21,10,BLACK FLAGG,lee lee,0.0,0.0,1337.7,1269.3,39,40,1337.7,1269.3,0.148,0.559,0.441,0.25,remaining,2026-12-21,2026-12-27
-2026-12-21,10,the emergency room,Brunson’s Burners,0.0,0.0,1228.2,1393.3,39,40,1228.2,1393.3,-0.355,0.3611,0.6389,0.25,remaining,2026-12-21,2026-12-27
-2026-12-21,10,Only Franz,acuffing season,0.0,0.0,1587.5,1284.0,47,39,1587.5,1284.0,0.595,0.7239,0.2761,0.25,remaining,2026-12-21,2026-12-27
+2026-12-22,10,Lil Dicky Ball,"Old Heads, Young Blood",308.0,183.0,1129.2,1234.6,35,35,1437.2,1417.6,0.047,0.5186,0.4814,0.25,remaining,2026-12-21,2026-12-27
+2026-12-22,10,Aspiration Risk,T's Top Team,179.0,98.0,1028.6,961.2,33,30,1207.6,1059.2,0.422,0.6634,0.3366,0.25,remaining,2026-12-21,2026-12-27
+2026-12-22,10,Victor Krum,Jared Dubley,158.0,100.0,901.7,1185.2,29,34,1059.7,1285.2,-0.606,0.2723,0.7277,0.25,remaining,2026-12-21,2026-12-27
+2026-12-22,10,BLACK FLAGG,lee lee,227.0,260.0,1218.2,1028.8,35,32,1445.2,1288.8,0.392,0.6526,0.3474,0.25,remaining,2026-12-21,2026-12-27
+2026-12-22,10,the emergency room,Brunson’s Burners,112.0,312.0,1020.1,1150.2,32,33,1132.1,1462.2,-0.859,0.1952,0.8048,0.25,remaining,2026-12-21,2026-12-27
+2026-12-22,10,Only Franz,acuffing season,230.0,274.0,1187.6,1123.3,36,34,1417.6,1397.3,0.05,0.5199,0.4801,0.25,remaining,2026-12-21,2026-12-27
