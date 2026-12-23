@@ -1,44 +1,4 @@
 fantasy_team,player,player_id,scoring_period,in_current_matchup,game_datetime,opponent
-Anything Is Possible,AJ Dybantsa,5142718,64,True,2026-12-22 16:00:00,TOR
-Anything Is Possible,Alex Sarr,5160992,64,True,2026-12-22 16:00:00,TOR
-Flashy like Primo,Anthony Davis,6583,64,True,2026-12-22 16:00:00,TOR
-MVPKNEE,Collin Murray-Boyles,5093267,64,True,2026-12-22 16:00:00,WAS
-The Galumphs,Immanuel Quickley,4395724,64,True,2026-12-22 16:00:00,WAS
-My Sweet Glorious King,Ja'Kobe Walter,4684272,64,True,2026-12-22 16:00:00,WAS
-Towns Syndrome,Jakob Poeltl,3134908,64,True,2026-12-22 16:00:00,WAS
-MVPKNEE,Jamal Shead,4432241,64,True,2026-12-22 16:00:00,WAS
-Yong,Kyshawn George,5174563,64,True,2026-12-22 16:00:00,TOR
-you know what to do with that,RJ Barrett,4395625,64,True,2026-12-22 16:00:00,WAS
-KotaroLivesAlone,Scottie Barnes,4433134,64,True,2026-12-22 16:00:00,WAS
-The Freak and The Felons,Trae Young,4277905,64,True,2026-12-22 16:00:00,TOR
-Tyrese's,Aday Mara,5174983,64,True,2026-12-22 17:00:00,DET
-Tyrese's,Ausar Thompson,4684742,64,True,2026-12-22 17:00:00,OKC
-Don't Ask,Bennett Stirtz,5241364,64,True,2026-12-22 17:00:00,DET
-Anything Is Possible,Cade Cunningham,4432166,64,True,2026-12-22 17:00:00,OKC
-The Galumphs,Chet Holmgren,4433255,64,True,2026-12-22 17:00:00,DET
-The Freak and The Felons,Daniss Jenkins,5107199,64,True,2026-12-22 17:00:00,OKC
-you know what to do with that,Duncan Robinson,3157465,64,True,2026-12-22 17:00:00,OKC
-MVPKNEE,Isaiah Hartenstein,4222252,64,True,2026-12-22 17:00:00,DET
-Flashy like Primo,Isaiah Joe,4395702,64,True,2026-12-22 17:00:00,OKC
-Tyrese's,Jalen Duren,4433621,64,True,2026-12-22 17:00:00,OKC
-Flashy like Primo,Jared McCain,4683778,64,True,2026-12-22 17:00:00,DET
-Anything Is Possible,John Collins,3908845,64,True,2026-12-22 17:00:00,OKC
-Towns Syndrome,Kenrich Williams,3133626,64,True,2026-12-22 17:00:00,DET
-Yong,Kevin Huerter,4066372,64,True,2026-12-22 17:00:00,OKC
-The Freak and The Felons,Paul Reed,4278562,64,True,2026-12-22 17:00:00,OKC
-Towns Syndrome,Shai Gilgeous-Alexander,4278073,64,True,2026-12-22 17:00:00,DET
-Yong,Brandin Podziemski,4709138,64,True,2026-12-22 19:30:00,DAL
-Anything Is Possible,Charles Bassey,4397886,64,True,2026-12-22 19:30:00,DAL
-My Sweet Glorious King,Cooper Flagg,5041939,64,True,2026-12-22 19:30:00,GSW
-Don't Ask,Daniel Gafford,4278049,64,True,2026-12-22 19:30:00,GSW
-Flashy like Primo,Jimmy Butler III,6430,64,True,2026-12-22 19:30:00,DAL
-Tyrese's,Kyrie Irving,6442,64,True,2026-12-22 19:30:00,GSW
-Tyrese's,Morez Johnson Jr.,4873153,64,True,2026-12-22 19:30:00,GSW
-you know what to do with that,Naji Marshall,4278594,64,True,2026-12-22 19:30:00,GSW
-KotaroLivesAlone,P.J. Washington,4278078,64,True,2026-12-22 19:30:00,GSW
-MVPKNEE,Stephen Curry,3975,64,True,2026-12-22 19:30:00,DAL
-Yong,Yaxel Lendeborg,5175737,64,True,2026-12-22 19:30:00,DAL
-Flashy like Primo,Zaccharie Risacher,5211175,64,True,2026-12-22 19:30:00,GSW
 Anything Is Possible,AJ Dybantsa,5142718,65,True,2026-12-23 16:00:00,CLE
 KotaroLivesAlone,Aaron Wiggins,4397183,65,True,2026-12-23 16:00:00,DET
 Anything Is Possible,Alex Sarr,5160992,65,True,2026-12-23 16:00:00,CLE
@@ -134,7 +94,6 @@ The Galumphs,Paul George,4251,65,True,2026-12-23 16:30:00,POR
 My Sweet Glorious King,Payton Pritchard,4066354,65,True,2026-12-23 16:30:00,POR
 MVPKNEE,Pelle Larsson,4601025,65,True,2026-12-23 16:30:00,CHI
 you know what to do with that,Reed Sheppard,4711272,65,True,2026-12-23 16:30:00,PHL
-Towns Syndrome,Robert Williams III,4066211,65,True,2026-12-23 16:30:00,BOS
 Towns Syndrome,Stephon Castle,4845367,65,True,2026-12-23 16:30:00,BKN
 Yong,Tari Eason,4433192,65,True,2026-12-23 16:30:00,PHL
 Don't Ask,Tobias Harris,6440,65,True,2026-12-23 16:30:00,BKN
@@ -220,6 +179,7 @@ The Freak and The Felons,Zach LaVine,3064440,65,True,2026-12-23 19:00:00,DAL
 The Freak and The Felons,Aaron Gordon,3064290,65,True,2026-12-23 19:30:00,GSW
 Yong,Brandin Podziemski,4709138,65,True,2026-12-23 19:30:00,LAC
 Don't Ask,Brandon Ingram,3913176,65,True,2026-12-23 19:30:00,GSW
+Towns Syndrome,Brandon Williams,4397040,65,True,2026-12-23 19:30:00,LAC
 My Sweet Glorious King,Brook Lopez,3448,65,True,2026-12-23 19:30:00,GSW
 Anything Is Possible,Charles Bassey,4397886,65,True,2026-12-23 19:30:00,LAC
 Don't Ask,Darius Garland,4396907,65,True,2026-12-23 19:30:00,GSW
@@ -276,6 +236,7 @@ Towns Syndrome,LaMelo Ball,4432816,67,True,2026-12-25 17:00:00,OKC
 Don't Ask,Rudy Gobert,3032976,67,True,2026-12-25 17:00:00,OKC
 Towns Syndrome,Shai Gilgeous-Alexander,4278073,67,True,2026-12-25 17:00:00,MIN
 Yong,Brandin Podziemski,4709138,67,True,2026-12-25 19:30:00,DEN
+Towns Syndrome,Brandon Williams,4397040,67,True,2026-12-25 19:30:00,DEN
 KotaroLivesAlone,Cameron Johnson,3138196,67,True,2026-12-25 19:30:00,GSW
 Anything Is Possible,Charles Bassey,4397886,67,True,2026-12-25 19:30:00,DEN
 KotaroLivesAlone,Christian Braun,4431767,67,True,2026-12-25 19:30:00,GSW
@@ -296,7 +257,6 @@ you know what to do with that,Donovan Clingan,5105565,68,True,2026-12-26 10:00:0
 The Freak and The Felons,Ja Morant,4279888,68,True,2026-12-26 10:00:00,WAS
 The Galumphs,Jrue Holiday,3995,68,True,2026-12-26 10:00:00,WAS
 Yong,Kyshawn George,5174563,68,True,2026-12-26 10:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,68,True,2026-12-26 10:00:00,WAS
 you know what to do with that,Toumani Camara,4431736,68,True,2026-12-26 10:00:00,WAS
 The Freak and The Felons,Trae Young,4277905,68,True,2026-12-26 10:00:00,POR
 KotaroLivesAlone,Aaron Wiggins,4397183,68,True,2026-12-26 12:30:00,CHA
@@ -491,7 +451,6 @@ MVPKNEE,Kingston Flemings,5149077,69,True,2026-12-27 16:00:00,SAS
 you know what to do with that,Nickeil Alexander-Walker,4278039,69,True,2026-12-27 16:00:00,SAS
 Tyrese's,Onyeka Okongwu,4431680,69,True,2026-12-27 16:00:00,SAS
 The Freak and The Felons,Paul Reed,4278562,69,True,2026-12-27 16:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,69,True,2026-12-27 16:00:00,DET
 Towns Syndrome,Stephon Castle,4845367,69,True,2026-12-27 16:00:00,ATL
 Don't Ask,Tobias Harris,6440,69,True,2026-12-27 16:00:00,ATL
 you know what to do with that,Toumani Camara,4431736,69,True,2026-12-27 16:00:00,DET
@@ -513,6 +472,7 @@ Yong,Anthony Edwards,4594268,69,True,2026-12-27 17:30:00,GSW
 Don't Ask,Ayo Dosunmu,4397002,69,True,2026-12-27 17:30:00,GSW
 Towns Syndrome,Bones Hyland,4592492,69,True,2026-12-27 17:30:00,GSW
 Yong,Brandin Podziemski,4709138,69,True,2026-12-27 17:30:00,MIN
+Towns Syndrome,Brandon Williams,4397040,69,True,2026-12-27 17:30:00,MIN
 Anything Is Possible,Charles Bassey,4397886,69,True,2026-12-27 17:30:00,MIN
 My Sweet Glorious King,Jaden McDaniels,4431671,69,True,2026-12-27 17:30:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,69,True,2026-12-27 17:30:00,MIN
@@ -566,6 +526,7 @@ The Galumphs,Paul George,4251,70,False,2026-12-28 17:00:00,CLE
 My Sweet Glorious King,Payton Pritchard,4066354,70,False,2026-12-28 17:00:00,CLE
 Flashy like Primo,Peyton Watson,4576087,70,False,2026-12-28 17:00:00,BOS
 Yong,Brandin Podziemski,4709138,70,False,2026-12-28 18:00:00,PHO
+Towns Syndrome,Brandon Williams,4397040,70,False,2026-12-28 18:00:00,PHO
 Anything Is Possible,Charles Bassey,4397886,70,False,2026-12-28 18:00:00,PHO
 The Galumphs,Dejounte Murray,3907497,70,False,2026-12-28 18:00:00,GSW
 Flashy like Primo,Devin Booker,3136193,70,False,2026-12-28 18:00:00,GSW
@@ -682,7 +643,6 @@ The Galumphs,Jrue Holiday,3995,71,False,2026-12-29 19:00:00,BKN
 KotaroLivesAlone,Julius Randle,3064514,71,False,2026-12-29 19:00:00,POR
 My Sweet Glorious King,LeBron James,1966,71,False,2026-12-29 19:00:00,SAC
 Towns Syndrome,Mikel Brown Jr.,5101761,71,False,2026-12-29 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,71,False,2026-12-29 19:00:00,BKN
 you know what to do with that,Toumani Camara,4431736,71,False,2026-12-29 19:00:00,BKN
 My Sweet Glorious King,Trey Murphy III,4397688,71,False,2026-12-29 19:00:00,POR
 The Freak and The Felons,Tyrese Maxey,4431678,71,False,2026-12-29 19:00:00,SAC
@@ -768,6 +728,7 @@ Towns Syndrome,VJ Edgecombe,5124612,72,False,2026-12-30 18:00:00,PHO
 you know what to do with that,Alperen Sengun,4871144,72,False,2026-12-30 19:00:00,GSW
 KotaroLivesAlone,Amen Thompson,4684740,72,False,2026-12-30 19:00:00,GSW
 Yong,Brandin Podziemski,4709138,72,False,2026-12-30 19:00:00,HOU
+Towns Syndrome,Brandon Williams,4397040,72,False,2026-12-30 19:00:00,HOU
 Anything Is Possible,Charles Bassey,4397886,72,False,2026-12-30 19:00:00,HOU
 MVPKNEE,Fred VanVleet,2991230,72,False,2026-12-30 19:00:00,GSW
 Anything Is Possible,Jabari Smith Jr.,4432639,72,False,2026-12-30 19:00:00,GSW
@@ -1060,6 +1021,7 @@ Towns Syndrome,Shai Gilgeous-Alexander,4278073,75,False,2027-01-02 17:00:00,UTA
 you know what to do with that,Tre Jones,4395626,75,False,2027-01-02 17:00:00,LAL
 Don't Ask,Walker Kessler,4433136,75,False,2027-01-02 17:00:00,CHI
 Yong,Brandin Podziemski,4709138,75,False,2027-01-02 17:30:00,BKN
+Towns Syndrome,Brandon Williams,4397040,75,False,2027-01-02 17:30:00,BKN
 Anything Is Possible,Charles Bassey,4397886,75,False,2027-01-02 17:30:00,BKN
 The Galumphs,Day'Ron Sharpe,4432194,75,False,2027-01-02 17:30:00,GSW
 KotaroLivesAlone,Egor Demin,5175643,75,False,2027-01-02 17:30:00,GSW
@@ -1088,7 +1050,6 @@ The Galumphs,Jrue Holiday,3995,75,False,2027-01-02 19:00:00,BOS
 The Freak and The Felons,Neemias Queta,4397424,75,False,2027-01-02 19:00:00,POR
 The Galumphs,Paul George,4251,75,False,2027-01-02 19:00:00,POR
 My Sweet Glorious King,Payton Pritchard,4066354,75,False,2027-01-02 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,75,False,2027-01-02 19:00:00,BOS
 you know what to do with that,Toumani Camara,4431736,75,False,2027-01-02 19:00:00,BOS
 Tyrese's,Ausar Thompson,4684742,76,False,2027-01-03 14:00:00,DEN
 Anything Is Possible,Cade Cunningham,4432166,76,False,2027-01-03 14:00:00,DEN
@@ -1266,7 +1227,6 @@ Towns Syndrome,Karl-Anthony Towns,3136195,77,False,2027-01-04 19:00:00,POR
 My Sweet Glorious King,Landry Shamet,3914044,77,False,2027-01-04 19:00:00,POR
 Anything Is Possible,Mikal Bridges,3147657,77,False,2027-01-04 19:00:00,POR
 Don't Ask,OG Anunoby,3934719,77,False,2027-01-04 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,77,False,2027-01-04 19:00:00,NYK
 you know what to do with that,Toumani Camara,4431736,77,False,2027-01-04 19:00:00,NYK
 Anything Is Possible,AJ Dybantsa,5142718,78,False,2027-01-05 16:00:00,LAL
 The Freak and The Felons,Aaron Gordon,3064290,78,False,2027-01-05 16:00:00,ORL
@@ -1424,7 +1384,6 @@ Anything Is Possible,Julian Champagnie,4592479,79,False,2027-01-06 17:00:00,IND
 Yong,Kelly Oubre Jr.,3133603,79,False,2027-01-06 17:00:00,SAS
 you know what to do with that,Michael Porter Jr.,4278104,79,False,2027-01-06 17:00:00,POR
 The Freak and The Felons,Pascal Siakam,3149673,79,False,2027-01-06 17:00:00,SAS
-Towns Syndrome,Robert Williams III,4066211,79,False,2027-01-06 17:00:00,NOP
 Flashy like Primo,Saddiq Bey,4397136,79,False,2027-01-06 17:00:00,POR
 Towns Syndrome,Stephon Castle,4845367,79,False,2027-01-06 17:00:00,IND
 Don't Ask,Tobias Harris,6440,79,False,2027-01-06 17:00:00,IND
@@ -1433,6 +1392,7 @@ Tyrese's,Tyrese Haliburton,4396993,79,False,2027-01-06 17:00:00,SAS
 The Galumphs,Victor Wembanyama,5104157,79,False,2027-01-06 17:00:00,IND
 Tyrese's,Zion Williamson,4395628,79,False,2027-01-06 17:00:00,POR
 Yong,Brandin Podziemski,4709138,79,False,2027-01-06 19:00:00,NYK
+Towns Syndrome,Brandon Williams,4397040,79,False,2027-01-06 19:00:00,NYK
 Anything Is Possible,Charles Bassey,4397886,79,False,2027-01-06 19:00:00,NYK
 Yong,Jalen Brunson,3934672,79,False,2027-01-06 19:00:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,79,False,2027-01-06 19:00:00,NYK
@@ -1541,7 +1501,6 @@ KotaroLivesAlone,Myles Turner,3133628,80,False,2027-01-07 17:00:00,LAC
 you know what to do with that,Naji Marshall,4278594,80,False,2027-01-07 17:00:00,POR
 KotaroLivesAlone,Ousmane Dieng,4997526,80,False,2027-01-07 17:00:00,LAC
 KotaroLivesAlone,P.J. Washington,4278078,80,False,2027-01-07 17:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,80,False,2027-01-07 17:00:00,DAL
 The Freak and The Felons,Ryan Rollins,4591725,80,False,2027-01-07 17:00:00,LAC
 you know what to do with that,Toumani Camara,4431736,80,False,2027-01-07 17:00:00,DAL
 Flashy like Primo,Tyler Herro,4395725,80,False,2027-01-07 17:00:00,LAC
@@ -1561,6 +1520,7 @@ The Galumphs,Zach Edey,4600663,80,False,2027-01-07 17:30:00,HOU
 Tyrese's,Ausar Thompson,4684742,80,False,2027-01-07 19:00:00,GSW
 The Galumphs,Austin Reaves,4066457,80,False,2027-01-07 19:00:00,BOS
 Yong,Brandin Podziemski,4709138,80,False,2027-01-07 19:00:00,DET
+Towns Syndrome,Brandon Williams,4397040,80,False,2027-01-07 19:00:00,DET
 The Galumphs,Buddy Hield,2990984,80,False,2027-01-07 19:00:00,SAC
 Anything Is Possible,Cade Cunningham,4432166,80,False,2027-01-07 19:00:00,GSW
 Flashy like Primo,Caleb Wilson,5095151,80,False,2027-01-07 19:00:00,SAC
@@ -1732,6 +1692,7 @@ The Freak and The Felons,Ryan Rollins,4591725,82,False,2027-01-09 16:00:00,IND
 Flashy like Primo,Tyler Herro,4395725,82,False,2027-01-09 16:00:00,IND
 Tyrese's,Tyrese Haliburton,4396993,82,False,2027-01-09 16:00:00,MIL
 Yong,Brandin Podziemski,4709138,82,False,2027-01-09 17:30:00,CHI
+Towns Syndrome,Brandon Williams,4397040,82,False,2027-01-09 17:30:00,CHI
 The Galumphs,Buddy Hield,2990984,82,False,2027-01-09 17:30:00,GSW
 Flashy like Primo,Caleb Wilson,5095151,82,False,2027-01-09 17:30:00,GSW
 Anything Is Possible,Charles Bassey,4397886,82,False,2027-01-09 17:30:00,CHI
@@ -1755,7 +1716,6 @@ The Galumphs,Jrue Holiday,3995,82,False,2027-01-09 19:00:00,CHA
 Yong,Kon Knueppel,5061575,82,False,2027-01-09 19:00:00,POR
 KotaroLivesAlone,Moussa Diabate,4433249,82,False,2027-01-09 19:00:00,POR
 Flashy like Primo,Naz Reid,4396971,82,False,2027-01-09 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,82,False,2027-01-09 19:00:00,CHA
 MVPKNEE,Ryan Kalkbrenner,4576060,82,False,2027-01-09 19:00:00,POR
 you know what to do with that,Toumani Camara,4431736,82,False,2027-01-09 19:00:00,CHA
 The Freak and The Felons,Aaron Gordon,3064290,82,False,2027-01-09 19:30:00,BOS
@@ -2023,6 +1983,7 @@ Tyrese's,Matas Buzelis,4711294,85,False,2027-01-12 18:00:00,UTA
 Yong,Norman Powell,2595516,85,False,2027-01-12 18:00:00,UTA
 you know what to do with that,Tre Jones,4395626,85,False,2027-01-12 18:00:00,UTA
 Yong,Brandin Podziemski,4709138,85,False,2027-01-12 19:00:00,SAC
+Towns Syndrome,Brandon Williams,4397040,85,False,2027-01-12 19:00:00,SAC
 Anything Is Possible,Charles Bassey,4397886,85,False,2027-01-12 19:00:00,SAC
 Flashy like Primo,Darius Acuff Jr.,5142620,85,False,2027-01-12 19:00:00,GSW
 you know what to do with that,De'Andre Hunter,4065732,85,False,2027-01-12 19:00:00,GSW
@@ -2041,7 +2002,6 @@ The Freak and The Felons,Ja Morant,4279888,85,False,2027-01-12 20:00:00,ORL
 Tyrese's,Jalen Suggs,4432165,85,False,2027-01-12 20:00:00,POR
 The Galumphs,Jrue Holiday,3995,85,False,2027-01-12 20:00:00,ORL
 Anything Is Possible,Paolo Banchero,4432573,85,False,2027-01-12 20:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,85,False,2027-01-12 20:00:00,ORL
 you know what to do with that,Toumani Camara,4431736,85,False,2027-01-12 20:00:00,ORL
 Flashy like Primo,Tristan da Silva,4702382,85,False,2027-01-12 20:00:00,POR
 My Sweet Glorious King,Wendell Carter Jr.,4277847,85,False,2027-01-12 20:00:00,POR
@@ -2112,6 +2072,7 @@ Yong,Tari Eason,4433192,86,False,2027-01-13 18:30:00,OKC
 The Galumphs,Austin Reaves,4066457,86,False,2027-01-13 19:00:00,POR
 Yong,Brandin Podziemski,4709138,86,False,2027-01-13 19:00:00,CHA
 MVPKNEE,Brandon Miller,4433287,86,False,2027-01-13 19:00:00,GSW
+Towns Syndrome,Brandon Williams,4397040,86,False,2027-01-13 19:00:00,CHA
 Anything Is Possible,Charles Bassey,4397886,86,False,2027-01-13 19:00:00,CHA
 MVPKNEE,Coby White,4395651,86,False,2027-01-13 19:00:00,GSW
 The Freak and The Felons,Damian Lillard,6606,86,False,2027-01-13 19:00:00,LAL
@@ -2127,7 +2088,6 @@ Flashy like Primo,Luka Doncic,3945274,86,False,2027-01-13 19:00:00,POR
 KotaroLivesAlone,Moussa Diabate,4433249,86,False,2027-01-13 19:00:00,GSW
 Flashy like Primo,Naz Reid,4396971,86,False,2027-01-13 19:00:00,GSW
 Anything Is Possible,Quentin Grimes,4397014,86,False,2027-01-13 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,86,False,2027-01-13 19:00:00,LAL
 MVPKNEE,Ryan Kalkbrenner,4576060,86,False,2027-01-13 19:00:00,GSW
 MVPKNEE,Stephen Curry,3975,86,False,2027-01-13 19:00:00,CHA
 you know what to do with that,Toumani Camara,4431736,86,False,2027-01-13 19:00:00,LAL
@@ -2251,6 +2211,7 @@ Tyrese's,Aaron Nesmith,4396909,88,False,2027-01-15 16:00:00,PHO
 KotaroLivesAlone,Aaron Wiggins,4397183,88,False,2027-01-15 16:00:00,GSW
 My Sweet Glorious King,Andrew Nembhard,4395712,88,False,2027-01-15 16:00:00,PHO
 Yong,Brandin Podziemski,4709138,88,False,2027-01-15 16:00:00,ATL
+Towns Syndrome,Brandon Williams,4397040,88,False,2027-01-15 16:00:00,ATL
 Flashy like Primo,CJ McCollum,2490149,88,False,2027-01-15 16:00:00,GSW
 Anything Is Possible,Charles Bassey,4397886,88,False,2027-01-15 16:00:00,ATL
 The Galumphs,Dejounte Murray,3907497,88,False,2027-01-15 16:00:00,IND
@@ -2330,7 +2291,6 @@ Anything Is Possible,Domantas Sabonis,3155942,88,False,2027-01-15 19:00:00,POR
 you know what to do with that,Donovan Clingan,5105565,88,False,2027-01-15 19:00:00,SAC
 The Freak and The Felons,Ja Morant,4279888,88,False,2027-01-15 19:00:00,SAC
 The Galumphs,Jrue Holiday,3995,88,False,2027-01-15 19:00:00,SAC
-Towns Syndrome,Robert Williams III,4066211,88,False,2027-01-15 19:00:00,SAC
 you know what to do with that,Toumani Camara,4431736,88,False,2027-01-15 19:00:00,SAC
 The Freak and The Felons,Zach LaVine,3064440,88,False,2027-01-15 19:00:00,POR
 The Freak and The Felons,Aaron Gordon,3064290,88,False,2027-01-15 19:30:00,ORL
@@ -2470,7 +2430,6 @@ Towns Syndrome,Kenrich Williams,3133626,90,False,2027-01-17 12:30:00,POR
 Tyrese's,Matas Buzelis,4711294,90,False,2027-01-17 12:30:00,TOR
 Yong,Norman Powell,2595516,90,False,2027-01-17 12:30:00,TOR
 you know what to do with that,RJ Barrett,4395625,90,False,2027-01-17 12:30:00,CHI
-Towns Syndrome,Robert Williams III,4066211,90,False,2027-01-17 12:30:00,OKC
 KotaroLivesAlone,Scottie Barnes,4433134,90,False,2027-01-17 12:30:00,CHI
 Towns Syndrome,Shai Gilgeous-Alexander,4278073,90,False,2027-01-17 12:30:00,POR
 you know what to do with that,Toumani Camara,4431736,90,False,2027-01-17 12:30:00,OKC
@@ -2489,6 +2448,7 @@ Towns Syndrome,Lauri Markkanen,4066336,90,False,2027-01-17 14:00:00,SAC
 The Freak and The Felons,Zach LaVine,3064440,90,False,2027-01-17 14:00:00,UTA
 My Sweet Glorious King,Bam Adebayo,4066261,90,False,2027-01-17 15:00:00,GSW
 Yong,Brandin Podziemski,4709138,90,False,2027-01-17 15:00:00,MIA
+Towns Syndrome,Brandon Williams,4397040,90,False,2027-01-17 15:00:00,MIA
 Anything Is Possible,Charles Bassey,4397886,90,False,2027-01-17 15:00:00,MIA
 Don't Ask,Davion Mitchell,4278053,90,False,2027-01-17 15:00:00,GSW
 The Freak and The Felons,Giannis Antetokounmpo,3032977,90,False,2027-01-17 15:00:00,GSW
@@ -2614,6 +2574,7 @@ Tyrese's,Aaron Nesmith,4396909,92,False,2027-01-19 16:00:00,PHL
 My Sweet Glorious King,Andrew Nembhard,4395712,92,False,2027-01-19 16:00:00,PHL
 Yong,Anthony Black,4712849,92,False,2027-01-19 16:00:00,GSW
 Yong,Brandin Podziemski,4709138,92,False,2027-01-19 16:00:00,ORL
+Towns Syndrome,Brandon Williams,4397040,92,False,2027-01-19 16:00:00,ORL
 The Galumphs,Buddy Hield,2990984,92,False,2027-01-19 16:00:00,TOR
 Flashy like Primo,Caleb Wilson,5095151,92,False,2027-01-19 16:00:00,TOR
 Anything Is Possible,Charles Bassey,4397886,92,False,2027-01-19 16:00:00,ORL
@@ -2658,7 +2619,6 @@ The Freak and The Felons,Ja Morant,4279888,92,False,2027-01-19 16:30:00,MIA
 The Galumphs,Jrue Holiday,3995,92,False,2027-01-19 16:30:00,MIA
 Towns Syndrome,Klay Thompson,6475,92,False,2027-01-19 16:30:00,POR
 MVPKNEE,Pelle Larsson,4601025,92,False,2027-01-19 16:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,92,False,2027-01-19 16:30:00,MIA
 you know what to do with that,Toumani Camara,4431736,92,False,2027-01-19 16:30:00,MIA
 MVPKNEE,Brandon Miller,4433287,92,False,2027-01-19 17:00:00,DAL
 MVPKNEE,Coby White,4395651,92,False,2027-01-19 17:00:00,DAL
@@ -2721,7 +2681,6 @@ Towns Syndrome,Mikel Brown Jr.,5101761,93,False,2027-01-20 16:00:00,CHI
 you know what to do with that,Nickeil Alexander-Walker,4278039,93,False,2027-01-20 16:00:00,POR
 Yong,Norman Powell,2595516,93,False,2027-01-20 16:00:00,BKN
 Tyrese's,Onyeka Okongwu,4431680,93,False,2027-01-20 16:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,93,False,2027-01-20 16:00:00,ATL
 you know what to do with that,Toumani Camara,4431736,93,False,2027-01-20 16:00:00,ATL
 you know what to do with that,Tre Jones,4395626,93,False,2027-01-20 16:00:00,BKN
 My Sweet Glorious King,Trey Murphy III,4397688,93,False,2027-01-20 16:00:00,CHI
@@ -2858,6 +2817,7 @@ KotaroLivesAlone,Rui Hachimura,4066648,94,False,2027-01-21 18:00:00,WAS
 The Freak and The Felons,Trae Young,4277905,94,False,2027-01-21 18:00:00,DEN
 The Galumphs,Austin Reaves,4066457,94,False,2027-01-21 19:00:00,GSW
 Yong,Brandin Podziemski,4709138,94,False,2027-01-21 19:00:00,LAL
+Towns Syndrome,Brandon Williams,4397040,94,False,2027-01-21 19:00:00,LAL
 Anything Is Possible,Charles Bassey,4397886,94,False,2027-01-21 19:00:00,LAL
 The Galumphs,Jake LaRavia,4592691,94,False,2027-01-21 19:00:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,94,False,2027-01-21 19:00:00,LAL
@@ -2902,7 +2862,6 @@ Don't Ask,OG Anunoby,3934719,95,False,2027-01-22 16:00:00,ATL
 Tyrese's,Onyeka Okongwu,4431680,95,False,2027-01-22 16:00:00,NYK
 Anything Is Possible,Paolo Banchero,4432573,95,False,2027-01-22 16:00:00,POR
 you know what to do with that,Reed Sheppard,4711272,95,False,2027-01-22 16:00:00,CHA
-Towns Syndrome,Robert Williams III,4066211,95,False,2027-01-22 16:00:00,ORL
 MVPKNEE,Ryan Kalkbrenner,4576060,95,False,2027-01-22 16:00:00,HOU
 Yong,Tari Eason,4433192,95,False,2027-01-22 16:00:00,CHA
 you know what to do with that,Toumani Camara,4431736,95,False,2027-01-22 16:00:00,ORL
@@ -2977,6 +2936,7 @@ Don't Ask,Tobias Harris,6440,95,False,2027-01-22 18:30:00,MIN
 The Galumphs,Victor Wembanyama,5104157,95,False,2027-01-22 18:30:00,MIN
 The Galumphs,Austin Reaves,4066457,95,False,2027-01-22 19:00:00,SAC
 Yong,Brandin Podziemski,4709138,95,False,2027-01-22 19:00:00,MIL
+Towns Syndrome,Brandon Williams,4397040,95,False,2027-01-22 19:00:00,MIL
 MVPKNEE,Brayden Burries,5082206,95,False,2027-01-22 19:00:00,GSW
 Anything Is Possible,Charles Bassey,4397886,95,False,2027-01-22 19:00:00,MIL
 Flashy like Primo,Darius Acuff Jr.,5142620,95,False,2027-01-22 19:00:00,LAL
@@ -3091,7 +3051,6 @@ Don't Ask,Dylan Harper,5037871,97,False,2027-01-24 12:30:00,POR
 The Freak and The Felons,Ja Morant,4279888,97,False,2027-01-24 12:30:00,SAS
 The Galumphs,Jrue Holiday,3995,97,False,2027-01-24 12:30:00,SAS
 Anything Is Possible,Julian Champagnie,4592479,97,False,2027-01-24 12:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,97,False,2027-01-24 12:30:00,SAS
 Towns Syndrome,Stephon Castle,4845367,97,False,2027-01-24 12:30:00,POR
 Don't Ask,Tobias Harris,6440,97,False,2027-01-24 12:30:00,POR
 you know what to do with that,Toumani Camara,4431736,97,False,2027-01-24 12:30:00,SAS
@@ -3164,6 +3123,7 @@ Don't Ask,OG Anunoby,3934719,97,False,2027-01-24 16:00:00,LAC
 Tyrese's,Aday Mara,5174983,97,False,2027-01-24 17:30:00,GSW
 Don't Ask,Bennett Stirtz,5241364,97,False,2027-01-24 17:30:00,GSW
 Yong,Brandin Podziemski,4709138,97,False,2027-01-24 17:30:00,OKC
+Towns Syndrome,Brandon Williams,4397040,97,False,2027-01-24 17:30:00,OKC
 Anything Is Possible,Charles Bassey,4397886,97,False,2027-01-24 17:30:00,OKC
 The Galumphs,Chet Holmgren,4433255,97,False,2027-01-24 17:30:00,GSW
 MVPKNEE,Isaiah Hartenstein,4222252,97,False,2027-01-24 17:30:00,GSW
@@ -3349,7 +3309,6 @@ you know what to do with that,Donovan Clingan,5105565,99,False,2027-01-26 19:00:
 The Freak and The Felons,Ja Morant,4279888,99,False,2027-01-26 19:00:00,WAS
 The Galumphs,Jrue Holiday,3995,99,False,2027-01-26 19:00:00,WAS
 Yong,Kyshawn George,5174563,99,False,2027-01-26 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,99,False,2027-01-26 19:00:00,WAS
 you know what to do with that,Toumani Camara,4431736,99,False,2027-01-26 19:00:00,WAS
 The Freak and The Felons,Trae Young,4277905,99,False,2027-01-26 19:00:00,POR
 Tyrese's,Aday Mara,5174983,99,False,2027-01-26 20:00:00,LAL
@@ -3464,6 +3423,7 @@ you know what to do with that,Nikola Jokic,3112335,100,False,2027-01-27 18:30:00
 Don't Ask,Rudy Gobert,3032976,100,False,2027-01-27 18:30:00,DEN
 KotaroLivesAlone,Rui Hachimura,4066648,100,False,2027-01-27 18:30:00,MIN
 Yong,Brandin Podziemski,4709138,100,False,2027-01-27 19:00:00,POR
+Towns Syndrome,Brandon Williams,4397040,100,False,2027-01-27 19:00:00,POR
 Anything Is Possible,Charles Bassey,4397886,100,False,2027-01-27 19:00:00,POR
 The Freak and The Felons,Damian Lillard,6606,100,False,2027-01-27 19:00:00,GSW
 you know what to do with that,Deni Avdija,4683021,100,False,2027-01-27 19:00:00,GSW
@@ -3471,7 +3431,6 @@ you know what to do with that,Donovan Clingan,5105565,100,False,2027-01-27 19:00
 The Freak and The Felons,Ja Morant,4279888,100,False,2027-01-27 19:00:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,100,False,2027-01-27 19:00:00,POR
 The Galumphs,Jrue Holiday,3995,100,False,2027-01-27 19:00:00,GSW
-Towns Syndrome,Robert Williams III,4066211,100,False,2027-01-27 19:00:00,GSW
 MVPKNEE,Stephen Curry,3975,100,False,2027-01-27 19:00:00,POR
 you know what to do with that,Toumani Camara,4431736,100,False,2027-01-27 19:00:00,GSW
 Yong,Yaxel Lendeborg,5175737,100,False,2027-01-27 19:00:00,POR
@@ -3549,6 +3508,7 @@ The Galumphs,Zach Edey,4600663,101,False,2027-01-28 17:00:00,OKC
 Tyrese's,Zion Williamson,4395628,101,False,2027-01-28 17:00:00,PHL
 My Sweet Glorious King,Ace Bailey,4873138,101,False,2027-01-28 18:00:00,GSW
 Yong,Brandin Podziemski,4709138,101,False,2027-01-28 18:00:00,UTA
+Towns Syndrome,Brandon Williams,4397040,101,False,2027-01-28 18:00:00,UTA
 The Freak and The Felons,Brice Sensabaugh,5105839,101,False,2027-01-28 18:00:00,GSW
 Anything Is Possible,Charles Bassey,4397886,101,False,2027-01-28 18:00:00,UTA
 KotaroLivesAlone,Darryn Peterson,5041955,101,False,2027-01-28 18:00:00,GSW
@@ -3674,6 +3634,7 @@ you know what to do with that,Nikola Jokic,3112335,103,False,2027-01-30 12:00:00
 KotaroLivesAlone,Rui Hachimura,4066648,103,False,2027-01-30 12:00:00,OKC
 Towns Syndrome,Shai Gilgeous-Alexander,4278073,103,False,2027-01-30 12:00:00,DEN
 Yong,Brandin Podziemski,4709138,103,False,2027-01-30 14:30:00,SAS
+Towns Syndrome,Brandon Williams,4397040,103,False,2027-01-30 14:30:00,SAS
 Anything Is Possible,Charles Bassey,4397886,103,False,2027-01-30 14:30:00,SAS
 you know what to do with that,De'Aaron Fox,4066259,103,False,2027-01-30 14:30:00,GSW
 Anything Is Possible,Devin Vassell,4395630,103,False,2027-01-30 14:30:00,GSW
@@ -3834,7 +3795,6 @@ The Freak and The Felons,Ja Morant,4279888,104,False,2027-01-31 17:00:00,DEN
 MVPKNEE,Jamal Murray,3936299,104,False,2027-01-31 17:00:00,POR
 The Galumphs,Jrue Holiday,3995,104,False,2027-01-31 17:00:00,DEN
 you know what to do with that,Nikola Jokic,3112335,104,False,2027-01-31 17:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,104,False,2027-01-31 17:00:00,DEN
 KotaroLivesAlone,Rui Hachimura,4066648,104,False,2027-01-31 17:00:00,POR
 you know what to do with that,Toumani Camara,4431736,104,False,2027-01-31 17:00:00,DEN
 you know what to do with that,Alperen Sengun,4871144,104,False,2027-01-31 17:30:00,DAL
@@ -3924,6 +3884,7 @@ Towns Syndrome,Lauri Markkanen,4066336,105,False,2027-02-01 18:00:00,CLE
 The Galumphs,Meleek Thomas,5041951,105,False,2027-02-01 18:00:00,UTA
 Flashy like Primo,Peyton Watson,4576087,105,False,2027-02-01 18:00:00,UTA
 Yong,Brandin Podziemski,4709138,105,False,2027-02-01 19:00:00,SAS
+Towns Syndrome,Brandon Williams,4397040,105,False,2027-02-01 19:00:00,SAS
 Anything Is Possible,Charles Bassey,4397886,105,False,2027-02-01 19:00:00,SAS
 you know what to do with that,De'Aaron Fox,4066259,105,False,2027-02-01 19:00:00,GSW
 Anything Is Possible,Devin Vassell,4395630,105,False,2027-02-01 19:00:00,GSW
@@ -4038,7 +3999,6 @@ My Sweet Glorious King,Jaden McDaniels,4431671,106,False,2027-02-02 20:00:00,POR
 The Freak and The Felons,Jonathan Kuminga,4433247,106,False,2027-02-02 20:00:00,POR
 The Galumphs,Jrue Holiday,3995,106,False,2027-02-02 20:00:00,MIN
 Towns Syndrome,LaMelo Ball,4432816,106,False,2027-02-02 20:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,106,False,2027-02-02 20:00:00,MIN
 Don't Ask,Rudy Gobert,3032976,106,False,2027-02-02 20:00:00,POR
 you know what to do with that,Toumani Camara,4431736,106,False,2027-02-02 20:00:00,MIN
 Tyrese's,Aaron Nesmith,4396909,107,False,2027-02-03 16:00:00,ATL
@@ -4109,6 +4069,7 @@ Yong,Tari Eason,4433192,107,False,2027-02-03 18:30:00,UTA
 The Freak and The Felons,Aaron Gordon,3064290,107,False,2027-02-03 19:30:00,GSW
 Yong,Brandin Podziemski,4709138,107,False,2027-02-03 19:30:00,LAC
 Don't Ask,Brandon Ingram,3913176,107,False,2027-02-03 19:30:00,GSW
+Towns Syndrome,Brandon Williams,4397040,107,False,2027-02-03 19:30:00,LAC
 My Sweet Glorious King,Brook Lopez,3448,107,False,2027-02-03 19:30:00,GSW
 Anything Is Possible,Charles Bassey,4397886,107,False,2027-02-03 19:30:00,LAC
 Don't Ask,Darius Garland,4396907,107,False,2027-02-03 19:30:00,GSW
@@ -4236,7 +4197,6 @@ you know what to do with that,Naji Marshall,4278594,108,False,2027-02-04 19:00:0
 you know what to do with that,Nikola Jokic,3112335,108,False,2027-02-04 19:00:00,DAL
 KotaroLivesAlone,P.J. Washington,4278078,108,False,2027-02-04 19:00:00,DEN
 Flashy like Primo,Peyton Watson,4576087,108,False,2027-02-04 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,108,False,2027-02-04 19:00:00,CLE
 Don't Ask,Rudy Gobert,3032976,108,False,2027-02-04 19:00:00,SAC
 KotaroLivesAlone,Rui Hachimura,4066648,108,False,2027-02-04 19:00:00,DAL
 you know what to do with that,Toumani Camara,4431736,108,False,2027-02-04 19:00:00,CLE
@@ -4246,6 +4206,7 @@ KotaroLivesAlone,Aaron Wiggins,4397183,109,False,2027-02-05 16:00:00,BOS
 Tyrese's,Ausar Thompson,4684742,109,False,2027-02-05 16:00:00,PHL
 Yong,Brandin Podziemski,4709138,109,False,2027-02-05 16:00:00,CHA
 MVPKNEE,Brandon Miller,4433287,109,False,2027-02-05 16:00:00,GSW
+Towns Syndrome,Brandon Williams,4397040,109,False,2027-02-05 16:00:00,CHA
 Flashy like Primo,CJ McCollum,2490149,109,False,2027-02-05 16:00:00,BOS
 Anything Is Possible,Cade Cunningham,4432166,109,False,2027-02-05 16:00:00,PHL
 Anything Is Possible,Charles Bassey,4397886,109,False,2027-02-05 16:00:00,CHA
@@ -4352,7 +4313,6 @@ you know what to do with that,Deni Avdija,4683021,110,False,2027-02-06 14:30:00,
 you know what to do with that,Donovan Clingan,5105565,110,False,2027-02-06 14:30:00,MEM
 The Freak and The Felons,Ja Morant,4279888,110,False,2027-02-06 14:30:00,MEM
 The Galumphs,Jrue Holiday,3995,110,False,2027-02-06 14:30:00,MEM
-Towns Syndrome,Robert Williams III,4066211,110,False,2027-02-06 14:30:00,MEM
 you know what to do with that,Toumani Camara,4431736,110,False,2027-02-06 14:30:00,MEM
 Tyrese's,Ty Jerome,4065733,110,False,2027-02-06 14:30:00,POR
 The Galumphs,Zach Edey,4600663,110,False,2027-02-06 14:30:00,POR
@@ -4431,6 +4391,7 @@ The Freak and The Felons,Zach LaVine,3064440,110,False,2027-02-06 19:00:00,PHO
 KotaroLivesAlone,Aaron Wiggins,4397183,111,False,2027-02-07 12:00:00,DEN
 Tyrese's,Ausar Thompson,4684742,111,False,2027-02-07 12:00:00,GSW
 Yong,Brandin Podziemski,4709138,111,False,2027-02-07 12:00:00,DET
+Towns Syndrome,Brandon Williams,4397040,111,False,2027-02-07 12:00:00,DET
 Flashy like Primo,CJ McCollum,2490149,111,False,2027-02-07 12:00:00,DEN
 Anything Is Possible,Cade Cunningham,4432166,111,False,2027-02-07 12:00:00,GSW
 KotaroLivesAlone,Cameron Johnson,3138196,111,False,2027-02-07 12:00:00,ATL
@@ -4597,7 +4558,6 @@ My Sweet Glorious King,Kel'el Ware,5105623,112,False,2027-02-08 17:00:00,ORL
 KotaroLivesAlone,Myles Turner,3133628,112,False,2027-02-08 17:00:00,ORL
 KotaroLivesAlone,Ousmane Dieng,4997526,112,False,2027-02-08 17:00:00,ORL
 Anything Is Possible,Paolo Banchero,4432573,112,False,2027-02-08 17:00:00,MIL
-Towns Syndrome,Robert Williams III,4066211,112,False,2027-02-08 17:00:00,MEM
 The Freak and The Felons,Ryan Rollins,4591725,112,False,2027-02-08 17:00:00,ORL
 you know what to do with that,Toumani Camara,4431736,112,False,2027-02-08 17:00:00,MEM
 Flashy like Primo,Tristan da Silva,4702382,112,False,2027-02-08 17:00:00,MIL
@@ -4669,6 +4629,7 @@ My Sweet Glorious King,Trey Murphy III,4397688,113,False,2027-02-09 16:30:00,MIN
 Tyrese's,Aday Mara,5174983,113,False,2027-02-09 17:00:00,POR
 Don't Ask,Bennett Stirtz,5241364,113,False,2027-02-09 17:00:00,POR
 Yong,Brandin Podziemski,4709138,113,False,2027-02-09 17:00:00,CHI
+Towns Syndrome,Brandon Williams,4397040,113,False,2027-02-09 17:00:00,CHI
 MVPKNEE,Brayden Burries,5082206,113,False,2027-02-09 17:00:00,SAC
 The Galumphs,Buddy Hield,2990984,113,False,2027-02-09 17:00:00,GSW
 Flashy like Primo,Caleb Wilson,5095151,113,False,2027-02-09 17:00:00,GSW
@@ -4705,7 +4666,6 @@ you know what to do with that,Naji Marshall,4278594,113,False,2027-02-09 17:00:0
 Yong,Norman Powell,2595516,113,False,2027-02-09 17:00:00,GSW
 KotaroLivesAlone,Ousmane Dieng,4997526,113,False,2027-02-09 17:00:00,SAC
 KotaroLivesAlone,P.J. Washington,4278078,113,False,2027-02-09 17:00:00,SAS
-Towns Syndrome,Robert Williams III,4066211,113,False,2027-02-09 17:00:00,OKC
 The Freak and The Felons,Ryan Rollins,4591725,113,False,2027-02-09 17:00:00,SAC
 Towns Syndrome,Shai Gilgeous-Alexander,4278073,113,False,2027-02-09 17:00:00,POR
 MVPKNEE,Stephen Curry,3975,113,False,2027-02-09 17:00:00,CHI
@@ -4783,6 +4743,7 @@ The Freak and The Felons,Trae Young,4277905,114,False,2027-02-10 16:00:00,MIA
 Tyrese's,Tyrese Haliburton,4396993,114,False,2027-02-10 16:00:00,CLE
 Tyrese's,Zion Williamson,4395628,114,False,2027-02-10 16:00:00,ATL
 Yong,Brandin Podziemski,4709138,114,False,2027-02-10 16:30:00,BOS
+Towns Syndrome,Brandon Williams,4397040,114,False,2027-02-10 16:30:00,BOS
 Anything Is Possible,Charles Bassey,4397886,114,False,2027-02-10 16:30:00,BOS
 KotaroLivesAlone,Derrick White,3078576,114,False,2027-02-10 16:30:00,GSW
 MVPKNEE,Jayson Tatum,4065648,114,False,2027-02-10 16:30:00,GSW
@@ -4879,7 +4840,6 @@ Tyrese's,Kyrie Irving,6442,115,False,2027-02-11 17:00:00,POR
 Tyrese's,Morez Johnson Jr.,4873153,115,False,2027-02-11 17:00:00,POR
 you know what to do with that,Naji Marshall,4278594,115,False,2027-02-11 17:00:00,POR
 KotaroLivesAlone,P.J. Washington,4278078,115,False,2027-02-11 17:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,115,False,2027-02-11 17:00:00,DAL
 you know what to do with that,Toumani Camara,4431736,115,False,2027-02-11 17:00:00,DAL
 Flashy like Primo,Zaccharie Risacher,5211175,115,False,2027-02-11 17:00:00,POR
 you know what to do with that,Alperen Sengun,4871144,115,False,2027-02-11 17:30:00,SAC
@@ -5054,7 +5014,6 @@ Anything Is Possible,John Collins,3908845,117,False,2027-02-13 12:30:00,POR
 The Galumphs,Jrue Holiday,3995,117,False,2027-02-13 12:30:00,DET
 Yong,Kevin Huerter,4066372,117,False,2027-02-13 12:30:00,POR
 The Freak and The Felons,Paul Reed,4278562,117,False,2027-02-13 12:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,117,False,2027-02-13 12:30:00,DET
 you know what to do with that,Toumani Camara,4431736,117,False,2027-02-13 12:30:00,DET
 Tyrese's,Aday Mara,5174983,117,False,2027-02-13 14:30:00,PHL
 Don't Ask,Bennett Stirtz,5241364,117,False,2027-02-13 14:30:00,PHL
@@ -5095,6 +5054,7 @@ Flashy like Primo,Tyler Herro,4395725,117,False,2027-02-13 16:00:00,WAS
 The Galumphs,Victor Wembanyama,5104157,117,False,2027-02-13 16:00:00,ORL
 My Sweet Glorious King,Wendell Carter Jr.,4277847,117,False,2027-02-13 16:00:00,SAS
 Yong,Brandin Podziemski,4709138,117,False,2027-02-13 17:30:00,NYK
+Towns Syndrome,Brandon Williams,4397040,117,False,2027-02-13 17:30:00,NYK
 Anything Is Possible,Charles Bassey,4397886,117,False,2027-02-13 17:30:00,NYK
 Yong,Jalen Brunson,3934672,117,False,2027-02-13 17:30:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,117,False,2027-02-13 17:30:00,NYK
@@ -5187,7 +5147,6 @@ Don't Ask,Josh Giddey,4871145,118,False,2027-02-14 12:30:00,POR
 The Galumphs,Jrue Holiday,3995,118,False,2027-02-14 12:30:00,CHI
 Tyrese's,Matas Buzelis,4711294,118,False,2027-02-14 12:30:00,POR
 Yong,Norman Powell,2595516,118,False,2027-02-14 12:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,118,False,2027-02-14 12:30:00,CHI
 you know what to do with that,Toumani Camara,4431736,118,False,2027-02-14 12:30:00,CHI
 you know what to do with that,Tre Jones,4395626,118,False,2027-02-14 12:30:00,POR
 Yong,Anthony Edwards,4594268,119,False,2027-02-15 09:00:00,CHA
@@ -5241,6 +5200,7 @@ The Freak and The Felons,Trae Young,4277905,119,False,2027-02-15 16:00:00,PHO
 Tyrese's,Aaron Nesmith,4396909,119,False,2027-02-15 16:30:00,GSW
 My Sweet Glorious King,Andrew Nembhard,4395712,119,False,2027-02-15 16:30:00,GSW
 Yong,Brandin Podziemski,4709138,119,False,2027-02-15 16:30:00,IND
+Towns Syndrome,Brandon Williams,4397040,119,False,2027-02-15 16:30:00,IND
 Anything Is Possible,Charles Bassey,4397886,119,False,2027-02-15 16:30:00,IND
 Flashy like Primo,Ivica Zubac,4017837,119,False,2027-02-15 16:30:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,119,False,2027-02-15 16:30:00,IND
@@ -5339,7 +5299,6 @@ Tyrese's,Matas Buzelis,4711294,120,False,2027-02-16 19:00:00,LAL
 you know what to do with that,Michael Porter Jr.,4278104,120,False,2027-02-16 19:00:00,POR
 Yong,Norman Powell,2595516,120,False,2027-02-16 19:00:00,LAL
 Anything Is Possible,Quentin Grimes,4397014,120,False,2027-02-16 19:00:00,CHI
-Towns Syndrome,Robert Williams III,4066211,120,False,2027-02-16 19:00:00,NOP
 Flashy like Primo,Saddiq Bey,4397136,120,False,2027-02-16 19:00:00,POR
 you know what to do with that,Toumani Camara,4431736,120,False,2027-02-16 19:00:00,NOP
 you know what to do with that,Tre Jones,4395626,120,False,2027-02-16 19:00:00,LAL
@@ -5488,6 +5447,7 @@ Towns Syndrome,Shai Gilgeous-Alexander,4278073,121,False,2027-02-17 18:30:00,BOS
 Tyrese's,Aaron Nesmith,4396909,121,False,2027-02-17 19:00:00,SAC
 My Sweet Glorious King,Andrew Nembhard,4395712,121,False,2027-02-17 19:00:00,SAC
 Yong,Brandin Podziemski,4709138,121,False,2027-02-17 19:00:00,NOP
+Towns Syndrome,Brandon Williams,4397040,121,False,2027-02-17 19:00:00,NOP
 Anything Is Possible,Charles Bassey,4397886,121,False,2027-02-17 19:00:00,NOP
 Flashy like Primo,Darius Acuff Jr.,5142620,121,False,2027-02-17 19:00:00,IND
 you know what to do with that,De'Andre Hunter,4065732,121,False,2027-02-17 19:00:00,IND
@@ -5563,7 +5523,6 @@ Flashy like Primo,Luka Doncic,3945274,122,False,2027-02-18 19:00:00,HOU
 The Freak and The Felons,Pascal Siakam,3149673,122,False,2027-02-18 19:00:00,POR
 Anything Is Possible,Quentin Grimes,4397014,122,False,2027-02-18 19:00:00,HOU
 you know what to do with that,Reed Sheppard,4711272,122,False,2027-02-18 19:00:00,LAL
-Towns Syndrome,Robert Williams III,4066211,122,False,2027-02-18 19:00:00,IND
 Yong,Tari Eason,4433192,122,False,2027-02-18 19:00:00,LAL
 you know what to do with that,Toumani Camara,4431736,122,False,2027-02-18 19:00:00,IND
 Tyrese's,Tyrese Haliburton,4396993,122,False,2027-02-18 19:00:00,POR
@@ -5669,6 +5628,7 @@ you know what to do with that,Tre Jones,4395626,129,False,2027-02-25 17:00:00,AT
 Flashy like Primo,Tyler Herro,4395725,129,False,2027-02-25 17:00:00,WAS
 Tyrese's,Zion Williamson,4395628,129,False,2027-02-25 17:00:00,PHO
 Yong,Brandin Podziemski,4709138,129,False,2027-02-25 19:00:00,DAL
+Towns Syndrome,Brandon Williams,4397040,129,False,2027-02-25 19:00:00,DAL
 Anything Is Possible,Charles Bassey,4397886,129,False,2027-02-25 19:00:00,DAL
 My Sweet Glorious King,Cooper Flagg,5041939,129,False,2027-02-25 19:00:00,GSW
 Don't Ask,Daniel Gafford,4278049,129,False,2027-02-25 19:00:00,GSW
@@ -5778,7 +5738,6 @@ you know what to do with that,Naji Marshall,4278594,130,False,2027-02-26 19:00:0
 you know what to do with that,Nikola Jokic,3112335,130,False,2027-02-26 19:00:00,LAL
 KotaroLivesAlone,P.J. Washington,4278078,130,False,2027-02-26 19:00:00,POR
 Anything Is Possible,Quentin Grimes,4397014,130,False,2027-02-26 19:00:00,DEN
-Towns Syndrome,Robert Williams III,4066211,130,False,2027-02-26 19:00:00,DAL
 KotaroLivesAlone,Rui Hachimura,4066648,130,False,2027-02-26 19:00:00,LAL
 you know what to do with that,Toumani Camara,4431736,130,False,2027-02-26 19:00:00,DAL
 Don't Ask,Walker Kessler,4433136,130,False,2027-02-26 19:00:00,DEN
@@ -5969,7 +5928,6 @@ you know what to do with that,Donovan Clingan,5105565,132,False,2027-02-28 19:30
 The Freak and The Felons,Ja Morant,4279888,132,False,2027-02-28 19:30:00,LAC
 The Galumphs,Jrue Holiday,3995,132,False,2027-02-28 19:30:00,LAC
 Towns Syndrome,Keaton Wagler,5254165,132,False,2027-02-28 19:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,132,False,2027-02-28 19:30:00,LAC
 you know what to do with that,Toumani Camara,4431736,132,False,2027-02-28 19:30:00,LAC
 Tyrese's,Ausar Thompson,4684742,133,False,2027-03-01 16:00:00,CHI
 The Galumphs,Buddy Hield,2990984,133,False,2027-03-01 16:00:00,DET
@@ -6016,6 +5974,7 @@ Tyrese's,Zion Williamson,4395628,133,False,2027-03-01 17:00:00,UTA
 you know what to do with that,Alperen Sengun,4871144,133,False,2027-03-01 17:30:00,GSW
 KotaroLivesAlone,Amen Thompson,4684740,133,False,2027-03-01 17:30:00,GSW
 Yong,Brandin Podziemski,4709138,133,False,2027-03-01 17:30:00,HOU
+Towns Syndrome,Brandon Williams,4397040,133,False,2027-03-01 17:30:00,HOU
 Anything Is Possible,Charles Bassey,4397886,133,False,2027-03-01 17:30:00,HOU
 MVPKNEE,Fred VanVleet,2991230,133,False,2027-03-01 17:30:00,GSW
 Anything Is Possible,Jabari Smith Jr.,4432639,133,False,2027-03-01 17:30:00,GSW
@@ -6101,6 +6060,7 @@ Don't Ask,Ayo Dosunmu,4397002,134,False,2027-03-02 17:00:00,OKC
 Don't Ask,Bennett Stirtz,5241364,134,False,2027-03-02 17:00:00,MIN
 Towns Syndrome,Bones Hyland,4592492,134,False,2027-03-02 17:00:00,OKC
 Yong,Brandin Podziemski,4709138,134,False,2027-03-02 17:00:00,DAL
+Towns Syndrome,Brandon Williams,4397040,134,False,2027-03-02 17:00:00,DAL
 MVPKNEE,Brayden Burries,5082206,134,False,2027-03-02 17:00:00,DET
 Anything Is Possible,Cade Cunningham,4432166,134,False,2027-03-02 17:00:00,MIL
 Anything Is Possible,Charles Bassey,4397886,134,False,2027-03-02 17:00:00,DAL
@@ -6155,7 +6115,6 @@ you know what to do with that,Donovan Clingan,5105565,134,False,2027-03-02 20:00
 The Freak and The Felons,Ja Morant,4279888,134,False,2027-03-02 20:00:00,LAC
 The Galumphs,Jrue Holiday,3995,134,False,2027-03-02 20:00:00,LAC
 Towns Syndrome,Keaton Wagler,5254165,134,False,2027-03-02 20:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,134,False,2027-03-02 20:00:00,LAC
 you know what to do with that,Toumani Camara,4431736,134,False,2027-03-02 20:00:00,LAC
 KotaroLivesAlone,Aaron Wiggins,4397183,135,False,2027-03-03 16:00:00,CHI
 MVPKNEE,Brandon Miller,4433287,135,False,2027-03-03 16:00:00,PHL
@@ -6276,7 +6235,6 @@ Anything Is Possible,Paolo Banchero,4432573,136,False,2027-03-04 16:00:00,IND
 The Freak and The Felons,Pascal Siakam,3149673,136,False,2027-03-04 16:00:00,ORL
 Flashy like Primo,Peyton Watson,4576087,136,False,2027-03-04 16:00:00,POR
 Anything Is Possible,Quentin Grimes,4397014,136,False,2027-03-04 16:00:00,PHL
-Towns Syndrome,Robert Williams III,4066211,136,False,2027-03-04 16:00:00,CLE
 you know what to do with that,Toumani Camara,4431736,136,False,2027-03-04 16:00:00,CLE
 Flashy like Primo,Tristan da Silva,4702382,136,False,2027-03-04 16:00:00,IND
 Tyrese's,Tyrese Haliburton,4396993,136,False,2027-03-04 16:00:00,ORL
@@ -6316,6 +6274,7 @@ Anything Is Possible,Alex Sarr,5160992,136,False,2027-03-04 19:00:00,GSW
 Flashy like Primo,Anthony Davis,6583,136,False,2027-03-04 19:00:00,GSW
 Don't Ask,Bennett Stirtz,5241364,136,False,2027-03-04 19:00:00,SAC
 Yong,Brandin Podziemski,4709138,136,False,2027-03-04 19:00:00,WAS
+Towns Syndrome,Brandon Williams,4397040,136,False,2027-03-04 19:00:00,WAS
 Anything Is Possible,Charles Bassey,4397886,136,False,2027-03-04 19:00:00,WAS
 The Galumphs,Chet Holmgren,4433255,136,False,2027-03-04 19:00:00,SAC
 Flashy like Primo,Darius Acuff Jr.,5142620,136,False,2027-03-04 19:00:00,OKC
@@ -6381,7 +6340,6 @@ Towns Syndrome,Jakob Poeltl,3134908,137,False,2027-03-05 16:30:00,POR
 MVPKNEE,Jamal Shead,4432241,137,False,2027-03-05 16:30:00,POR
 The Galumphs,Jrue Holiday,3995,137,False,2027-03-05 16:30:00,TOR
 you know what to do with that,RJ Barrett,4395625,137,False,2027-03-05 16:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,137,False,2027-03-05 16:30:00,TOR
 KotaroLivesAlone,Scottie Barnes,4433134,137,False,2027-03-05 16:30:00,POR
 you know what to do with that,Toumani Camara,4431736,137,False,2027-03-05 16:30:00,TOR
 MVPKNEE,Brayden Burries,5082206,137,False,2027-03-05 17:00:00,NOP
@@ -6543,7 +6501,6 @@ Don't Ask,Josh Giddey,4871145,139,False,2027-03-07 14:00:00,POR
 The Galumphs,Jrue Holiday,3995,139,False,2027-03-07 14:00:00,CHI
 Tyrese's,Matas Buzelis,4711294,139,False,2027-03-07 14:00:00,POR
 Yong,Norman Powell,2595516,139,False,2027-03-07 14:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,139,False,2027-03-07 14:00:00,CHI
 you know what to do with that,Toumani Camara,4431736,139,False,2027-03-07 14:00:00,CHI
 you know what to do with that,Tre Jones,4395626,139,False,2027-03-07 14:00:00,POR
 you know what to do with that,De'Aaron Fox,4066259,139,False,2027-03-07 16:30:00,NYK
@@ -6563,6 +6520,7 @@ The Galumphs,Victor Wembanyama,5104157,139,False,2027-03-07 16:30:00,NYK
 you know what to do with that,Alperen Sengun,4871144,139,False,2027-03-07 19:00:00,GSW
 KotaroLivesAlone,Amen Thompson,4684740,139,False,2027-03-07 19:00:00,GSW
 Yong,Brandin Podziemski,4709138,139,False,2027-03-07 19:00:00,HOU
+Towns Syndrome,Brandon Williams,4397040,139,False,2027-03-07 19:00:00,HOU
 Anything Is Possible,Charles Bassey,4397886,139,False,2027-03-07 19:00:00,HOU
 MVPKNEE,Fred VanVleet,2991230,139,False,2027-03-07 19:00:00,GSW
 Anything Is Possible,Jabari Smith Jr.,4432639,139,False,2027-03-07 19:00:00,GSW
@@ -6757,6 +6715,7 @@ The Galumphs,Victor Wembanyama,5104157,141,False,2027-03-09 17:00:00,WAS
 Flashy like Primo,Zaccharie Risacher,5211175,141,False,2027-03-09 17:00:00,MEM
 The Galumphs,Zach Edey,4600663,141,False,2027-03-09 17:00:00,DAL
 Yong,Brandin Podziemski,4709138,141,False,2027-03-09 20:00:00,POR
+Towns Syndrome,Brandon Williams,4397040,141,False,2027-03-09 20:00:00,POR
 Anything Is Possible,Charles Bassey,4397886,141,False,2027-03-09 20:00:00,POR
 The Freak and The Felons,Damian Lillard,6606,141,False,2027-03-09 20:00:00,GSW
 you know what to do with that,Deni Avdija,4683021,141,False,2027-03-09 20:00:00,GSW
@@ -6764,7 +6723,6 @@ you know what to do with that,Donovan Clingan,5105565,141,False,2027-03-09 20:00
 The Freak and The Felons,Ja Morant,4279888,141,False,2027-03-09 20:00:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,141,False,2027-03-09 20:00:00,POR
 The Galumphs,Jrue Holiday,3995,141,False,2027-03-09 20:00:00,GSW
-Towns Syndrome,Robert Williams III,4066211,141,False,2027-03-09 20:00:00,GSW
 MVPKNEE,Stephen Curry,3975,141,False,2027-03-09 20:00:00,POR
 you know what to do with that,Toumani Camara,4431736,141,False,2027-03-09 20:00:00,GSW
 Yong,Yaxel Lendeborg,5175737,141,False,2027-03-09 20:00:00,POR
@@ -6837,6 +6795,7 @@ you know what to do with that,Nickeil Alexander-Walker,4278039,142,False,2027-03
 Tyrese's,Onyeka Okongwu,4431680,142,False,2027-03-10 18:30:00,MIN
 Don't Ask,Rudy Gobert,3032976,142,False,2027-03-10 18:30:00,ATL
 Yong,Brandin Podziemski,4709138,142,False,2027-03-10 19:00:00,SAC
+Towns Syndrome,Brandon Williams,4397040,142,False,2027-03-10 19:00:00,SAC
 KotaroLivesAlone,Cameron Johnson,3138196,142,False,2027-03-10 19:00:00,POR
 Anything Is Possible,Charles Bassey,4397886,142,False,2027-03-10 19:00:00,SAC
 KotaroLivesAlone,Christian Braun,4431767,142,False,2027-03-10 19:00:00,POR
@@ -6853,7 +6812,6 @@ MVPKNEE,Jamal Murray,3936299,142,False,2027-03-10 19:00:00,POR
 Flashy like Primo,Jimmy Butler III,6430,142,False,2027-03-10 19:00:00,SAC
 The Galumphs,Jrue Holiday,3995,142,False,2027-03-10 19:00:00,DEN
 you know what to do with that,Nikola Jokic,3112335,142,False,2027-03-10 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,142,False,2027-03-10 19:00:00,DEN
 KotaroLivesAlone,Rui Hachimura,4066648,142,False,2027-03-10 19:00:00,POR
 MVPKNEE,Stephen Curry,3975,142,False,2027-03-10 19:00:00,SAC
 you know what to do with that,Toumani Camara,4431736,142,False,2027-03-10 19:00:00,DEN
@@ -7033,6 +6991,7 @@ Towns Syndrome,Lauri Markkanen,4066336,144,False,2027-03-12 18:30:00,SAC
 The Freak and The Felons,Zach LaVine,3064440,144,False,2027-03-12 18:30:00,UTA
 The Galumphs,Austin Reaves,4066457,144,False,2027-03-12 19:00:00,CLE
 Yong,Brandin Podziemski,4709138,144,False,2027-03-12 19:00:00,DEN
+Towns Syndrome,Brandon Williams,4397040,144,False,2027-03-12 19:00:00,DEN
 KotaroLivesAlone,Cameron Johnson,3138196,144,False,2027-03-12 19:00:00,GSW
 Anything Is Possible,Charles Bassey,4397886,144,False,2027-03-12 19:00:00,DEN
 KotaroLivesAlone,Christian Braun,4431767,144,False,2027-03-12 19:00:00,GSW
@@ -7155,7 +7114,6 @@ you know what to do with that,Donovan Clingan,5105565,145,False,2027-03-13 19:30
 The Freak and The Felons,Ja Morant,4279888,145,False,2027-03-13 19:30:00,LAC
 The Galumphs,Jrue Holiday,3995,145,False,2027-03-13 19:30:00,LAC
 Towns Syndrome,Keaton Wagler,5254165,145,False,2027-03-13 19:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,145,False,2027-03-13 19:30:00,LAC
 you know what to do with that,Toumani Camara,4431736,145,False,2027-03-13 19:30:00,LAC
 KotaroLivesAlone,Derrick White,3078576,146,False,2027-03-14 09:00:00,NYK
 Yong,Jalen Brunson,3934672,146,False,2027-03-14 09:00:00,BOS
@@ -7235,6 +7193,7 @@ Don't Ask,Rudy Gobert,3032976,146,False,2027-03-14 17:00:00,WAS
 The Freak and The Felons,Trae Young,4277905,146,False,2027-03-14 17:00:00,MIN
 The Galumphs,Austin Reaves,4066457,146,False,2027-03-14 19:00:00,GSW
 Yong,Brandin Podziemski,4709138,146,False,2027-03-14 19:00:00,LAL
+Towns Syndrome,Brandon Williams,4397040,146,False,2027-03-14 19:00:00,LAL
 Anything Is Possible,Charles Bassey,4397886,146,False,2027-03-14 19:00:00,LAL
 The Galumphs,Jake LaRavia,4592691,146,False,2027-03-14 19:00:00,GSW
 Flashy like Primo,Jimmy Butler III,6430,146,False,2027-03-14 19:00:00,LAL
@@ -7398,6 +7357,7 @@ Don't Ask,Tobias Harris,6440,148,False,2027-03-16 17:30:00,HOU
 The Galumphs,Victor Wembanyama,5104157,148,False,2027-03-16 17:30:00,HOU
 The Galumphs,Austin Reaves,4066457,148,False,2027-03-16 19:00:00,POR
 Yong,Brandin Podziemski,4709138,148,False,2027-03-16 19:00:00,CLE
+Towns Syndrome,Brandon Williams,4397040,148,False,2027-03-16 19:00:00,CLE
 Anything Is Possible,Charles Bassey,4397886,148,False,2027-03-16 19:00:00,CLE
 The Freak and The Felons,Damian Lillard,6606,148,False,2027-03-16 19:00:00,LAL
 you know what to do with that,Deni Avdija,4683021,148,False,2027-03-16 19:00:00,LAL
@@ -7414,7 +7374,6 @@ Flashy like Primo,Luka Doncic,3945274,148,False,2027-03-16 19:00:00,POR
 The Galumphs,Meleek Thomas,5041951,148,False,2027-03-16 19:00:00,GSW
 Flashy like Primo,Peyton Watson,4576087,148,False,2027-03-16 19:00:00,GSW
 Anything Is Possible,Quentin Grimes,4397014,148,False,2027-03-16 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,148,False,2027-03-16 19:00:00,LAL
 MVPKNEE,Stephen Curry,3975,148,False,2027-03-16 19:00:00,CLE
 you know what to do with that,Toumani Camara,4431736,148,False,2027-03-16 19:00:00,LAL
 Don't Ask,Walker Kessler,4433136,148,False,2027-03-16 19:00:00,POR
@@ -7499,6 +7458,7 @@ Tyrese's,Onyeka Okongwu,4431680,149,False,2027-03-17 18:00:00,UTA
 The Galumphs,Austin Reaves,4066457,149,False,2027-03-17 19:00:00,PHO
 My Sweet Glorious King,Bam Adebayo,4066261,149,False,2027-03-17 19:00:00,POR
 Yong,Brandin Podziemski,4709138,149,False,2027-03-17 19:00:00,MEM
+Towns Syndrome,Brandon Williams,4397040,149,False,2027-03-17 19:00:00,MEM
 The Galumphs,Cam Spencer,4433083,149,False,2027-03-17 19:00:00,GSW
 Towns Syndrome,Cameron Boozer,5041935,149,False,2027-03-17 19:00:00,GSW
 Tyrese's,Cedric Coward,4903027,149,False,2027-03-17 19:00:00,GSW
@@ -7521,7 +7481,6 @@ Flashy like Primo,Luka Doncic,3945274,149,False,2027-03-17 19:00:00,PHO
 Towns Syndrome,Miles Bridges,4066383,149,False,2027-03-17 19:00:00,LAL
 MVPKNEE,Pelle Larsson,4601025,149,False,2027-03-17 19:00:00,POR
 Anything Is Possible,Quentin Grimes,4397014,149,False,2027-03-17 19:00:00,PHO
-Towns Syndrome,Robert Williams III,4066211,149,False,2027-03-17 19:00:00,MIA
 MVPKNEE,Stephen Curry,3975,149,False,2027-03-17 19:00:00,MEM
 you know what to do with that,Toumani Camara,4431736,149,False,2027-03-17 19:00:00,MIA
 Tyrese's,Ty Jerome,4065733,149,False,2027-03-17 19:00:00,GSW
@@ -7683,6 +7642,7 @@ Tyrese's,Zion Williamson,4395628,151,False,2027-03-19 17:00:00,HOU
 KotaroLivesAlone,Aaron Wiggins,4397183,151,False,2027-03-19 19:00:00,LAL
 The Galumphs,Austin Reaves,4066457,151,False,2027-03-19 19:00:00,ATL
 Yong,Brandin Podziemski,4709138,151,False,2027-03-19 19:00:00,POR
+Towns Syndrome,Brandon Williams,4397040,151,False,2027-03-19 19:00:00,POR
 Flashy like Primo,CJ McCollum,2490149,151,False,2027-03-19 19:00:00,LAL
 Anything Is Possible,Charles Bassey,4397886,151,False,2027-03-19 19:00:00,POR
 The Freak and The Felons,Damian Lillard,6606,151,False,2027-03-19 19:00:00,GSW
@@ -7699,7 +7659,6 @@ Flashy like Primo,Luka Doncic,3945274,151,False,2027-03-19 19:00:00,ATL
 you know what to do with that,Nickeil Alexander-Walker,4278039,151,False,2027-03-19 19:00:00,LAL
 Tyrese's,Onyeka Okongwu,4431680,151,False,2027-03-19 19:00:00,LAL
 Anything Is Possible,Quentin Grimes,4397014,151,False,2027-03-19 19:00:00,ATL
-Towns Syndrome,Robert Williams III,4066211,151,False,2027-03-19 19:00:00,GSW
 MVPKNEE,Stephen Curry,3975,151,False,2027-03-19 19:00:00,POR
 you know what to do with that,Toumani Camara,4431736,151,False,2027-03-19 19:00:00,GSW
 Don't Ask,Walker Kessler,4433136,151,False,2027-03-19 19:00:00,ATL
@@ -7851,7 +7810,6 @@ Tyrese's,Khaman Maluach,5203685,153,False,2027-03-21 14:00:00,POR
 Towns Syndrome,Lauri Markkanen,4066336,153,False,2027-03-21 14:00:00,TOR
 Towns Syndrome,Miles Bridges,4066383,153,False,2027-03-21 14:00:00,POR
 you know what to do with that,RJ Barrett,4395625,153,False,2027-03-21 14:00:00,UTA
-Towns Syndrome,Robert Williams III,4066211,153,False,2027-03-21 14:00:00,PHO
 KotaroLivesAlone,Scottie Barnes,4433134,153,False,2027-03-21 14:00:00,UTA
 you know what to do with that,Toumani Camara,4431736,153,False,2027-03-21 14:00:00,PHO
 My Sweet Glorious King,Bam Adebayo,4066261,153,False,2027-03-21 15:00:00,DEN
@@ -7970,6 +7928,7 @@ The Freak and The Felons,Paul Reed,4278562,154,False,2027-03-22 18:30:00,MIN
 Don't Ask,Rudy Gobert,3032976,154,False,2027-03-22 18:30:00,DET
 KotaroLivesAlone,Aaron Wiggins,4397183,154,False,2027-03-22 19:00:00,GSW
 Yong,Brandin Podziemski,4709138,154,False,2027-03-22 19:00:00,ATL
+Towns Syndrome,Brandon Williams,4397040,154,False,2027-03-22 19:00:00,ATL
 Flashy like Primo,CJ McCollum,2490149,154,False,2027-03-22 19:00:00,GSW
 Anything Is Possible,Charles Bassey,4397886,154,False,2027-03-22 19:00:00,ATL
 Anything Is Possible,Dyson Daniels,4869342,154,False,2027-03-22 19:00:00,GSW
@@ -8049,7 +8008,6 @@ Towns Syndrome,Jakob Poeltl,3134908,155,False,2027-03-23 19:00:00,POR
 MVPKNEE,Jamal Shead,4432241,155,False,2027-03-23 19:00:00,POR
 The Galumphs,Jrue Holiday,3995,155,False,2027-03-23 19:00:00,TOR
 you know what to do with that,RJ Barrett,4395625,155,False,2027-03-23 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,155,False,2027-03-23 19:00:00,TOR
 KotaroLivesAlone,Scottie Barnes,4433134,155,False,2027-03-23 19:00:00,POR
 you know what to do with that,Toumani Camara,4431736,155,False,2027-03-23 19:00:00,TOR
 Tyrese's,Aday Mara,5174983,155,False,2027-03-23 20:00:00,PHO
@@ -8162,6 +8120,7 @@ KotaroLivesAlone,Aaron Wiggins,4397183,156,False,2027-03-24 19:00:00,SAC
 Tyrese's,Aday Mara,5174983,156,False,2027-03-24 19:00:00,PHO
 Don't Ask,Bennett Stirtz,5241364,156,False,2027-03-24 19:00:00,PHO
 Yong,Brandin Podziemski,4709138,156,False,2027-03-24 19:00:00,PHL
+Towns Syndrome,Brandon Williams,4397040,156,False,2027-03-24 19:00:00,PHL
 Flashy like Primo,CJ McCollum,2490149,156,False,2027-03-24 19:00:00,SAC
 Anything Is Possible,Charles Bassey,4397886,156,False,2027-03-24 19:00:00,PHL
 The Galumphs,Chet Holmgren,4433255,156,False,2027-03-24 19:00:00,PHO
@@ -8282,6 +8241,7 @@ you know what to do with that,Tre Jones,4395626,157,False,2027-03-25 17:00:00,ME
 Tyrese's,Ty Jerome,4065733,157,False,2027-03-25 17:00:00,CHI
 The Galumphs,Zach Edey,4600663,157,False,2027-03-25 17:00:00,CHI
 Yong,Brandin Podziemski,4709138,157,False,2027-03-25 19:00:00,TOR
+Towns Syndrome,Brandon Williams,4397040,157,False,2027-03-25 19:00:00,TOR
 Anything Is Possible,Charles Bassey,4397886,157,False,2027-03-25 19:00:00,TOR
 MVPKNEE,Collin Murray-Boyles,5093267,157,False,2027-03-25 19:00:00,GSW
 The Galumphs,Immanuel Quickley,4395724,157,False,2027-03-25 19:00:00,GSW
@@ -8364,7 +8324,6 @@ My Sweet Glorious King,LeBron James,1966,158,False,2027-03-26 19:00:00,POR
 Towns Syndrome,Miles Bridges,4066383,158,False,2027-03-26 19:00:00,MIL
 KotaroLivesAlone,Myles Turner,3133628,158,False,2027-03-26 19:00:00,PHO
 KotaroLivesAlone,Ousmane Dieng,4997526,158,False,2027-03-26 19:00:00,PHO
-Towns Syndrome,Robert Williams III,4066211,158,False,2027-03-26 19:00:00,PHL
 The Freak and The Felons,Ryan Rollins,4591725,158,False,2027-03-26 19:00:00,PHO
 you know what to do with that,Toumani Camara,4431736,158,False,2027-03-26 19:00:00,PHL
 Flashy like Primo,Tyler Herro,4395725,158,False,2027-03-26 19:00:00,PHO
@@ -8392,6 +8351,7 @@ My Sweet Glorious King,Ace Bailey,4873138,159,False,2027-03-27 16:00:00,ATL
 Anything Is Possible,Alex Sarr,5160992,159,False,2027-03-27 16:00:00,GSW
 Flashy like Primo,Anthony Davis,6583,159,False,2027-03-27 16:00:00,GSW
 Yong,Brandin Podziemski,4709138,159,False,2027-03-27 16:00:00,WAS
+Towns Syndrome,Brandon Williams,4397040,159,False,2027-03-27 16:00:00,WAS
 The Freak and The Felons,Brice Sensabaugh,5105839,159,False,2027-03-27 16:00:00,ATL
 Flashy like Primo,CJ McCollum,2490149,159,False,2027-03-27 16:00:00,UTA
 Anything Is Possible,Charles Bassey,4397886,159,False,2027-03-27 16:00:00,WAS
@@ -8453,7 +8413,6 @@ My Sweet Glorious King,Kel'el Ware,5105623,159,False,2027-03-27 19:00:00,POR
 KotaroLivesAlone,Myles Turner,3133628,159,False,2027-03-27 19:00:00,POR
 KotaroLivesAlone,Ousmane Dieng,4997526,159,False,2027-03-27 19:00:00,POR
 you know what to do with that,RJ Barrett,4395625,159,False,2027-03-27 19:00:00,SAC
-Towns Syndrome,Robert Williams III,4066211,159,False,2027-03-27 19:00:00,MIL
 The Freak and The Felons,Ryan Rollins,4591725,159,False,2027-03-27 19:00:00,POR
 KotaroLivesAlone,Scottie Barnes,4433134,159,False,2027-03-27 19:00:00,SAC
 you know what to do with that,Toumani Camara,4431736,159,False,2027-03-27 19:00:00,MIL
@@ -8611,6 +8570,7 @@ MVPKNEE,Pelle Larsson,4601025,161,False,2027-03-29 16:00:00,CLE
 Flashy like Primo,Peyton Watson,4576087,161,False,2027-03-29 16:00:00,MIA
 Don't Ask,Rudy Gobert,3032976,161,False,2027-03-29 16:00:00,ATL
 Yong,Brandin Podziemski,4709138,161,False,2027-03-29 16:30:00,BKN
+Towns Syndrome,Brandon Williams,4397040,161,False,2027-03-29 16:30:00,BKN
 Anything Is Possible,Charles Bassey,4397886,161,False,2027-03-29 16:30:00,BKN
 The Galumphs,Day'Ron Sharpe,4432194,161,False,2027-03-29 16:30:00,GSW
 KotaroLivesAlone,Egor Demin,5175643,161,False,2027-03-29 16:30:00,GSW
@@ -8744,7 +8704,6 @@ Anything Is Possible,Jabari Smith Jr.,4432639,162,False,2027-03-30 20:00:00,POR
 The Galumphs,Jrue Holiday,3995,162,False,2027-03-30 20:00:00,HOU
 The Galumphs,Kevin Durant,3202,162,False,2027-03-30 20:00:00,POR
 you know what to do with that,Reed Sheppard,4711272,162,False,2027-03-30 20:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,162,False,2027-03-30 20:00:00,HOU
 Yong,Tari Eason,4433192,162,False,2027-03-30 20:00:00,POR
 you know what to do with that,Toumani Camara,4431736,162,False,2027-03-30 20:00:00,HOU
 Anything Is Possible,AJ Dybantsa,5142718,163,False,2027-03-31 16:00:00,CHI
@@ -8755,6 +8714,7 @@ Flashy like Primo,Anthony Davis,6583,163,False,2027-03-31 16:00:00,CHI
 Tyrese's,Ausar Thompson,4684742,163,False,2027-03-31 16:00:00,TOR
 Yong,Brandin Podziemski,4709138,163,False,2027-03-31 16:00:00,PHL
 Don't Ask,Brandon Ingram,3913176,163,False,2027-03-31 16:00:00,ATL
+Towns Syndrome,Brandon Williams,4397040,163,False,2027-03-31 16:00:00,PHL
 My Sweet Glorious King,Brook Lopez,3448,163,False,2027-03-31 16:00:00,ATL
 The Galumphs,Buddy Hield,2990984,163,False,2027-03-31 16:00:00,WAS
 Flashy like Primo,CJ McCollum,2490149,163,False,2027-03-31 16:00:00,LAC
@@ -8870,7 +8830,6 @@ Anything Is Possible,Jabari Smith Jr.,4432639,163,False,2027-03-31 19:00:00,POR
 The Galumphs,Jrue Holiday,3995,163,False,2027-03-31 19:00:00,HOU
 The Galumphs,Kevin Durant,3202,163,False,2027-03-31 19:00:00,POR
 you know what to do with that,Reed Sheppard,4711272,163,False,2027-03-31 19:00:00,POR
-Towns Syndrome,Robert Williams III,4066211,163,False,2027-03-31 19:00:00,HOU
 Yong,Tari Eason,4433192,163,False,2027-03-31 19:00:00,POR
 you know what to do with that,Toumani Camara,4431736,163,False,2027-03-31 19:00:00,HOU
 Tyrese's,Aaron Nesmith,4396909,164,False,2027-04-01 16:00:00,ORL
@@ -8938,6 +8897,7 @@ Don't Ask,Ayo Dosunmu,4397002,165,False,2027-04-02 16:30:00,GSW
 My Sweet Glorious King,Bam Adebayo,4066261,165,False,2027-04-02 16:30:00,BOS
 Towns Syndrome,Bones Hyland,4592492,165,False,2027-04-02 16:30:00,GSW
 Yong,Brandin Podziemski,4709138,165,False,2027-04-02 16:30:00,MIN
+Towns Syndrome,Brandon Williams,4397040,165,False,2027-04-02 16:30:00,MIN
 Anything Is Possible,Charles Bassey,4397886,165,False,2027-04-02 16:30:00,MIN
 Don't Ask,Davion Mitchell,4278053,165,False,2027-04-02 16:30:00,BOS
 The Galumphs,Day'Ron Sharpe,4432194,165,False,2027-04-02 16:30:00,NYK
@@ -9059,7 +9019,6 @@ Tyrese's,Khaman Maluach,5203685,165,False,2027-04-02 19:00:00,DEN
 Towns Syndrome,Lauri Markkanen,4066336,165,False,2027-04-02 19:00:00,POR
 Towns Syndrome,Miles Bridges,4066383,165,False,2027-04-02 19:00:00,DEN
 you know what to do with that,Nikola Jokic,3112335,165,False,2027-04-02 19:00:00,PHO
-Towns Syndrome,Robert Williams III,4066211,165,False,2027-04-02 19:00:00,UTA
 KotaroLivesAlone,Rui Hachimura,4066648,165,False,2027-04-02 19:00:00,PHO
 you know what to do with that,Toumani Camara,4431736,165,False,2027-04-02 19:00:00,UTA
 The Freak and The Felons,Aaron Gordon,3064290,165,False,2027-04-02 19:30:00,SAS
@@ -9224,12 +9183,12 @@ Don't Ask,Jusuf Nurkic,3102530,167,False,2027-04-04 14:00:00,POR
 The Freak and The Felons,Keyonte George,4433627,167,False,2027-04-04 14:00:00,POR
 Towns Syndrome,Lauri Markkanen,4066336,167,False,2027-04-04 14:00:00,POR
 you know what to do with that,Nikola Jokic,3112335,167,False,2027-04-04 14:00:00,MEM
-Towns Syndrome,Robert Williams III,4066211,167,False,2027-04-04 14:00:00,UTA
 KotaroLivesAlone,Rui Hachimura,4066648,167,False,2027-04-04 14:00:00,MEM
 you know what to do with that,Toumani Camara,4431736,167,False,2027-04-04 14:00:00,UTA
 Tyrese's,Ty Jerome,4065733,167,False,2027-04-04 14:00:00,DEN
 The Galumphs,Zach Edey,4600663,167,False,2027-04-04 14:00:00,DEN
 Yong,Brandin Podziemski,4709138,167,False,2027-04-04 15:00:00,SAC
+Towns Syndrome,Brandon Williams,4397040,167,False,2027-04-04 15:00:00,SAC
 Anything Is Possible,Charles Bassey,4397886,167,False,2027-04-04 15:00:00,SAC
 Flashy like Primo,Darius Acuff Jr.,5142620,167,False,2027-04-04 15:00:00,GSW
 you know what to do with that,De'Andre Hunter,4065732,167,False,2027-04-04 15:00:00,GSW
@@ -9428,6 +9387,7 @@ Towns Syndrome,Keaton Wagler,5254165,169,False,2027-04-06 19:30:00,MIN
 Towns Syndrome,LaMelo Ball,4432816,169,False,2027-04-06 19:30:00,LAC
 Don't Ask,Rudy Gobert,3032976,169,False,2027-04-06 19:30:00,LAC
 Yong,Brandin Podziemski,4709138,169,False,2027-04-06 20:00:00,PHO
+Towns Syndrome,Brandon Williams,4397040,169,False,2027-04-06 20:00:00,PHO
 Anything Is Possible,Charles Bassey,4397886,169,False,2027-04-06 20:00:00,PHO
 The Galumphs,Dejounte Murray,3907497,169,False,2027-04-06 20:00:00,GSW
 Flashy like Primo,Devin Booker,3136193,169,False,2027-04-06 20:00:00,GSW
@@ -9546,7 +9506,6 @@ Tyrese's,Morez Johnson Jr.,4873153,170,False,2027-04-07 19:00:00,POR
 you know what to do with that,Naji Marshall,4278594,170,False,2027-04-07 19:00:00,POR
 KotaroLivesAlone,P.J. Washington,4278078,170,False,2027-04-07 19:00:00,POR
 Anything Is Possible,Quentin Grimes,4397014,170,False,2027-04-07 19:00:00,MIN
-Towns Syndrome,Robert Williams III,4066211,170,False,2027-04-07 19:00:00,DAL
 Don't Ask,Rudy Gobert,3032976,170,False,2027-04-07 19:00:00,LAL
 you know what to do with that,Toumani Camara,4431736,170,False,2027-04-07 19:00:00,DAL
 Don't Ask,Walker Kessler,4433136,170,False,2027-04-07 19:00:00,MIN
@@ -9604,6 +9563,7 @@ Tyrese's,Zion Williamson,4395628,171,False,2027-04-08 18:00:00,UTA
 Tyrese's,Aday Mara,5174983,171,False,2027-04-08 18:30:00,GSW
 Don't Ask,Bennett Stirtz,5241364,171,False,2027-04-08 18:30:00,GSW
 Yong,Brandin Podziemski,4709138,171,False,2027-04-08 18:30:00,OKC
+Towns Syndrome,Brandon Williams,4397040,171,False,2027-04-08 18:30:00,OKC
 Anything Is Possible,Charles Bassey,4397886,171,False,2027-04-08 18:30:00,OKC
 The Galumphs,Chet Holmgren,4433255,171,False,2027-04-08 18:30:00,GSW
 MVPKNEE,Isaiah Hartenstein,4222252,171,False,2027-04-08 18:30:00,GSW
@@ -9686,6 +9646,7 @@ Flashy like Primo,Anthony Davis,6583,172,False,2027-04-09 17:00:00,MIA
 My Sweet Glorious King,Bam Adebayo,4066261,172,False,2027-04-09 17:00:00,WAS
 Don't Ask,Bennett Stirtz,5241364,172,False,2027-04-09 17:00:00,GSW
 Yong,Brandin Podziemski,4709138,172,False,2027-04-09 17:00:00,OKC
+Towns Syndrome,Brandon Williams,4397040,172,False,2027-04-09 17:00:00,OKC
 MVPKNEE,Brayden Burries,5082206,172,False,2027-04-09 17:00:00,CHI
 The Galumphs,Buddy Hield,2990984,172,False,2027-04-09 17:00:00,MIL
 Flashy like Primo,Caleb Wilson,5095151,172,False,2027-04-09 17:00:00,MIL
@@ -9727,7 +9688,6 @@ Anything Is Possible,Jabari Smith Jr.,4432639,172,False,2027-04-09 17:30:00,POR
 The Galumphs,Jrue Holiday,3995,172,False,2027-04-09 17:30:00,HOU
 The Galumphs,Kevin Durant,3202,172,False,2027-04-09 17:30:00,POR
 you know what to do with that,Reed Sheppard,4711272,172,False,2027-04-09 17:30:00,POR
-Towns Syndrome,Robert Williams III,4066211,172,False,2027-04-09 17:30:00,HOU
 Yong,Tari Eason,4433192,172,False,2027-04-09 17:30:00,POR
 you know what to do with that,Toumani Camara,4431736,172,False,2027-04-09 17:30:00,HOU
 The Freak and The Felons,Aaron Gordon,3064290,172,False,2027-04-09 18:30:00,UTA
@@ -9904,6 +9864,7 @@ Don't Ask,Bennett Stirtz,5241364,174,False,2027-04-11 17:30:00,DEN
 Towns Syndrome,Bones Hyland,4592492,174,False,2027-04-11 17:30:00,HOU
 Yong,Brandin Podziemski,4709138,174,False,2027-04-11 17:30:00,UTA
 Don't Ask,Brandon Ingram,3913176,174,False,2027-04-11 17:30:00,SAC
+Towns Syndrome,Brandon Williams,4397040,174,False,2027-04-11 17:30:00,UTA
 The Freak and The Felons,Brice Sensabaugh,5105839,174,False,2027-04-11 17:30:00,GSW
 My Sweet Glorious King,Brook Lopez,3448,174,False,2027-04-11 17:30:00,SAC
 The Galumphs,Cam Spencer,4433083,174,False,2027-04-11 17:30:00,DAL
@@ -9962,7 +9923,6 @@ you know what to do with that,Nikola Jokic,3112335,174,False,2027-04-11 17:30:00
 KotaroLivesAlone,P.J. Washington,4278078,174,False,2027-04-11 17:30:00,MEM
 Anything Is Possible,Quentin Grimes,4397014,174,False,2027-04-11 17:30:00,PHO
 you know what to do with that,Reed Sheppard,4711272,174,False,2027-04-11 17:30:00,MIN
-Towns Syndrome,Robert Williams III,4066211,174,False,2027-04-11 17:30:00,SAS
 Don't Ask,Rudy Gobert,3032976,174,False,2027-04-11 17:30:00,HOU
 KotaroLivesAlone,Rui Hachimura,4066648,174,False,2027-04-11 17:30:00,OKC
 Towns Syndrome,Shai Gilgeous-Alexander,4278073,174,False,2027-04-11 17:30:00,DEN

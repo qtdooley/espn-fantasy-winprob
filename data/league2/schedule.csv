@@ -1,44 +1,4 @@
 fantasy_team,player,player_id,scoring_period,in_current_matchup,game_datetime,opponent
-Aspiration Risk,AJ Dybantsa,5142718,64,True,2026-12-22 16:00:00,TOR
-Jared Dubley,Alex Sarr,5160992,64,True,2026-12-22 16:00:00,TOR
-the emergency room,Anthony Davis,6583,64,True,2026-12-22 16:00:00,TOR
-Jared Dubley,Collin Murray-Boyles,5093267,64,True,2026-12-22 16:00:00,WAS
-"Old Heads, Young Blood",Deandre Ayton,4278129,64,True,2026-12-22 16:00:00,TOR
-Brunson’s Burners,Immanuel Quickley,4395724,64,True,2026-12-22 16:00:00,WAS
-Lil Dicky Ball,Ja'Kobe Walter,4684272,64,True,2026-12-22 16:00:00,WAS
-Aspiration Risk,Jakob Poeltl,3134908,64,True,2026-12-22 16:00:00,WAS
-Only Franz,Jamal Shead,4432241,64,True,2026-12-22 16:00:00,WAS
-Aspiration Risk,Kawhi Leonard,6450,64,True,2026-12-22 16:00:00,WAS
-Jared Dubley,Kyshawn George,5174563,64,True,2026-12-22 16:00:00,TOR
-T's Top Team,RJ Barrett,4395625,64,True,2026-12-22 16:00:00,WAS
-Victor Krum,Scottie Barnes,4433134,64,True,2026-12-22 16:00:00,WAS
-Aspiration Risk,Trae Young,4277905,64,True,2026-12-22 16:00:00,TOR
-Brunson’s Burners,Aday Mara,5174983,64,True,2026-12-22 17:00:00,DET
-Only Franz,Ausar Thompson,4684742,64,True,2026-12-22 17:00:00,OKC
-BLACK FLAGG,Bennett Stirtz,5241364,64,True,2026-12-22 17:00:00,DET
-Lil Dicky Ball,Cade Cunningham,4432166,64,True,2026-12-22 17:00:00,OKC
-BLACK FLAGG,Chet Holmgren,4433255,64,True,2026-12-22 17:00:00,DET
-the emergency room,Daniss Jenkins,5107199,64,True,2026-12-22 17:00:00,OKC
-Victor Krum,Duncan Robinson,3157465,64,True,2026-12-22 17:00:00,OKC
-Only Franz,Isaiah Hartenstein,4222252,64,True,2026-12-22 17:00:00,DET
-Lil Dicky Ball,Isaiah Joe,4395702,64,True,2026-12-22 17:00:00,OKC
-Only Franz,Jalen Duren,4433621,64,True,2026-12-22 17:00:00,OKC
-"Old Heads, Young Blood",Jared McCain,4683778,64,True,2026-12-22 17:00:00,DET
-Brunson’s Burners,John Collins,3908845,64,True,2026-12-22 17:00:00,OKC
-Jared Dubley,Kevin Huerter,4066372,64,True,2026-12-22 17:00:00,OKC
-"Old Heads, Young Blood",Paul Reed,4278562,64,True,2026-12-22 17:00:00,OKC
-T's Top Team,Shai Gilgeous-Alexander,4278073,64,True,2026-12-22 17:00:00,DET
-BLACK FLAGG,Brandin Podziemski,4709138,64,True,2026-12-22 19:30:00,DAL
-Aspiration Risk,Charles Bassey,4397886,64,True,2026-12-22 19:30:00,DAL
-BLACK FLAGG,Cooper Flagg,5041939,64,True,2026-12-22 19:30:00,GSW
-Jared Dubley,Daniel Gafford,4278049,64,True,2026-12-22 19:30:00,GSW
-Jared Dubley,Jimmy Butler III,6430,64,True,2026-12-22 19:30:00,DAL
-BLACK FLAGG,Kyrie Irving,6442,64,True,2026-12-22 19:30:00,GSW
-acuffing season,Morez Johnson Jr.,4873153,64,True,2026-12-22 19:30:00,GSW
-BLACK FLAGG,Santi Aldama,4593125,64,True,2026-12-22 19:30:00,GSW
-BLACK FLAGG,Stephen Curry,3975,64,True,2026-12-22 19:30:00,DAL
-"Old Heads, Young Blood",Yaxel Lendeborg,5175737,64,True,2026-12-22 19:30:00,DAL
-Victor Krum,Zaccharie Risacher,5211175,64,True,2026-12-22 19:30:00,GSW
 Aspiration Risk,AJ Dybantsa,5142718,65,True,2026-12-23 16:00:00,CLE
 Aspiration Risk,Aaron Wiggins,4397183,65,True,2026-12-23 16:00:00,DET
 Jared Dubley,Alex Sarr,5160992,65,True,2026-12-23 16:00:00,CLE
@@ -77,7 +37,6 @@ Aspiration Risk,Paolo Banchero,4432573,65,True,2026-12-23 16:00:00,CHA
 "Old Heads, Young Blood",Paul Reed,4278562,65,True,2026-12-23 16:00:00,ATL
 T's Top Team,Peyton Watson,4576087,65,True,2026-12-23 16:00:00,WAS
 Aspiration Risk,Trae Young,4277905,65,True,2026-12-23 16:00:00,CLE
-acuffing season,Tristan da Silva,4702382,65,True,2026-12-23 16:00:00,CHA
 Victor Krum,Wendell Carter Jr.,4277847,65,True,2026-12-23 16:00:00,CHA
 the emergency room,Ace Bailey,4873138,65,True,2026-12-23 16:30:00,NYK
 T's Top Team,Alperen Sengun,4871144,65,True,2026-12-23 16:30:00,PHL
@@ -128,7 +87,6 @@ Victor Krum,Stephon Castle,4845367,65,True,2026-12-23 16:30:00,BKN
 BLACK FLAGG,Tari Eason,4433192,65,True,2026-12-23 16:30:00,PHL
 T's Top Team,Tobias Harris,6440,65,True,2026-12-23 16:30:00,BKN
 BLACK FLAGG,Toumani Camara,4431736,65,True,2026-12-23 16:30:00,BOS
-acuffing season,Tre Jones,4395626,65,True,2026-12-23 16:30:00,MIA
 Lil Dicky Ball,Trey Murphy III,4397688,65,True,2026-12-23 16:30:00,SAS
 BLACK FLAGG,Tyrese Maxey,4431678,65,True,2026-12-23 16:30:00,HOU
 Victor Krum,VJ Edgecombe,5124612,65,True,2026-12-23 16:30:00,HOU
@@ -198,6 +156,7 @@ lee lee,Julian Strawther,4432181,65,True,2026-12-23 19:00:00,LAL
 BLACK FLAGG,Kyrie Irving,6442,65,True,2026-12-23 19:00:00,SAC
 Brunson’s Burners,Luka Doncic,3945274,65,True,2026-12-23 19:00:00,DEN
 acuffing season,Morez Johnson Jr.,4873153,65,True,2026-12-23 19:00:00,SAC
+acuffing season,Naji Marshall,4278594,65,True,2026-12-23 19:00:00,SAC
 Only Franz,Nikola Jokic,3112335,65,True,2026-12-23 19:00:00,LAL
 "Old Heads, Young Blood",Precious Achiuwa,4431679,65,True,2026-12-23 19:00:00,DAL
 lee lee,Quentin Grimes,4397014,65,True,2026-12-23 19:00:00,DEN
@@ -208,6 +167,7 @@ Victor Krum,Zaccharie Risacher,5211175,65,True,2026-12-23 19:00:00,SAC
 Lil Dicky Ball,Zach LaVine,3064440,65,True,2026-12-23 19:00:00,DAL
 BLACK FLAGG,Brandin Podziemski,4709138,65,True,2026-12-23 19:30:00,LAC
 Only Franz,Brandon Ingram,3913176,65,True,2026-12-23 19:30:00,GSW
+acuffing season,Brandon Williams,4397040,65,True,2026-12-23 19:30:00,LAC
 Lil Dicky Ball,Brook Lopez,3448,65,True,2026-12-23 19:30:00,GSW
 Aspiration Risk,Charles Bassey,4397886,65,True,2026-12-23 19:30:00,LAC
 acuffing season,Darius Garland,4396907,65,True,2026-12-23 19:30:00,GSW
@@ -257,6 +217,7 @@ acuffing season,LaMelo Ball,4432816,67,True,2026-12-25 17:00:00,OKC
 Brunson’s Burners,Rudy Gobert,3032976,67,True,2026-12-25 17:00:00,OKC
 T's Top Team,Shai Gilgeous-Alexander,4278073,67,True,2026-12-25 17:00:00,MIN
 BLACK FLAGG,Brandin Podziemski,4709138,67,True,2026-12-25 19:30:00,DEN
+acuffing season,Brandon Williams,4397040,67,True,2026-12-25 19:30:00,DEN
 Only Franz,Cameron Johnson,3138196,67,True,2026-12-25 19:30:00,GSW
 Aspiration Risk,Charles Bassey,4397886,67,True,2026-12-25 19:30:00,DEN
 T's Top Team,Christian Braun,4431767,67,True,2026-12-25 19:30:00,GSW
@@ -332,7 +293,6 @@ lee lee,Nikola Vucevic,6478,68,True,2026-12-26 16:00:00,TOR
 Aspiration Risk,Paolo Banchero,4432573,68,True,2026-12-26 16:00:00,TOR
 T's Top Team,RJ Barrett,4395625,68,True,2026-12-26 16:00:00,ORL
 Victor Krum,Scottie Barnes,4433134,68,True,2026-12-26 16:00:00,ORL
-acuffing season,Tristan da Silva,4702382,68,True,2026-12-26 16:00:00,TOR
 Victor Krum,Wendell Carter Jr.,4277847,68,True,2026-12-26 16:00:00,TOR
 Only Franz,Ausar Thompson,4684742,68,True,2026-12-26 17:00:00,CHI
 Lil Dicky Ball,Cade Cunningham,4432166,68,True,2026-12-26 17:00:00,CHI
@@ -353,11 +313,11 @@ BLACK FLAGG,Kyrie Irving,6442,68,True,2026-12-26 17:00:00,PHO
 Jared Dubley,Matas Buzelis,4711294,68,True,2026-12-26 17:00:00,DET
 lee lee,Miles Bridges,4066383,68,True,2026-12-26 17:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,68,True,2026-12-26 17:00:00,PHO
+acuffing season,Naji Marshall,4278594,68,True,2026-12-26 17:00:00,PHO
 acuffing season,Nic Claxton,4278067,68,True,2026-12-26 17:00:00,DET
 "Old Heads, Young Blood",Norman Powell,2595516,68,True,2026-12-26 17:00:00,DET
 "Old Heads, Young Blood",Paul Reed,4278562,68,True,2026-12-26 17:00:00,CHI
 BLACK FLAGG,Santi Aldama,4593125,68,True,2026-12-26 17:00:00,PHO
-acuffing season,Tre Jones,4395626,68,True,2026-12-26 17:00:00,DET
 Victor Krum,Zaccharie Risacher,5211175,68,True,2026-12-26 17:00:00,PHO
 Only Franz,Brandon Ingram,3913176,68,True,2026-12-26 19:30:00,MEM
 Lil Dicky Ball,Brook Lopez,3448,68,True,2026-12-26 19:30:00,MEM
@@ -433,7 +393,6 @@ T's Top Team,Peyton Watson,4576087,69,True,2026-12-27 15:00:00,WAS
 BLACK FLAGG,Ryan Rollins,4591725,69,True,2026-12-27 15:00:00,ORL
 Aspiration Risk,Trae Young,4277905,69,True,2026-12-27 15:00:00,CLE
 Lil Dicky Ball,Trey Murphy III,4397688,69,True,2026-12-27 15:00:00,NYK
-acuffing season,Tristan da Silva,4702382,69,True,2026-12-27 15:00:00,MIL
 the emergency room,Tyler Herro,4395725,69,True,2026-12-27 15:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,69,True,2026-12-27 15:00:00,MIL
 Lil Dicky Ball,Zach LaVine,3064440,69,True,2026-12-27 15:00:00,UTA
@@ -484,6 +443,7 @@ Aspiration Risk,Anthony Edwards,4594268,69,True,2026-12-27 17:30:00,GSW
 the emergency room,Ayo Dosunmu,4397002,69,True,2026-12-27 17:30:00,GSW
 lee lee,Bones Hyland,4592492,69,True,2026-12-27 17:30:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,69,True,2026-12-27 17:30:00,MIN
+acuffing season,Brandon Williams,4397040,69,True,2026-12-27 17:30:00,MIN
 Aspiration Risk,Charles Bassey,4397886,69,True,2026-12-27 17:30:00,MIN
 acuffing season,Jaden McDaniels,4431671,69,True,2026-12-27 17:30:00,GSW
 Jared Dubley,Jimmy Butler III,6430,69,True,2026-12-27 17:30:00,MIN
@@ -534,6 +494,7 @@ BLACK FLAGG,Paul George,4251,70,False,2026-12-28 17:00:00,CLE
 Aspiration Risk,Payton Pritchard,4066354,70,False,2026-12-28 17:00:00,CLE
 T's Top Team,Peyton Watson,4576087,70,False,2026-12-28 17:00:00,BOS
 BLACK FLAGG,Brandin Podziemski,4709138,70,False,2026-12-28 18:00:00,PHO
+acuffing season,Brandon Williams,4397040,70,False,2026-12-28 18:00:00,PHO
 Aspiration Risk,Charles Bassey,4397886,70,False,2026-12-28 18:00:00,PHO
 BLACK FLAGG,Dejounte Murray,3907497,70,False,2026-12-28 18:00:00,GSW
 "Old Heads, Young Blood",Devin Booker,3136193,70,False,2026-12-28 18:00:00,GSW
@@ -591,8 +552,6 @@ lee lee,Onyeka Okongwu,4431680,71,False,2026-12-29 16:00:00,CHI
 Aspiration Risk,Paolo Banchero,4432573,71,False,2026-12-29 16:00:00,CHA
 Lil Dicky Ball,Pascal Siakam,3149673,71,False,2026-12-29 16:00:00,LAC
 the emergency room,T.J. McConnell,2530530,71,False,2026-12-29 16:00:00,LAC
-acuffing season,Tre Jones,4395626,71,False,2026-12-29 16:00:00,ATL
-acuffing season,Tristan da Silva,4702382,71,False,2026-12-29 16:00:00,CHA
 acuffing season,Tyrese Haliburton,4396993,71,False,2026-12-29 16:00:00,LAC
 Victor Krum,Wendell Carter Jr.,4277847,71,False,2026-12-29 16:00:00,CHA
 Brunson’s Burners,Aday Mara,5174983,71,False,2026-12-29 17:00:00,MIL
@@ -619,6 +578,7 @@ the emergency room,Klay Thompson,6475,71,False,2026-12-29 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,71,False,2026-12-29 17:00:00,MIA
 acuffing season,Morez Johnson Jr.,4873153,71,False,2026-12-29 17:00:00,MIA
 "Old Heads, Young Blood",Myles Turner,3133628,71,False,2026-12-29 17:00:00,OKC
+acuffing season,Naji Marshall,4278594,71,False,2026-12-29 17:00:00,MIA
 BLACK FLAGG,Ryan Rollins,4591725,71,False,2026-12-29 17:00:00,OKC
 BLACK FLAGG,Santi Aldama,4593125,71,False,2026-12-29 17:00:00,MIA
 T's Top Team,Shai Gilgeous-Alexander,4278073,71,False,2026-12-29 17:00:00,MIL
@@ -697,7 +657,6 @@ acuffing season,Nic Claxton,4278067,72,False,2026-12-30 17:00:00,BOS
 "Old Heads, Young Blood",Norman Powell,2595516,72,False,2026-12-30 17:00:00,BOS
 BLACK FLAGG,Paul George,4251,72,False,2026-12-30 17:00:00,CHI
 Aspiration Risk,Payton Pritchard,4066354,72,False,2026-12-30 17:00:00,CHI
-acuffing season,Tre Jones,4395626,72,False,2026-12-30 17:00:00,BOS
 the emergency room,Ace Bailey,4873138,72,False,2026-12-30 18:00:00,NYK
 Brunson’s Burners,Brice Sensabaugh,5105839,72,False,2026-12-30 18:00:00,NYK
 Brunson’s Burners,Darryn Peterson,5041955,72,False,2026-12-30 18:00:00,NYK
@@ -722,6 +681,7 @@ Victor Krum,VJ Edgecombe,5124612,72,False,2026-12-30 18:00:00,PHO
 T's Top Team,Alperen Sengun,4871144,72,False,2026-12-30 19:00:00,GSW
 the emergency room,Amen Thompson,4684740,72,False,2026-12-30 19:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,72,False,2026-12-30 19:00:00,HOU
+acuffing season,Brandon Williams,4397040,72,False,2026-12-30 19:00:00,HOU
 Aspiration Risk,Charles Bassey,4397886,72,False,2026-12-30 19:00:00,HOU
 "Old Heads, Young Blood",Fred VanVleet,2991230,72,False,2026-12-30 19:00:00,GSW
 Brunson’s Burners,Jabari Smith Jr.,4432639,72,False,2026-12-30 19:00:00,GSW
@@ -776,7 +736,6 @@ Lil Dicky Ball,Pascal Siakam,3149673,73,False,2026-12-31 12:00:00,ORL
 T's Top Team,Peyton Watson,4576087,73,False,2026-12-31 12:00:00,LAC
 BLACK FLAGG,Ryan Rollins,4591725,73,False,2026-12-31 12:00:00,ATL
 the emergency room,T.J. McConnell,2530530,73,False,2026-12-31 12:00:00,ORL
-acuffing season,Tristan da Silva,4702382,73,False,2026-12-31 12:00:00,IND
 the emergency room,Tyler Herro,4395725,73,False,2026-12-31 12:00:00,ATL
 acuffing season,Tyrese Haliburton,4396993,73,False,2026-12-31 12:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,73,False,2026-12-31 12:00:00,IND
@@ -872,7 +831,6 @@ Aspiration Risk,Paolo Banchero,4432573,74,False,2027-01-01 16:30:00,DET
 "Old Heads, Young Blood",Paul Reed,4278562,74,False,2027-01-01 16:30:00,ORL
 T's Top Team,RJ Barrett,4395625,74,False,2027-01-01 16:30:00,LAC
 Victor Krum,Scottie Barnes,4433134,74,False,2027-01-01 16:30:00,LAC
-acuffing season,Tristan da Silva,4702382,74,False,2027-01-01 16:30:00,DET
 Victor Krum,Wendell Carter Jr.,4277847,74,False,2027-01-01 16:30:00,DET
 lee lee,Brayden Burries,5082206,74,False,2027-01-01 17:00:00,PHL
 Jared Dubley,Jaime Jaquez Jr.,4432848,74,False,2027-01-01 17:00:00,PHL
@@ -894,6 +852,7 @@ Brunson’s Burners,Jabari Smith Jr.,4432639,74,False,2027-01-01 17:30:00,DAL
 "Old Heads, Young Blood",Kevin Durant,3202,74,False,2027-01-01 17:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,74,False,2027-01-01 17:30:00,HOU
 acuffing season,Morez Johnson Jr.,4873153,74,False,2027-01-01 17:30:00,HOU
+acuffing season,Naji Marshall,4278594,74,False,2027-01-01 17:30:00,HOU
 T's Top Team,Reed Sheppard,4711272,74,False,2027-01-01 17:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,74,False,2027-01-01 17:30:00,HOU
 BLACK FLAGG,Tari Eason,4433192,74,False,2027-01-01 17:30:00,DAL
@@ -966,6 +925,7 @@ the emergency room,Jalen Johnson,4701230,75,False,2027-01-02 16:30:00,DAL
 Only Franz,Kingston Flemings,5149077,75,False,2027-01-02 16:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,75,False,2027-01-02 16:30:00,ATL
 acuffing season,Morez Johnson Jr.,4873153,75,False,2027-01-02 16:30:00,ATL
+acuffing season,Naji Marshall,4278594,75,False,2027-01-02 16:30:00,ATL
 Aspiration Risk,Nickeil Alexander-Walker,4278039,75,False,2027-01-02 16:30:00,DAL
 lee lee,Onyeka Okongwu,4431680,75,False,2027-01-02 16:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,75,False,2027-01-02 16:30:00,ATL
@@ -991,9 +951,9 @@ acuffing season,Nic Claxton,4278067,75,False,2027-01-02 17:00:00,LAL
 "Old Heads, Young Blood",Norman Powell,2595516,75,False,2027-01-02 17:00:00,LAL
 lee lee,Quentin Grimes,4397014,75,False,2027-01-02 17:00:00,CHI
 T's Top Team,Shai Gilgeous-Alexander,4278073,75,False,2027-01-02 17:00:00,UTA
-acuffing season,Tre Jones,4395626,75,False,2027-01-02 17:00:00,LAL
 acuffing season,Walker Kessler,4433136,75,False,2027-01-02 17:00:00,CHI
 BLACK FLAGG,Brandin Podziemski,4709138,75,False,2027-01-02 17:30:00,BKN
+acuffing season,Brandon Williams,4397040,75,False,2027-01-02 17:30:00,BKN
 Aspiration Risk,Charles Bassey,4397886,75,False,2027-01-02 17:30:00,BKN
 the emergency room,Day'Ron Sharpe,4432194,75,False,2027-01-02 17:30:00,GSW
 Jared Dubley,Jimmy Butler III,6430,75,False,2027-01-02 17:30:00,BKN
@@ -1060,7 +1020,6 @@ Aspiration Risk,Jalen Suggs,4432165,76,False,2027-01-03 15:00:00,MEM
 Victor Krum,Jaylen Wells,5112087,76,False,2027-01-03 15:00:00,ORL
 lee lee,Nikola Vucevic,6478,76,False,2027-01-03 15:00:00,MEM
 Aspiration Risk,Paolo Banchero,4432573,76,False,2027-01-03 15:00:00,MEM
-acuffing season,Tristan da Silva,4702382,76,False,2027-01-03 15:00:00,MEM
 the emergency room,Ty Jerome,4065733,76,False,2027-01-03 15:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,76,False,2027-01-03 15:00:00,MEM
 Aspiration Risk,AJ Dybantsa,5142718,76,False,2027-01-03 16:00:00,LAC
@@ -1142,7 +1101,6 @@ T's Top Team,Obi Toppin,4278355,77,False,2027-01-04 16:00:00,CHI
 lee lee,Onyeka Okongwu,4431680,77,False,2027-01-04 16:00:00,PHL
 Lil Dicky Ball,Pascal Siakam,3149673,77,False,2027-01-04 16:00:00,CHI
 the emergency room,T.J. McConnell,2530530,77,False,2027-01-04 16:00:00,CHI
-acuffing season,Tre Jones,4395626,77,False,2027-01-04 16:00:00,IND
 acuffing season,Tyrese Haliburton,4396993,77,False,2027-01-04 16:00:00,CHI
 BLACK FLAGG,Tyrese Maxey,4431678,77,False,2027-01-04 16:00:00,ATL
 Victor Krum,VJ Edgecombe,5124612,77,False,2027-01-04 16:00:00,ATL
@@ -1154,6 +1112,7 @@ Lil Dicky Ball,Jeremiah Fears,5144091,77,False,2027-01-04 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,77,False,2027-01-04 17:00:00,NOP
 Jared Dubley,Michael Porter Jr.,4278104,77,False,2027-01-04 17:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,77,False,2027-01-04 17:00:00,NOP
+acuffing season,Naji Marshall,4278594,77,False,2027-01-04 17:00:00,NOP
 lee lee,Saddiq Bey,4397136,77,False,2027-01-04 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,77,False,2027-01-04 17:00:00,NOP
 Victor Krum,Zaccharie Risacher,5211175,77,False,2027-01-04 17:00:00,NOP
@@ -1232,7 +1191,6 @@ lee lee,Quentin Grimes,4397014,78,False,2027-01-05 16:00:00,WAS
 T's Top Team,RJ Barrett,4395625,78,False,2027-01-05 16:00:00,CLE
 Victor Krum,Scottie Barnes,4433134,78,False,2027-01-05 16:00:00,CLE
 Aspiration Risk,Trae Young,4277905,78,False,2027-01-05 16:00:00,LAL
-acuffing season,Tristan da Silva,4702382,78,False,2027-01-05 16:00:00,LAC
 acuffing season,Walker Kessler,4433136,78,False,2027-01-05 16:00:00,WAS
 Victor Krum,Wendell Carter Jr.,4277847,78,False,2027-01-05 16:00:00,LAC
 Lil Dicky Ball,Bam Adebayo,4066261,78,False,2027-01-05 16:30:00,MEM
@@ -1268,7 +1226,6 @@ T's Top Team,Reed Sheppard,4711272,78,False,2027-01-05 17:00:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,78,False,2027-01-05 17:00:00,HOU
 BLACK FLAGG,Ryan Rollins,4591725,78,False,2027-01-05 17:00:00,CHI
 BLACK FLAGG,Tari Eason,4433192,78,False,2027-01-05 17:00:00,MIN
-acuffing season,Tre Jones,4395626,78,False,2027-01-05 17:00:00,MIL
 the emergency room,Tyler Herro,4395725,78,False,2027-01-05 17:00:00,CHI
 Only Franz,Ausar Thompson,4684742,78,False,2027-01-05 19:00:00,SAC
 Lil Dicky Ball,Cade Cunningham,4432166,78,False,2027-01-05 19:00:00,SAC
@@ -1345,6 +1302,7 @@ acuffing season,Tyrese Haliburton,4396993,79,False,2027-01-06 17:00:00,SAS
 "Old Heads, Young Blood",Victor Wembanyama,5104157,79,False,2027-01-06 17:00:00,IND
 "Old Heads, Young Blood",Zion Williamson,4395628,79,False,2027-01-06 17:00:00,POR
 BLACK FLAGG,Brandin Podziemski,4709138,79,False,2027-01-06 19:00:00,NYK
+acuffing season,Brandon Williams,4397040,79,False,2027-01-06 19:00:00,NYK
 Aspiration Risk,Charles Bassey,4397886,79,False,2027-01-06 19:00:00,NYK
 T's Top Team,Jalen Brunson,3934672,79,False,2027-01-06 19:00:00,GSW
 Jared Dubley,Jimmy Butler III,6430,79,False,2027-01-06 19:00:00,NYK
@@ -1404,7 +1362,6 @@ Only Franz,Rui Hachimura,4066648,80,False,2027-01-07 16:00:00,CHA
 T's Top Team,Shai Gilgeous-Alexander,4278073,80,False,2027-01-07 16:00:00,WAS
 the emergency room,T.J. McConnell,2530530,80,False,2027-01-07 16:00:00,ATL
 Aspiration Risk,Trae Young,4277905,80,False,2027-01-07 16:00:00,OKC
-acuffing season,Tristan da Silva,4702382,80,False,2027-01-07 16:00:00,CLE
 acuffing season,Tyrese Haliburton,4396993,80,False,2027-01-07 16:00:00,ATL
 Victor Krum,Wendell Carter Jr.,4277847,80,False,2027-01-07 16:00:00,CLE
 Aspiration Risk,Anthony Edwards,4594268,80,False,2027-01-07 16:30:00,TOR
@@ -1447,6 +1404,7 @@ Brunson’s Burners,Kel'el Ware,5105623,80,False,2027-01-07 17:00:00,LAC
 BLACK FLAGG,Kyrie Irving,6442,80,False,2027-01-07 17:00:00,POR
 acuffing season,Morez Johnson Jr.,4873153,80,False,2027-01-07 17:00:00,POR
 "Old Heads, Young Blood",Myles Turner,3133628,80,False,2027-01-07 17:00:00,LAC
+acuffing season,Naji Marshall,4278594,80,False,2027-01-07 17:00:00,POR
 BLACK FLAGG,Ryan Rollins,4591725,80,False,2027-01-07 17:00:00,LAC
 BLACK FLAGG,Santi Aldama,4593125,80,False,2027-01-07 17:00:00,POR
 BLACK FLAGG,Toumani Camara,4431736,80,False,2027-01-07 17:00:00,DAL
@@ -1467,6 +1425,7 @@ the emergency room,Ty Jerome,4065733,80,False,2027-01-07 17:30:00,HOU
 Only Franz,Ausar Thompson,4684742,80,False,2027-01-07 19:00:00,GSW
 Only Franz,Austin Reaves,4066457,80,False,2027-01-07 19:00:00,BOS
 BLACK FLAGG,Brandin Podziemski,4709138,80,False,2027-01-07 19:00:00,DET
+acuffing season,Brandon Williams,4397040,80,False,2027-01-07 19:00:00,DET
 Lil Dicky Ball,Cade Cunningham,4432166,80,False,2027-01-07 19:00:00,GSW
 Victor Krum,Caleb Wilson,5095151,80,False,2027-01-07 19:00:00,SAC
 Aspiration Risk,Charles Bassey,4397886,80,False,2027-01-07 19:00:00,DET
@@ -1493,7 +1452,6 @@ Aspiration Risk,Payton Pritchard,4066354,80,False,2027-01-07 19:00:00,LAL
 "Old Heads, Young Blood",Precious Achiuwa,4431679,80,False,2027-01-07 19:00:00,CHI
 lee lee,Quentin Grimes,4397014,80,False,2027-01-07 19:00:00,BOS
 BLACK FLAGG,Stephen Curry,3975,80,False,2027-01-07 19:00:00,DET
-acuffing season,Tre Jones,4395626,80,False,2027-01-07 19:00:00,SAC
 acuffing season,Walker Kessler,4433136,80,False,2027-01-07 19:00:00,BOS
 "Old Heads, Young Blood",Yaxel Lendeborg,5175737,80,False,2027-01-07 19:00:00,DET
 Lil Dicky Ball,Zach LaVine,3064440,80,False,2027-01-07 19:00:00,CHI
@@ -1554,7 +1512,6 @@ Aspiration Risk,Paolo Banchero,4432573,81,False,2027-01-08 17:00:00,NOP
 lee lee,Saddiq Bey,4397136,81,False,2027-01-08 17:00:00,ORL
 Victor Krum,Stephon Castle,4845367,81,False,2027-01-08 17:00:00,MEM
 T's Top Team,Tobias Harris,6440,81,False,2027-01-08 17:00:00,MEM
-acuffing season,Tristan da Silva,4702382,81,False,2027-01-08 17:00:00,NOP
 the emergency room,Ty Jerome,4065733,81,False,2027-01-08 17:00:00,SAS
 "Old Heads, Young Blood",Victor Wembanyama,5104157,81,False,2027-01-08 17:00:00,MEM
 Victor Krum,Wendell Carter Jr.,4277847,81,False,2027-01-08 17:00:00,NOP
@@ -1567,6 +1524,7 @@ lee lee,Dillon Brooks,3155526,81,False,2027-01-08 18:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,81,False,2027-01-08 18:30:00,PHO
 lee lee,Miles Bridges,4066383,81,False,2027-01-08 18:30:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,81,False,2027-01-08 18:30:00,PHO
+acuffing season,Naji Marshall,4278594,81,False,2027-01-08 18:30:00,PHO
 BLACK FLAGG,Santi Aldama,4593125,81,False,2027-01-08 18:30:00,PHO
 Victor Krum,Zaccharie Risacher,5211175,81,False,2027-01-08 18:30:00,PHO
 Only Franz,Ausar Thompson,4684742,81,False,2027-01-08 19:00:00,LAL
@@ -1631,6 +1589,7 @@ the emergency room,T.J. McConnell,2530530,82,False,2027-01-09 16:00:00,MIL
 the emergency room,Tyler Herro,4395725,82,False,2027-01-09 16:00:00,IND
 acuffing season,Tyrese Haliburton,4396993,82,False,2027-01-09 16:00:00,MIL
 BLACK FLAGG,Brandin Podziemski,4709138,82,False,2027-01-09 17:30:00,CHI
+acuffing season,Brandon Williams,4397040,82,False,2027-01-09 17:30:00,CHI
 Victor Krum,Caleb Wilson,5095151,82,False,2027-01-09 17:30:00,GSW
 Aspiration Risk,Charles Bassey,4397886,82,False,2027-01-09 17:30:00,CHI
 Jared Dubley,Jimmy Butler III,6430,82,False,2027-01-09 17:30:00,CHI
@@ -1639,7 +1598,6 @@ Jared Dubley,Matas Buzelis,4711294,82,False,2027-01-09 17:30:00,GSW
 acuffing season,Nic Claxton,4278067,82,False,2027-01-09 17:30:00,GSW
 "Old Heads, Young Blood",Norman Powell,2595516,82,False,2027-01-09 17:30:00,GSW
 BLACK FLAGG,Stephen Curry,3975,82,False,2027-01-09 17:30:00,CHI
-acuffing season,Tre Jones,4395626,82,False,2027-01-09 17:30:00,GSW
 "Old Heads, Young Blood",Yaxel Lendeborg,5175737,82,False,2027-01-09 17:30:00,CHI
 Only Franz,Brandon Miller,4433287,82,False,2027-01-09 19:00:00,POR
 Jared Dubley,Coby White,4395651,82,False,2027-01-09 19:00:00,POR
@@ -1722,6 +1680,7 @@ Brunson’s Burners,Lauri Markkanen,4066336,83,False,2027-01-10 15:00:00,DET
 "Old Heads, Young Blood",LeBron James,1966,83,False,2027-01-10 15:00:00,TOR
 Jared Dubley,Michael Porter Jr.,4278104,83,False,2027-01-10 15:00:00,MIA
 acuffing season,Morez Johnson Jr.,4873153,83,False,2027-01-10 15:00:00,MEM
+acuffing season,Naji Marshall,4278594,83,False,2027-01-10 15:00:00,MEM
 lee lee,Nikola Vucevic,6478,83,False,2027-01-10 15:00:00,OKC
 Aspiration Risk,Paolo Banchero,4432573,83,False,2027-01-10 15:00:00,OKC
 "Old Heads, Young Blood",Paul Reed,4278562,83,False,2027-01-10 15:00:00,UTA
@@ -1730,7 +1689,6 @@ lee lee,Saddiq Bey,4397136,83,False,2027-01-10 15:00:00,MIA
 BLACK FLAGG,Santi Aldama,4593125,83,False,2027-01-10 15:00:00,MEM
 Victor Krum,Scottie Barnes,4433134,83,False,2027-01-10 15:00:00,PHL
 T's Top Team,Shai Gilgeous-Alexander,4278073,83,False,2027-01-10 15:00:00,ORL
-acuffing season,Tristan da Silva,4702382,83,False,2027-01-10 15:00:00,OKC
 the emergency room,Ty Jerome,4065733,83,False,2027-01-10 15:00:00,DAL
 BLACK FLAGG,Tyrese Maxey,4431678,83,False,2027-01-10 15:00:00,TOR
 Victor Krum,VJ Edgecombe,5124612,83,False,2027-01-10 15:00:00,TOR
@@ -1746,7 +1704,6 @@ Jared Dubley,Matas Buzelis,4711294,83,False,2027-01-10 16:00:00,PHO
 lee lee,Miles Bridges,4066383,83,False,2027-01-10 16:00:00,CHI
 acuffing season,Nic Claxton,4278067,83,False,2027-01-10 16:00:00,PHO
 "Old Heads, Young Blood",Norman Powell,2595516,83,False,2027-01-10 16:00:00,PHO
-acuffing season,Tre Jones,4395626,83,False,2027-01-10 16:00:00,PHO
 Only Franz,Brandon Miller,4433287,83,False,2027-01-10 18:00:00,SAC
 Jared Dubley,Coby White,4395651,83,False,2027-01-10 18:00:00,SAC
 acuffing season,Darius Acuff Jr.,5142620,83,False,2027-01-10 18:00:00,CHA
@@ -1877,6 +1834,7 @@ Jared Dubley,Kyshawn George,5174563,85,False,2027-01-12 17:00:00,PHL
 "Old Heads, Young Blood",LeBron James,1966,85,False,2027-01-12 17:00:00,WAS
 acuffing season,Morez Johnson Jr.,4873153,85,False,2027-01-12 17:00:00,MEM
 "Old Heads, Young Blood",Myles Turner,3133628,85,False,2027-01-12 17:00:00,DEN
+acuffing season,Naji Marshall,4278594,85,False,2027-01-12 17:00:00,MEM
 Only Franz,Nikola Jokic,3112335,85,False,2027-01-12 17:00:00,MIL
 Only Franz,Rui Hachimura,4066648,85,False,2027-01-12 17:00:00,MIL
 BLACK FLAGG,Ryan Rollins,4591725,85,False,2027-01-12 17:00:00,DEN
@@ -1899,8 +1857,8 @@ Brunson’s Burners,Lauri Markkanen,4066336,85,False,2027-01-12 18:00:00,CHI
 Jared Dubley,Matas Buzelis,4711294,85,False,2027-01-12 18:00:00,UTA
 acuffing season,Nic Claxton,4278067,85,False,2027-01-12 18:00:00,UTA
 "Old Heads, Young Blood",Norman Powell,2595516,85,False,2027-01-12 18:00:00,UTA
-acuffing season,Tre Jones,4395626,85,False,2027-01-12 18:00:00,UTA
 BLACK FLAGG,Brandin Podziemski,4709138,85,False,2027-01-12 19:00:00,SAC
+acuffing season,Brandon Williams,4397040,85,False,2027-01-12 19:00:00,SAC
 Aspiration Risk,Charles Bassey,4397886,85,False,2027-01-12 19:00:00,SAC
 acuffing season,Darius Acuff Jr.,5142620,85,False,2027-01-12 19:00:00,GSW
 Victor Krum,De'Andre Hunter,4065732,85,False,2027-01-12 19:00:00,GSW
@@ -1922,7 +1880,6 @@ Lil Dicky Ball,Jrue Holiday,3995,85,False,2027-01-12 20:00:00,ORL
 lee lee,Nikola Vucevic,6478,85,False,2027-01-12 20:00:00,POR
 Aspiration Risk,Paolo Banchero,4432573,85,False,2027-01-12 20:00:00,POR
 BLACK FLAGG,Toumani Camara,4431736,85,False,2027-01-12 20:00:00,ORL
-acuffing season,Tristan da Silva,4702382,85,False,2027-01-12 20:00:00,POR
 Victor Krum,Wendell Carter Jr.,4277847,85,False,2027-01-12 20:00:00,POR
 "Old Heads, Young Blood",Aaron Nesmith,4396909,86,False,2027-01-13 16:00:00,MIL
 Aspiration Risk,Aaron Wiggins,4397183,86,False,2027-01-13 16:00:00,CLE
@@ -1986,6 +1943,7 @@ BLACK FLAGG,Tari Eason,4433192,86,False,2027-01-13 18:30:00,OKC
 Only Franz,Austin Reaves,4066457,86,False,2027-01-13 19:00:00,POR
 BLACK FLAGG,Brandin Podziemski,4709138,86,False,2027-01-13 19:00:00,CHA
 Only Franz,Brandon Miller,4433287,86,False,2027-01-13 19:00:00,GSW
+acuffing season,Brandon Williams,4397040,86,False,2027-01-13 19:00:00,CHA
 Aspiration Risk,Charles Bassey,4397886,86,False,2027-01-13 19:00:00,CHA
 Jared Dubley,Coby White,4395651,86,False,2027-01-13 19:00:00,GSW
 Brunson’s Burners,Damian Lillard,6606,86,False,2027-01-13 19:00:00,LAL
@@ -2034,6 +1992,7 @@ BLACK FLAGG,Kyrie Irving,6442,87,False,2027-01-14 16:00:00,DET
 "Old Heads, Young Blood",LeBron James,1966,87,False,2027-01-14 16:00:00,BKN
 acuffing season,Mikel Brown Jr.,5101761,87,False,2027-01-14 16:00:00,PHL
 acuffing season,Morez Johnson Jr.,4873153,87,False,2027-01-14 16:00:00,DET
+acuffing season,Naji Marshall,4278594,87,False,2027-01-14 16:00:00,DET
 "Old Heads, Young Blood",Paul Reed,4278562,87,False,2027-01-14 16:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,87,False,2027-01-14 16:00:00,DET
 Lil Dicky Ball,Trey Murphy III,4397688,87,False,2027-01-14 16:00:00,PHL
@@ -2061,7 +2020,6 @@ Jared Dubley,Matas Buzelis,4711294,87,False,2027-01-14 17:00:00,MIN
 acuffing season,Nic Claxton,4278067,87,False,2027-01-14 17:00:00,MIN
 "Old Heads, Young Blood",Norman Powell,2595516,87,False,2027-01-14 17:00:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,87,False,2027-01-14 17:00:00,CHI
-acuffing season,Tre Jones,4395626,87,False,2027-01-14 17:00:00,MIN
 the emergency room,Ace Bailey,4873138,87,False,2027-01-14 18:00:00,CHA
 Only Franz,Brandon Miller,4433287,87,False,2027-01-14 18:00:00,UTA
 Brunson’s Burners,Brice Sensabaugh,5105839,87,False,2027-01-14 18:00:00,CHA
@@ -2105,7 +2063,6 @@ lee lee,Nikola Vucevic,6478,87,False,2027-01-14 19:00:00,LAL
 Aspiration Risk,Paolo Banchero,4432573,87,False,2027-01-14 19:00:00,LAL
 "Old Heads, Young Blood",Precious Achiuwa,4431679,87,False,2027-01-14 19:00:00,LAC
 lee lee,Quentin Grimes,4397014,87,False,2027-01-14 19:00:00,ORL
-acuffing season,Tristan da Silva,4702382,87,False,2027-01-14 19:00:00,LAL
 acuffing season,Walker Kessler,4433136,87,False,2027-01-14 19:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,87,False,2027-01-14 19:00:00,LAL
 Lil Dicky Ball,Zach LaVine,3064440,87,False,2027-01-14 19:00:00,LAC
@@ -2113,6 +2070,7 @@ Lil Dicky Ball,Zach LaVine,3064440,87,False,2027-01-14 19:00:00,LAC
 Aspiration Risk,Aaron Wiggins,4397183,88,False,2027-01-15 16:00:00,GSW
 acuffing season,Andrew Nembhard,4395712,88,False,2027-01-15 16:00:00,PHO
 BLACK FLAGG,Brandin Podziemski,4709138,88,False,2027-01-15 16:00:00,ATL
+acuffing season,Brandon Williams,4397040,88,False,2027-01-15 16:00:00,ATL
 Aspiration Risk,Charles Bassey,4397886,88,False,2027-01-15 16:00:00,ATL
 BLACK FLAGG,Dejounte Murray,3907497,88,False,2027-01-15 16:00:00,IND
 "Old Heads, Young Blood",Devin Booker,3136193,88,False,2027-01-15 16:00:00,IND
@@ -2202,7 +2160,6 @@ Aspiration Risk,Jalen Suggs,4432165,88,False,2027-01-15 19:30:00,LAC
 T's Top Team,Keaton Wagler,5254165,88,False,2027-01-15 19:30:00,ORL
 lee lee,Nikola Vucevic,6478,88,False,2027-01-15 19:30:00,LAC
 Aspiration Risk,Paolo Banchero,4432573,88,False,2027-01-15 19:30:00,LAC
-acuffing season,Tristan da Silva,4702382,88,False,2027-01-15 19:30:00,LAC
 Victor Krum,Wendell Carter Jr.,4277847,88,False,2027-01-15 19:30:00,LAC
 Aspiration Risk,Anthony Edwards,4594268,89,False,2027-01-16 09:30:00,PHL
 the emergency room,Ayo Dosunmu,4397002,89,False,2027-01-16 09:30:00,PHL
@@ -2232,6 +2189,7 @@ Brunson’s Burners,Karl-Anthony Towns,3136195,89,False,2027-01-16 16:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,89,False,2027-01-16 16:30:00,NYK
 Brunson’s Burners,Mikal Bridges,3147657,89,False,2027-01-16 16:30:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,89,False,2027-01-16 16:30:00,NYK
+acuffing season,Naji Marshall,4278594,89,False,2027-01-16 16:30:00,NYK
 Victor Krum,OG Anunoby,3934719,89,False,2027-01-16 16:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,89,False,2027-01-16 16:30:00,NYK
 Victor Krum,Zaccharie Risacher,5211175,89,False,2027-01-16 16:30:00,NYK
@@ -2326,7 +2284,6 @@ T's Top Team,RJ Barrett,4395625,90,False,2027-01-17 12:30:00,CHI
 Victor Krum,Scottie Barnes,4433134,90,False,2027-01-17 12:30:00,CHI
 T's Top Team,Shai Gilgeous-Alexander,4278073,90,False,2027-01-17 12:30:00,POR
 BLACK FLAGG,Toumani Camara,4431736,90,False,2027-01-17 12:30:00,OKC
-acuffing season,Tre Jones,4395626,90,False,2027-01-17 12:30:00,TOR
 the emergency room,Ace Bailey,4873138,90,False,2027-01-17 14:00:00,SAC
 Brunson’s Burners,Brice Sensabaugh,5105839,90,False,2027-01-17 14:00:00,SAC
 acuffing season,Darius Acuff Jr.,5142620,90,False,2027-01-17 14:00:00,UTA
@@ -2341,6 +2298,7 @@ Brunson’s Burners,Lauri Markkanen,4066336,90,False,2027-01-17 14:00:00,SAC
 Lil Dicky Ball,Zach LaVine,3064440,90,False,2027-01-17 14:00:00,UTA
 Lil Dicky Ball,Bam Adebayo,4066261,90,False,2027-01-17 15:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,90,False,2027-01-17 15:00:00,MIA
+acuffing season,Brandon Williams,4397040,90,False,2027-01-17 15:00:00,MIA
 Aspiration Risk,Charles Bassey,4397886,90,False,2027-01-17 15:00:00,MIA
 acuffing season,Davion Mitchell,4278053,90,False,2027-01-17 15:00:00,GSW
 lee lee,Giannis Antetokounmpo,3032977,90,False,2027-01-17 15:00:00,GSW
@@ -2362,7 +2320,6 @@ Only Franz,Nikola Jokic,3112335,90,False,2027-01-17 17:00:00,ORL
 lee lee,Nikola Vucevic,6478,90,False,2027-01-17 17:00:00,DEN
 Aspiration Risk,Paolo Banchero,4432573,90,False,2027-01-17 17:00:00,DEN
 Only Franz,Rui Hachimura,4066648,90,False,2027-01-17 17:00:00,ORL
-acuffing season,Tristan da Silva,4702382,90,False,2027-01-17 17:00:00,DEN
 Victor Krum,Wendell Carter Jr.,4277847,90,False,2027-01-17 17:00:00,DEN
 Only Franz,Austin Reaves,4066457,90,False,2027-01-17 18:00:00,MIL
 lee lee,Brayden Burries,5082206,90,False,2027-01-17 18:00:00,LAL
@@ -2442,6 +2399,7 @@ Only Franz,Isaiah Hartenstein,4222252,91,False,2027-01-18 17:00:00,DAL
 "Old Heads, Young Blood",Jared McCain,4683778,91,False,2027-01-18 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,91,False,2027-01-18 17:00:00,OKC
 acuffing season,Morez Johnson Jr.,4873153,91,False,2027-01-18 17:00:00,OKC
+acuffing season,Naji Marshall,4278594,91,False,2027-01-18 17:00:00,OKC
 BLACK FLAGG,Santi Aldama,4593125,91,False,2027-01-18 17:00:00,OKC
 T's Top Team,Shai Gilgeous-Alexander,4278073,91,False,2027-01-18 17:00:00,DAL
 Victor Krum,Zaccharie Risacher,5211175,91,False,2027-01-18 17:00:00,OKC
@@ -2457,6 +2415,7 @@ lee lee,Miles Bridges,4066383,91,False,2027-01-18 19:30:00,LAC
 acuffing season,Andrew Nembhard,4395712,92,False,2027-01-19 16:00:00,PHL
 Lil Dicky Ball,Anthony Black,4712849,92,False,2027-01-19 16:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,92,False,2027-01-19 16:00:00,ORL
+acuffing season,Brandon Williams,4397040,92,False,2027-01-19 16:00:00,ORL
 Victor Krum,Caleb Wilson,5095151,92,False,2027-01-19 16:00:00,TOR
 Aspiration Risk,Charles Bassey,4397886,92,False,2027-01-19 16:00:00,ORL
 Jared Dubley,Collin Murray-Boyles,5093267,92,False,2027-01-19 16:00:00,CHI
@@ -2486,8 +2445,6 @@ T's Top Team,RJ Barrett,4395625,92,False,2027-01-19 16:00:00,CHI
 Victor Krum,Scottie Barnes,4433134,92,False,2027-01-19 16:00:00,CHI
 BLACK FLAGG,Stephen Curry,3975,92,False,2027-01-19 16:00:00,ORL
 the emergency room,T.J. McConnell,2530530,92,False,2027-01-19 16:00:00,PHL
-acuffing season,Tre Jones,4395626,92,False,2027-01-19 16:00:00,TOR
-acuffing season,Tristan da Silva,4702382,92,False,2027-01-19 16:00:00,GSW
 acuffing season,Tyrese Haliburton,4396993,92,False,2027-01-19 16:00:00,PHL
 BLACK FLAGG,Tyrese Maxey,4431678,92,False,2027-01-19 16:00:00,IND
 Victor Krum,VJ Edgecombe,5124612,92,False,2027-01-19 16:00:00,IND
@@ -2512,6 +2469,7 @@ the emergency room,Kon Knueppel,5061575,92,False,2027-01-19 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,92,False,2027-01-19 17:00:00,CHA
 acuffing season,Morez Johnson Jr.,4873153,92,False,2027-01-19 17:00:00,CHA
 Aspiration Risk,Moussa Diabate,4433249,92,False,2027-01-19 17:00:00,DAL
+acuffing season,Naji Marshall,4278594,92,False,2027-01-19 17:00:00,CHA
 T's Top Team,Naz Reid,4396971,92,False,2027-01-19 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,92,False,2027-01-19 17:00:00,CHA
 Victor Krum,Zaccharie Risacher,5211175,92,False,2027-01-19 17:00:00,CHA
@@ -2559,7 +2517,6 @@ Aspiration Risk,Nickeil Alexander-Walker,4278039,93,False,2027-01-20 16:00:00,PO
 "Old Heads, Young Blood",Norman Powell,2595516,93,False,2027-01-20 16:00:00,BKN
 lee lee,Onyeka Okongwu,4431680,93,False,2027-01-20 16:00:00,POR
 BLACK FLAGG,Toumani Camara,4431736,93,False,2027-01-20 16:00:00,ATL
-acuffing season,Tre Jones,4395626,93,False,2027-01-20 16:00:00,BKN
 Lil Dicky Ball,Trey Murphy III,4397688,93,False,2027-01-20 16:00:00,CHI
 "Old Heads, Young Blood",Aaron Nesmith,4396909,93,False,2027-01-20 16:30:00,BOS
 acuffing season,Andrew Nembhard,4395712,93,False,2027-01-20 16:30:00,BOS
@@ -2687,6 +2644,7 @@ Only Franz,Rui Hachimura,4066648,94,False,2027-01-21 18:00:00,WAS
 Aspiration Risk,Trae Young,4277905,94,False,2027-01-21 18:00:00,DEN
 Only Franz,Austin Reaves,4066457,94,False,2027-01-21 19:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,94,False,2027-01-21 19:00:00,LAL
+acuffing season,Brandon Williams,4397040,94,False,2027-01-21 19:00:00,LAL
 Aspiration Risk,Charles Bassey,4397886,94,False,2027-01-21 19:00:00,LAL
 Jared Dubley,Jimmy Butler III,6430,94,False,2027-01-21 19:00:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,94,False,2027-01-21 19:00:00,GSW
@@ -2730,7 +2688,6 @@ Aspiration Risk,Paolo Banchero,4432573,95,False,2027-01-22 16:00:00,POR
 T's Top Team,Reed Sheppard,4711272,95,False,2027-01-22 16:00:00,CHA
 BLACK FLAGG,Tari Eason,4433192,95,False,2027-01-22 16:00:00,CHA
 BLACK FLAGG,Toumani Camara,4431736,95,False,2027-01-22 16:00:00,ORL
-acuffing season,Tristan da Silva,4702382,95,False,2027-01-22 16:00:00,POR
 Victor Krum,Wendell Carter Jr.,4277847,95,False,2027-01-22 16:00:00,POR
 "Old Heads, Young Blood",Aaron Nesmith,4396909,95,False,2027-01-22 16:30:00,DET
 acuffing season,Andrew Nembhard,4395712,95,False,2027-01-22 16:30:00,DET
@@ -2766,6 +2723,7 @@ Lil Dicky Ball,Jeremiah Fears,5144091,95,False,2027-01-22 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,95,False,2027-01-22 17:00:00,NOP
 Jared Dubley,Michael Porter Jr.,4278104,95,False,2027-01-22 17:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,95,False,2027-01-22 17:00:00,NOP
+acuffing season,Naji Marshall,4278594,95,False,2027-01-22 17:00:00,NOP
 lee lee,Saddiq Bey,4397136,95,False,2027-01-22 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,95,False,2027-01-22 17:00:00,NOP
 T's Top Team,Shai Gilgeous-Alexander,4278073,95,False,2027-01-22 17:00:00,MEM
@@ -2798,6 +2756,7 @@ T's Top Team,Tobias Harris,6440,95,False,2027-01-22 18:30:00,MIN
 "Old Heads, Young Blood",Victor Wembanyama,5104157,95,False,2027-01-22 18:30:00,MIN
 Only Franz,Austin Reaves,4066457,95,False,2027-01-22 19:00:00,SAC
 BLACK FLAGG,Brandin Podziemski,4709138,95,False,2027-01-22 19:00:00,MIL
+acuffing season,Brandon Williams,4397040,95,False,2027-01-22 19:00:00,MIL
 lee lee,Brayden Burries,5082206,95,False,2027-01-22 19:00:00,GSW
 Aspiration Risk,Charles Bassey,4397886,95,False,2027-01-22 19:00:00,MIL
 acuffing season,Darius Acuff Jr.,5142620,95,False,2027-01-22 19:00:00,LAL
@@ -2834,7 +2793,6 @@ Victor Krum,Josh Giddey,4871145,96,False,2027-01-23 14:00:00,PHL
 Jared Dubley,Matas Buzelis,4711294,96,False,2027-01-23 14:00:00,PHL
 acuffing season,Nic Claxton,4278067,96,False,2027-01-23 14:00:00,PHL
 "Old Heads, Young Blood",Norman Powell,2595516,96,False,2027-01-23 14:00:00,PHL
-acuffing season,Tre Jones,4395626,96,False,2027-01-23 14:00:00,PHL
 BLACK FLAGG,Tyrese Maxey,4431678,96,False,2027-01-23 14:00:00,CHI
 Victor Krum,VJ Edgecombe,5124612,96,False,2027-01-23 14:00:00,CHI
 Jared Dubley,Collin Murray-Boyles,5093267,96,False,2027-01-23 15:00:00,BKN
@@ -2875,6 +2833,7 @@ Only Franz,Kingston Flemings,5149077,96,False,2027-01-23 17:00:00,MIA
 the emergency room,Klay Thompson,6475,96,False,2027-01-23 17:00:00,ATL
 BLACK FLAGG,Kyrie Irving,6442,96,False,2027-01-23 17:00:00,CLE
 acuffing season,Morez Johnson Jr.,4873153,96,False,2027-01-23 17:00:00,CLE
+acuffing season,Naji Marshall,4278594,96,False,2027-01-23 17:00:00,CLE
 Aspiration Risk,Nickeil Alexander-Walker,4278039,96,False,2027-01-23 17:00:00,MIA
 lee lee,Onyeka Okongwu,4431680,96,False,2027-01-23 17:00:00,MIA
 T's Top Team,Peyton Watson,4576087,96,False,2027-01-23 17:00:00,DAL
@@ -2956,7 +2915,6 @@ Aspiration Risk,Paolo Banchero,4432573,97,False,2027-01-24 15:00:00,HOU
 T's Top Team,Reed Sheppard,4711272,97,False,2027-01-24 15:00:00,ORL
 Brunson’s Burners,Rudy Gobert,3032976,97,False,2027-01-24 15:00:00,DET
 BLACK FLAGG,Tari Eason,4433192,97,False,2027-01-24 15:00:00,ORL
-acuffing season,Tristan da Silva,4702382,97,False,2027-01-24 15:00:00,HOU
 Victor Krum,Wendell Carter Jr.,4277847,97,False,2027-01-24 15:00:00,HOU
 Only Franz,Brandon Ingram,3913176,97,False,2027-01-24 16:00:00,NYK
 Lil Dicky Ball,Brook Lopez,3448,97,False,2027-01-24 16:00:00,NYK
@@ -2970,6 +2928,7 @@ Victor Krum,OG Anunoby,3934719,97,False,2027-01-24 16:00:00,LAC
 Brunson’s Burners,Aday Mara,5174983,97,False,2027-01-24 17:30:00,GSW
 BLACK FLAGG,Bennett Stirtz,5241364,97,False,2027-01-24 17:30:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,97,False,2027-01-24 17:30:00,OKC
+acuffing season,Brandon Williams,4397040,97,False,2027-01-24 17:30:00,OKC
 Aspiration Risk,Charles Bassey,4397886,97,False,2027-01-24 17:30:00,OKC
 BLACK FLAGG,Chet Holmgren,4433255,97,False,2027-01-24 17:30:00,GSW
 Only Franz,Isaiah Hartenstein,4222252,97,False,2027-01-24 17:30:00,GSW
@@ -3009,7 +2968,6 @@ BLACK FLAGG,Paul George,4251,98,False,2027-01-25 16:00:00,TOR
 Aspiration Risk,Payton Pritchard,4066354,98,False,2027-01-25 16:00:00,TOR
 T's Top Team,RJ Barrett,4395625,98,False,2027-01-25 16:00:00,BOS
 Victor Krum,Scottie Barnes,4433134,98,False,2027-01-25 16:00:00,BOS
-acuffing season,Tristan da Silva,4702382,98,False,2027-01-25 16:00:00,CHA
 BLACK FLAGG,Tyrese Maxey,4431678,98,False,2027-01-25 16:00:00,LAC
 Victor Krum,VJ Edgecombe,5124612,98,False,2027-01-25 16:00:00,LAC
 Victor Krum,Wendell Carter Jr.,4277847,98,False,2027-01-25 16:00:00,CHA
@@ -3046,13 +3004,13 @@ acuffing season,LaMelo Ball,4432816,98,False,2027-01-25 17:00:00,MEM
 Jared Dubley,Matas Buzelis,4711294,98,False,2027-01-25 17:00:00,DAL
 Jared Dubley,Michael Porter Jr.,4278104,98,False,2027-01-25 17:00:00,CLE
 acuffing season,Morez Johnson Jr.,4873153,98,False,2027-01-25 17:00:00,CHI
+acuffing season,Naji Marshall,4278594,98,False,2027-01-25 17:00:00,CHI
 acuffing season,Nic Claxton,4278067,98,False,2027-01-25 17:00:00,DAL
 "Old Heads, Young Blood",Norman Powell,2595516,98,False,2027-01-25 17:00:00,DAL
 T's Top Team,Peyton Watson,4576087,98,False,2027-01-25 17:00:00,NOP
 Brunson’s Burners,Rudy Gobert,3032976,98,False,2027-01-25 17:00:00,MEM
 lee lee,Saddiq Bey,4397136,98,False,2027-01-25 17:00:00,CLE
 BLACK FLAGG,Santi Aldama,4593125,98,False,2027-01-25 17:00:00,CHI
-acuffing season,Tre Jones,4395626,98,False,2027-01-25 17:00:00,DAL
 the emergency room,Ty Jerome,4065733,98,False,2027-01-25 17:00:00,MIN
 Victor Krum,Zaccharie Risacher,5211175,98,False,2027-01-25 17:00:00,CHI
 "Old Heads, Young Blood",Zion Williamson,4395628,98,False,2027-01-25 17:00:00,CLE
@@ -3096,7 +3054,6 @@ lee lee,Onyeka Okongwu,4431680,99,False,2027-01-26 16:00:00,DET
 Lil Dicky Ball,Pascal Siakam,3149673,99,False,2027-01-26 16:00:00,CHI
 "Old Heads, Young Blood",Paul Reed,4278562,99,False,2027-01-26 16:00:00,ATL
 the emergency room,T.J. McConnell,2530530,99,False,2027-01-26 16:00:00,CHI
-acuffing season,Tre Jones,4395626,99,False,2027-01-26 16:00:00,IND
 acuffing season,Tyrese Haliburton,4396993,99,False,2027-01-26 16:00:00,CHI
 BLACK FLAGG,Dejounte Murray,3907497,99,False,2027-01-26 16:30:00,NYK
 "Old Heads, Young Blood",Devin Booker,3136193,99,False,2027-01-26 16:30:00,NYK
@@ -3202,6 +3159,7 @@ BLACK FLAGG,Kyrie Irving,6442,100,False,2027-01-27 16:30:00,TOR
 acuffing season,Mikel Brown Jr.,5101761,100,False,2027-01-27 16:30:00,PHO
 lee lee,Miles Bridges,4066383,100,False,2027-01-27 16:30:00,BKN
 acuffing season,Morez Johnson Jr.,4873153,100,False,2027-01-27 16:30:00,TOR
+acuffing season,Naji Marshall,4278594,100,False,2027-01-27 16:30:00,TOR
 BLACK FLAGG,Paul George,4251,100,False,2027-01-27 16:30:00,LAC
 Aspiration Risk,Payton Pritchard,4066354,100,False,2027-01-27 16:30:00,LAC
 T's Top Team,RJ Barrett,4395625,100,False,2027-01-27 16:30:00,DAL
@@ -3250,6 +3208,7 @@ Only Franz,Nikola Jokic,3112335,100,False,2027-01-27 18:30:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,100,False,2027-01-27 18:30:00,DEN
 Only Franz,Rui Hachimura,4066648,100,False,2027-01-27 18:30:00,MIN
 BLACK FLAGG,Brandin Podziemski,4709138,100,False,2027-01-27 19:00:00,POR
+acuffing season,Brandon Williams,4397040,100,False,2027-01-27 19:00:00,POR
 Aspiration Risk,Charles Bassey,4397886,100,False,2027-01-27 19:00:00,POR
 Brunson’s Burners,Damian Lillard,6606,100,False,2027-01-27 19:00:00,GSW
 Jared Dubley,Deni Avdija,4683021,100,False,2027-01-27 19:00:00,GSW
@@ -3302,8 +3261,6 @@ Lil Dicky Ball,Pascal Siakam,3149673,101,False,2027-01-28 16:00:00,LAL
 lee lee,Quentin Grimes,4397014,101,False,2027-01-28 16:00:00,IND
 the emergency room,T.J. McConnell,2530530,101,False,2027-01-28 16:00:00,LAL
 Aspiration Risk,Trae Young,4277905,101,False,2027-01-28 16:00:00,SAC
-acuffing season,Tre Jones,4395626,101,False,2027-01-28 16:00:00,ORL
-acuffing season,Tristan da Silva,4702382,101,False,2027-01-28 16:00:00,CHI
 acuffing season,Tyrese Haliburton,4396993,101,False,2027-01-28 16:00:00,LAL
 acuffing season,Walker Kessler,4433136,101,False,2027-01-28 16:00:00,IND
 Victor Krum,Wendell Carter Jr.,4277847,101,False,2027-01-28 16:00:00,CHI
@@ -3332,6 +3289,7 @@ Victor Krum,VJ Edgecombe,5124612,101,False,2027-01-28 17:00:00,NOP
 "Old Heads, Young Blood",Zion Williamson,4395628,101,False,2027-01-28 17:00:00,PHL
 the emergency room,Ace Bailey,4873138,101,False,2027-01-28 18:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,101,False,2027-01-28 18:00:00,UTA
+acuffing season,Brandon Williams,4397040,101,False,2027-01-28 18:00:00,UTA
 Brunson’s Burners,Brice Sensabaugh,5105839,101,False,2027-01-28 18:00:00,GSW
 Aspiration Risk,Charles Bassey,4397886,101,False,2027-01-28 18:00:00,UTA
 Brunson’s Burners,Darryn Peterson,5041955,101,False,2027-01-28 18:00:00,GSW
@@ -3393,6 +3351,7 @@ Brunson’s Burners,John Collins,3908845,102,False,2027-01-29 17:00:00,DAL
 Jared Dubley,Kevin Huerter,4066372,102,False,2027-01-29 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,102,False,2027-01-29 17:00:00,DET
 acuffing season,Morez Johnson Jr.,4873153,102,False,2027-01-29 17:00:00,DET
+acuffing season,Naji Marshall,4278594,102,False,2027-01-29 17:00:00,DET
 "Old Heads, Young Blood",Paul Reed,4278562,102,False,2027-01-29 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,102,False,2027-01-29 17:00:00,DET
 Victor Krum,Zaccharie Risacher,5211175,102,False,2027-01-29 17:00:00,DET
@@ -3409,7 +3368,6 @@ lee lee,Nikola Vucevic,6478,102,False,2027-01-29 17:30:00,HOU
 Aspiration Risk,Paolo Banchero,4432573,102,False,2027-01-29 17:30:00,HOU
 T's Top Team,Reed Sheppard,4711272,102,False,2027-01-29 17:30:00,ORL
 BLACK FLAGG,Tari Eason,4433192,102,False,2027-01-29 17:30:00,ORL
-acuffing season,Tristan da Silva,4702382,102,False,2027-01-29 17:30:00,HOU
 Victor Krum,Wendell Carter Jr.,4277847,102,False,2027-01-29 17:30:00,HOU
 Aspiration Risk,Anthony Edwards,4594268,102,False,2027-01-29 18:30:00,CHA
 the emergency room,Ayo Dosunmu,4397002,102,False,2027-01-29 18:30:00,CHA
@@ -3448,6 +3406,7 @@ Only Franz,Nikola Jokic,3112335,103,False,2027-01-30 12:00:00,OKC
 Only Franz,Rui Hachimura,4066648,103,False,2027-01-30 12:00:00,OKC
 T's Top Team,Shai Gilgeous-Alexander,4278073,103,False,2027-01-30 12:00:00,DEN
 BLACK FLAGG,Brandin Podziemski,4709138,103,False,2027-01-30 14:30:00,SAS
+acuffing season,Brandon Williams,4397040,103,False,2027-01-30 14:30:00,SAS
 Aspiration Risk,Charles Bassey,4397886,103,False,2027-01-30 14:30:00,SAS
 T's Top Team,De'Aaron Fox,4066259,103,False,2027-01-30 14:30:00,GSW
 Lil Dicky Ball,Devin Vassell,4395630,103,False,2027-01-30 14:30:00,GSW
@@ -3573,9 +3532,7 @@ T's Top Team,RJ Barrett,4395625,104,False,2027-01-31 15:00:00,BOS
 Brunson’s Burners,Rudy Gobert,3032976,104,False,2027-01-31 15:00:00,PHO
 Victor Krum,Scottie Barnes,4433134,104,False,2027-01-31 15:00:00,BOS
 T's Top Team,Shai Gilgeous-Alexander,4278073,104,False,2027-01-31 15:00:00,CHI
-acuffing season,Tre Jones,4395626,104,False,2027-01-31 15:00:00,OKC
 Lil Dicky Ball,Trey Murphy III,4397688,104,False,2027-01-31 15:00:00,ORL
-acuffing season,Tristan da Silva,4702382,104,False,2027-01-31 15:00:00,BKN
 Victor Krum,Wendell Carter Jr.,4277847,104,False,2027-01-31 15:00:00,BKN
 Only Franz,Austin Reaves,4066457,104,False,2027-01-31 16:00:00,CHA
 Only Franz,Brandon Miller,4433287,104,False,2027-01-31 16:00:00,LAL
@@ -3610,6 +3567,7 @@ Brunson’s Burners,Jabari Smith Jr.,4432639,104,False,2027-01-31 17:30:00,DAL
 "Old Heads, Young Blood",Kevin Durant,3202,104,False,2027-01-31 17:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,104,False,2027-01-31 17:30:00,HOU
 acuffing season,Morez Johnson Jr.,4873153,104,False,2027-01-31 17:30:00,HOU
+acuffing season,Naji Marshall,4278594,104,False,2027-01-31 17:30:00,HOU
 T's Top Team,Reed Sheppard,4711272,104,False,2027-01-31 17:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,104,False,2027-01-31 17:30:00,HOU
 BLACK FLAGG,Tari Eason,4433192,104,False,2027-01-31 17:30:00,DAL
@@ -3682,6 +3640,7 @@ Jared Dubley,Keyonte George,4433627,105,False,2027-02-01 18:00:00,CLE
 Brunson’s Burners,Lauri Markkanen,4066336,105,False,2027-02-01 18:00:00,CLE
 T's Top Team,Peyton Watson,4576087,105,False,2027-02-01 18:00:00,UTA
 BLACK FLAGG,Brandin Podziemski,4709138,105,False,2027-02-01 19:00:00,SAS
+acuffing season,Brandon Williams,4397040,105,False,2027-02-01 19:00:00,SAS
 Aspiration Risk,Charles Bassey,4397886,105,False,2027-02-01 19:00:00,SAS
 T's Top Team,De'Aaron Fox,4066259,105,False,2027-02-01 19:00:00,GSW
 Lil Dicky Ball,Devin Vassell,4395630,105,False,2027-02-01 19:00:00,GSW
@@ -3717,8 +3676,6 @@ lee lee,Nikola Vucevic,6478,106,False,2027-02-02 16:00:00,NOP
 Aspiration Risk,Paolo Banchero,4432573,106,False,2027-02-02 16:00:00,NOP
 "Old Heads, Young Blood",Paul Reed,4278562,106,False,2027-02-02 16:00:00,CHI
 lee lee,Saddiq Bey,4397136,106,False,2027-02-02 16:00:00,ORL
-acuffing season,Tre Jones,4395626,106,False,2027-02-02 16:00:00,DET
-acuffing season,Tristan da Silva,4702382,106,False,2027-02-02 16:00:00,NOP
 Victor Krum,Wendell Carter Jr.,4277847,106,False,2027-02-02 16:00:00,NOP
 "Old Heads, Young Blood",Zion Williamson,4395628,106,False,2027-02-02 16:00:00,ORL
 Lil Dicky Ball,Bam Adebayo,4066261,106,False,2027-02-02 16:30:00,CHA
@@ -3745,6 +3702,7 @@ Aspiration Risk,Kawhi Leonard,6450,106,False,2027-02-02 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,106,False,2027-02-02 17:00:00,TOR
 Brunson’s Burners,Luka Doncic,3945274,106,False,2027-02-02 17:00:00,BOS
 acuffing season,Morez Johnson Jr.,4873153,106,False,2027-02-02 17:00:00,TOR
+acuffing season,Naji Marshall,4278594,106,False,2027-02-02 17:00:00,TOR
 BLACK FLAGG,Paul George,4251,106,False,2027-02-02 17:00:00,LAL
 Aspiration Risk,Payton Pritchard,4066354,106,False,2027-02-02 17:00:00,LAL
 lee lee,Quentin Grimes,4397014,106,False,2027-02-02 17:00:00,BOS
@@ -3853,6 +3811,7 @@ T's Top Team,Reed Sheppard,4711272,107,False,2027-02-03 18:30:00,UTA
 BLACK FLAGG,Tari Eason,4433192,107,False,2027-02-03 18:30:00,UTA
 BLACK FLAGG,Brandin Podziemski,4709138,107,False,2027-02-03 19:30:00,LAC
 Only Franz,Brandon Ingram,3913176,107,False,2027-02-03 19:30:00,GSW
+acuffing season,Brandon Williams,4397040,107,False,2027-02-03 19:30:00,LAC
 Lil Dicky Ball,Brook Lopez,3448,107,False,2027-02-03 19:30:00,GSW
 Aspiration Risk,Charles Bassey,4397886,107,False,2027-02-03 19:30:00,LAC
 acuffing season,Darius Garland,4396907,107,False,2027-02-03 19:30:00,GSW
@@ -3935,8 +3894,6 @@ Aspiration Risk,Paolo Banchero,4432573,108,False,2027-02-04 17:00:00,SAS
 T's Top Team,Shai Gilgeous-Alexander,4278073,108,False,2027-02-04 17:00:00,CHI
 Victor Krum,Stephon Castle,4845367,108,False,2027-02-04 17:00:00,ORL
 T's Top Team,Tobias Harris,6440,108,False,2027-02-04 17:00:00,ORL
-acuffing season,Tre Jones,4395626,108,False,2027-02-04 17:00:00,OKC
-acuffing season,Tristan da Silva,4702382,108,False,2027-02-04 17:00:00,SAS
 "Old Heads, Young Blood",Victor Wembanyama,5104157,108,False,2027-02-04 17:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,108,False,2027-02-04 17:00:00,SAS
 Aspiration Risk,Anthony Edwards,4594268,108,False,2027-02-04 19:00:00,SAC
@@ -3967,6 +3924,7 @@ lee lee,Julian Strawther,4432181,108,False,2027-02-04 19:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,108,False,2027-02-04 19:00:00,DEN
 acuffing season,LaMelo Ball,4432816,108,False,2027-02-04 19:00:00,SAC
 acuffing season,Morez Johnson Jr.,4873153,108,False,2027-02-04 19:00:00,DEN
+acuffing season,Naji Marshall,4278594,108,False,2027-02-04 19:00:00,DEN
 Only Franz,Nikola Jokic,3112335,108,False,2027-02-04 19:00:00,DAL
 T's Top Team,Peyton Watson,4576087,108,False,2027-02-04 19:00:00,POR
 "Old Heads, Young Blood",Precious Achiuwa,4431679,108,False,2027-02-04 19:00:00,MIN
@@ -3980,6 +3938,7 @@ Aspiration Risk,Aaron Wiggins,4397183,109,False,2027-02-05 16:00:00,BOS
 Only Franz,Ausar Thompson,4684742,109,False,2027-02-05 16:00:00,PHL
 BLACK FLAGG,Brandin Podziemski,4709138,109,False,2027-02-05 16:00:00,CHA
 Only Franz,Brandon Miller,4433287,109,False,2027-02-05 16:00:00,GSW
+acuffing season,Brandon Williams,4397040,109,False,2027-02-05 16:00:00,CHA
 Lil Dicky Ball,Cade Cunningham,4432166,109,False,2027-02-05 16:00:00,PHL
 Aspiration Risk,Charles Bassey,4397886,109,False,2027-02-05 16:00:00,CHA
 Jared Dubley,Coby White,4395651,109,False,2027-02-05 16:00:00,GSW
@@ -4069,6 +4028,7 @@ BLACK FLAGG,Kyrie Irving,6442,110,False,2027-02-06 12:00:00,UTA
 acuffing season,LaMelo Ball,4432816,110,False,2027-02-06 12:00:00,MIA
 Brunson’s Burners,Lauri Markkanen,4066336,110,False,2027-02-06 12:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,110,False,2027-02-06 12:00:00,UTA
+acuffing season,Naji Marshall,4278594,110,False,2027-02-06 12:00:00,UTA
 Brunson’s Burners,Rudy Gobert,3032976,110,False,2027-02-06 12:00:00,MIA
 BLACK FLAGG,Santi Aldama,4593125,110,False,2027-02-06 12:00:00,UTA
 Victor Krum,Zaccharie Risacher,5211175,110,False,2027-02-06 12:00:00,UTA
@@ -4117,7 +4077,6 @@ T's Top Team,Peyton Watson,4576087,110,False,2027-02-06 16:30:00,ORL
 T's Top Team,RJ Barrett,4395625,110,False,2027-02-06 16:30:00,MIL
 BLACK FLAGG,Ryan Rollins,4591725,110,False,2027-02-06 16:30:00,TOR
 Victor Krum,Scottie Barnes,4433134,110,False,2027-02-06 16:30:00,MIL
-acuffing season,Tristan da Silva,4702382,110,False,2027-02-06 16:30:00,CLE
 the emergency room,Tyler Herro,4395725,110,False,2027-02-06 16:30:00,TOR
 Victor Krum,Wendell Carter Jr.,4277847,110,False,2027-02-06 16:30:00,CLE
 Victor Krum,Caleb Wilson,5095151,110,False,2027-02-06 17:00:00,NOP
@@ -4130,7 +4089,6 @@ Jared Dubley,Michael Porter Jr.,4278104,110,False,2027-02-06 17:00:00,CHI
 acuffing season,Nic Claxton,4278067,110,False,2027-02-06 17:00:00,NOP
 "Old Heads, Young Blood",Norman Powell,2595516,110,False,2027-02-06 17:00:00,NOP
 lee lee,Saddiq Bey,4397136,110,False,2027-02-06 17:00:00,CHI
-acuffing season,Tre Jones,4395626,110,False,2027-02-06 17:00:00,NOP
 "Old Heads, Young Blood",Zion Williamson,4395628,110,False,2027-02-06 17:00:00,CHI
 Only Franz,Austin Reaves,4066457,110,False,2027-02-06 17:30:00,SAS
 T's Top Team,De'Aaron Fox,4066259,110,False,2027-02-06 17:30:00,LAL
@@ -4154,6 +4112,7 @@ Lil Dicky Ball,Zach LaVine,3064440,110,False,2027-02-06 19:00:00,PHO
 Aspiration Risk,Aaron Wiggins,4397183,111,False,2027-02-07 12:00:00,DEN
 Only Franz,Ausar Thompson,4684742,111,False,2027-02-07 12:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,111,False,2027-02-07 12:00:00,DET
+acuffing season,Brandon Williams,4397040,111,False,2027-02-07 12:00:00,DET
 Lil Dicky Ball,Cade Cunningham,4432166,111,False,2027-02-07 12:00:00,GSW
 Only Franz,Cameron Johnson,3138196,111,False,2027-02-07 12:00:00,ATL
 Aspiration Risk,Charles Bassey,4397886,111,False,2027-02-07 12:00:00,DET
@@ -4201,6 +4160,7 @@ acuffing season,Darius Garland,4396907,111,False,2027-02-07 13:30:00,DAL
 T's Top Team,Keaton Wagler,5254165,111,False,2027-02-07 13:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,111,False,2027-02-07 13:30:00,LAC
 acuffing season,Morez Johnson Jr.,4873153,111,False,2027-02-07 13:30:00,LAC
+acuffing season,Naji Marshall,4278594,111,False,2027-02-07 13:30:00,LAC
 BLACK FLAGG,Santi Aldama,4593125,111,False,2027-02-07 13:30:00,LAC
 Victor Krum,Zaccharie Risacher,5211175,111,False,2027-02-07 13:30:00,LAC
 Only Franz,Brandon Miller,4433287,111,False,2027-02-07 15:00:00,TOR
@@ -4288,7 +4248,6 @@ Lil Dicky Ball,Pascal Siakam,3149673,112,False,2027-02-08 16:00:00,NOP
 lee lee,Saddiq Bey,4397136,112,False,2027-02-08 16:00:00,IND
 the emergency room,T.J. McConnell,2530530,112,False,2027-02-08 16:00:00,NOP
 Aspiration Risk,Trae Young,4277905,112,False,2027-02-08 16:00:00,CHI
-acuffing season,Tre Jones,4395626,112,False,2027-02-08 16:00:00,WAS
 Lil Dicky Ball,Trey Murphy III,4397688,112,False,2027-02-08 16:00:00,PHL
 acuffing season,Tyrese Haliburton,4396993,112,False,2027-02-08 16:00:00,NOP
 BLACK FLAGG,Tyrese Maxey,4431678,112,False,2027-02-08 16:00:00,BKN
@@ -4315,7 +4274,6 @@ lee lee,Nikola Vucevic,6478,112,False,2027-02-08 17:00:00,MIL
 Aspiration Risk,Paolo Banchero,4432573,112,False,2027-02-08 17:00:00,MIL
 BLACK FLAGG,Ryan Rollins,4591725,112,False,2027-02-08 17:00:00,ORL
 BLACK FLAGG,Toumani Camara,4431736,112,False,2027-02-08 17:00:00,MEM
-acuffing season,Tristan da Silva,4702382,112,False,2027-02-08 17:00:00,MIL
 the emergency room,Ty Jerome,4065733,112,False,2027-02-08 17:00:00,POR
 the emergency room,Tyler Herro,4395725,112,False,2027-02-08 17:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,112,False,2027-02-08 17:00:00,MIL
@@ -4377,6 +4335,7 @@ Lil Dicky Ball,Trey Murphy III,4397688,113,False,2027-02-09 16:30:00,MIN
 Brunson’s Burners,Aday Mara,5174983,113,False,2027-02-09 17:00:00,POR
 BLACK FLAGG,Bennett Stirtz,5241364,113,False,2027-02-09 17:00:00,POR
 BLACK FLAGG,Brandin Podziemski,4709138,113,False,2027-02-09 17:00:00,CHI
+acuffing season,Brandon Williams,4397040,113,False,2027-02-09 17:00:00,CHI
 lee lee,Brayden Burries,5082206,113,False,2027-02-09 17:00:00,SAC
 Victor Krum,Caleb Wilson,5095151,113,False,2027-02-09 17:00:00,GSW
 Aspiration Risk,Charles Bassey,4397886,113,False,2027-02-09 17:00:00,CHI
@@ -4404,6 +4363,7 @@ BLACK FLAGG,Kyrie Irving,6442,113,False,2027-02-09 17:00:00,SAS
 Jared Dubley,Matas Buzelis,4711294,113,False,2027-02-09 17:00:00,GSW
 acuffing season,Morez Johnson Jr.,4873153,113,False,2027-02-09 17:00:00,SAS
 "Old Heads, Young Blood",Myles Turner,3133628,113,False,2027-02-09 17:00:00,SAC
+acuffing season,Naji Marshall,4278594,113,False,2027-02-09 17:00:00,SAS
 acuffing season,Nic Claxton,4278067,113,False,2027-02-09 17:00:00,GSW
 "Old Heads, Young Blood",Norman Powell,2595516,113,False,2027-02-09 17:00:00,GSW
 "Old Heads, Young Blood",Precious Achiuwa,4431679,113,False,2027-02-09 17:00:00,MIL
@@ -4414,7 +4374,6 @@ BLACK FLAGG,Stephen Curry,3975,113,False,2027-02-09 17:00:00,CHI
 Victor Krum,Stephon Castle,4845367,113,False,2027-02-09 17:00:00,DAL
 T's Top Team,Tobias Harris,6440,113,False,2027-02-09 17:00:00,DAL
 BLACK FLAGG,Toumani Camara,4431736,113,False,2027-02-09 17:00:00,OKC
-acuffing season,Tre Jones,4395626,113,False,2027-02-09 17:00:00,GSW
 the emergency room,Tyler Herro,4395725,113,False,2027-02-09 17:00:00,SAC
 "Old Heads, Young Blood",Victor Wembanyama,5104157,113,False,2027-02-09 17:00:00,DAL
 "Old Heads, Young Blood",Yaxel Lendeborg,5175737,113,False,2027-02-09 17:00:00,CHI
@@ -4483,6 +4442,7 @@ Aspiration Risk,Trae Young,4277905,114,False,2027-02-10 16:00:00,MIA
 acuffing season,Tyrese Haliburton,4396993,114,False,2027-02-10 16:00:00,CLE
 "Old Heads, Young Blood",Zion Williamson,4395628,114,False,2027-02-10 16:00:00,ATL
 BLACK FLAGG,Brandin Podziemski,4709138,114,False,2027-02-10 16:30:00,BOS
+acuffing season,Brandon Williams,4397040,114,False,2027-02-10 16:30:00,BOS
 Aspiration Risk,Charles Bassey,4397886,114,False,2027-02-10 16:30:00,BOS
 lee lee,Derrick White,3078576,114,False,2027-02-10 16:30:00,GSW
 Jared Dubley,Jayson Tatum,4065648,114,False,2027-02-10 16:30:00,GSW
@@ -4501,7 +4461,6 @@ Aspiration Risk,Jalen Suggs,4432165,114,False,2027-02-10 17:00:00,MEM
 Victor Krum,Jaylen Wells,5112087,114,False,2027-02-10 17:00:00,ORL
 lee lee,Nikola Vucevic,6478,114,False,2027-02-10 17:00:00,MEM
 Aspiration Risk,Paolo Banchero,4432573,114,False,2027-02-10 17:00:00,MEM
-acuffing season,Tristan da Silva,4702382,114,False,2027-02-10 17:00:00,MEM
 the emergency room,Ty Jerome,4065733,114,False,2027-02-10 17:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,114,False,2027-02-10 17:00:00,MEM
 Only Franz,Ausar Thompson,4684742,114,False,2027-02-10 18:00:00,PHO
@@ -4571,6 +4530,7 @@ Only Franz,Ja Morant,4279888,115,False,2027-02-11 17:00:00,DAL
 Lil Dicky Ball,Jrue Holiday,3995,115,False,2027-02-11 17:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,115,False,2027-02-11 17:00:00,POR
 acuffing season,Morez Johnson Jr.,4873153,115,False,2027-02-11 17:00:00,POR
+acuffing season,Naji Marshall,4278594,115,False,2027-02-11 17:00:00,POR
 BLACK FLAGG,Santi Aldama,4593125,115,False,2027-02-11 17:00:00,POR
 BLACK FLAGG,Toumani Camara,4431736,115,False,2027-02-11 17:00:00,DAL
 Victor Krum,Zaccharie Risacher,5211175,115,False,2027-02-11 17:00:00,POR
@@ -4599,7 +4559,6 @@ acuffing season,Nic Claxton,4278067,115,False,2027-02-11 18:00:00,DEN
 Only Franz,Nikola Jokic,3112335,115,False,2027-02-11 18:00:00,CHI
 "Old Heads, Young Blood",Norman Powell,2595516,115,False,2027-02-11 18:00:00,DEN
 Only Franz,Rui Hachimura,4066648,115,False,2027-02-11 18:00:00,CHI
-acuffing season,Tre Jones,4395626,115,False,2027-02-11 18:00:00,DEN
 Brunson’s Burners,Aday Mara,5174983,115,False,2027-02-11 18:30:00,SAS
 BLACK FLAGG,Bennett Stirtz,5241364,115,False,2027-02-11 18:30:00,SAS
 BLACK FLAGG,Chet Holmgren,4433255,115,False,2027-02-11 18:30:00,SAS
@@ -4642,7 +4601,6 @@ lee lee,Onyeka Okongwu,4431680,116,False,2027-02-12 16:00:00,PHO
 Aspiration Risk,Paolo Banchero,4432573,116,False,2027-02-12 16:00:00,MIA
 Aspiration Risk,Trae Young,4277905,116,False,2027-02-12 16:00:00,BKN
 Lil Dicky Ball,Trey Murphy III,4397688,116,False,2027-02-12 16:00:00,WAS
-acuffing season,Tristan da Silva,4702382,116,False,2027-02-12 16:00:00,MIA
 Victor Krum,Wendell Carter Jr.,4277847,116,False,2027-02-12 16:00:00,MIA
 Jared Dubley,Collin Murray-Boyles,5093267,116,False,2027-02-12 16:30:00,CLE
 Jared Dubley,Donovan Mitchell,3908809,116,False,2027-02-12 16:30:00,TOR
@@ -4724,6 +4682,7 @@ the emergency room,Kon Knueppel,5061575,117,False,2027-02-13 12:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,117,False,2027-02-13 12:00:00,CHA
 acuffing season,Morez Johnson Jr.,4873153,117,False,2027-02-13 12:00:00,CHA
 Aspiration Risk,Moussa Diabate,4433249,117,False,2027-02-13 12:00:00,DAL
+acuffing season,Naji Marshall,4278594,117,False,2027-02-13 12:00:00,CHA
 T's Top Team,Naz Reid,4396971,117,False,2027-02-13 12:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,117,False,2027-02-13 12:00:00,CHA
 Victor Krum,Zaccharie Risacher,5211175,117,False,2027-02-13 12:00:00,CHA
@@ -4775,11 +4734,11 @@ BLACK FLAGG,Ryan Rollins,4591725,117,False,2027-02-13 16:00:00,WAS
 Victor Krum,Stephon Castle,4845367,117,False,2027-02-13 16:00:00,ORL
 T's Top Team,Tobias Harris,6440,117,False,2027-02-13 16:00:00,ORL
 Aspiration Risk,Trae Young,4277905,117,False,2027-02-13 16:00:00,MIL
-acuffing season,Tristan da Silva,4702382,117,False,2027-02-13 16:00:00,SAS
 the emergency room,Tyler Herro,4395725,117,False,2027-02-13 16:00:00,WAS
 "Old Heads, Young Blood",Victor Wembanyama,5104157,117,False,2027-02-13 16:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,117,False,2027-02-13 16:00:00,SAS
 BLACK FLAGG,Brandin Podziemski,4709138,117,False,2027-02-13 17:30:00,NYK
+acuffing season,Brandon Williams,4397040,117,False,2027-02-13 17:30:00,NYK
 Aspiration Risk,Charles Bassey,4397886,117,False,2027-02-13 17:30:00,NYK
 T's Top Team,Jalen Brunson,3934672,117,False,2027-02-13 17:30:00,GSW
 Jared Dubley,Jimmy Butler III,6430,117,False,2027-02-13 17:30:00,NYK
@@ -4865,7 +4824,6 @@ Jared Dubley,Matas Buzelis,4711294,118,False,2027-02-14 12:30:00,POR
 acuffing season,Nic Claxton,4278067,118,False,2027-02-14 12:30:00,POR
 "Old Heads, Young Blood",Norman Powell,2595516,118,False,2027-02-14 12:30:00,POR
 BLACK FLAGG,Toumani Camara,4431736,118,False,2027-02-14 12:30:00,CHI
-acuffing season,Tre Jones,4395626,118,False,2027-02-14 12:30:00,POR
 Aspiration Risk,Anthony Edwards,4594268,119,False,2027-02-15 09:00:00,CHA
 the emergency room,Ayo Dosunmu,4397002,119,False,2027-02-15 09:00:00,CHA
 lee lee,Bones Hyland,4592492,119,False,2027-02-15 09:00:00,CHA
@@ -4886,6 +4844,7 @@ Victor Krum,Joel Embiid,3059318,119,False,2027-02-15 11:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,119,False,2027-02-15 11:30:00,PHL
 "Old Heads, Young Blood",LeBron James,1966,119,False,2027-02-15 11:30:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,119,False,2027-02-15 11:30:00,PHL
+acuffing season,Naji Marshall,4278594,119,False,2027-02-15 11:30:00,PHL
 BLACK FLAGG,Santi Aldama,4593125,119,False,2027-02-15 11:30:00,PHL
 BLACK FLAGG,Tyrese Maxey,4431678,119,False,2027-02-15 11:30:00,DAL
 Victor Krum,VJ Edgecombe,5124612,119,False,2027-02-15 11:30:00,DAL
@@ -4913,6 +4872,7 @@ Aspiration Risk,Trae Young,4277905,119,False,2027-02-15 16:00:00,PHO
 "Old Heads, Young Blood",Aaron Nesmith,4396909,119,False,2027-02-15 16:30:00,GSW
 acuffing season,Andrew Nembhard,4395712,119,False,2027-02-15 16:30:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,119,False,2027-02-15 16:30:00,IND
+acuffing season,Brandon Williams,4397040,119,False,2027-02-15 16:30:00,IND
 Aspiration Risk,Charles Bassey,4397886,119,False,2027-02-15 16:30:00,IND
 Only Franz,Ivica Zubac,4017837,119,False,2027-02-15 16:30:00,GSW
 Jared Dubley,Jimmy Butler III,6430,119,False,2027-02-15 16:30:00,IND
@@ -4944,7 +4904,6 @@ lee lee,Nikola Vucevic,6478,119,False,2027-02-15 17:00:00,OKC
 Victor Krum,OG Anunoby,3934719,119,False,2027-02-15 17:00:00,MEM
 Aspiration Risk,Paolo Banchero,4432573,119,False,2027-02-15 17:00:00,OKC
 T's Top Team,Shai Gilgeous-Alexander,4278073,119,False,2027-02-15 17:00:00,ORL
-acuffing season,Tristan da Silva,4702382,119,False,2027-02-15 17:00:00,OKC
 the emergency room,Ty Jerome,4065733,119,False,2027-02-15 17:00:00,NYK
 Victor Krum,Wendell Carter Jr.,4277847,119,False,2027-02-15 17:00:00,OKC
 the emergency room,Ace Bailey,4873138,119,False,2027-02-15 18:00:00,DET
@@ -5007,7 +4966,6 @@ acuffing season,Nic Claxton,4278067,120,False,2027-02-16 19:00:00,LAL
 lee lee,Quentin Grimes,4397014,120,False,2027-02-16 19:00:00,CHI
 lee lee,Saddiq Bey,4397136,120,False,2027-02-16 19:00:00,POR
 BLACK FLAGG,Toumani Camara,4431736,120,False,2027-02-16 19:00:00,NOP
-acuffing season,Tre Jones,4395626,120,False,2027-02-16 19:00:00,LAL
 acuffing season,Walker Kessler,4433136,120,False,2027-02-16 19:00:00,CHI
 "Old Heads, Young Blood",Zion Williamson,4395628,120,False,2027-02-16 19:00:00,POR
 T's Top Team,Alperen Sengun,4871144,120,False,2027-02-16 20:00:00,LAC
@@ -5076,6 +5034,7 @@ lee lee,Miles Bridges,4066383,121,False,2027-02-17 16:00:00,PHL
 acuffing season,Morez Johnson Jr.,4873153,121,False,2027-02-17 16:00:00,ORL
 Aspiration Risk,Moussa Diabate,4433249,121,False,2027-02-17 16:00:00,TOR
 "Old Heads, Young Blood",Myles Turner,3133628,121,False,2027-02-17 16:00:00,CLE
+acuffing season,Naji Marshall,4278594,121,False,2027-02-17 16:00:00,ORL
 T's Top Team,Naz Reid,4396971,121,False,2027-02-17 16:00:00,TOR
 lee lee,Nikola Vucevic,6478,121,False,2027-02-17 16:00:00,DAL
 Victor Krum,OG Anunoby,3934719,121,False,2027-02-17 16:00:00,DET
@@ -5087,7 +5046,6 @@ BLACK FLAGG,Ryan Rollins,4591725,121,False,2027-02-17 16:00:00,CLE
 BLACK FLAGG,Santi Aldama,4593125,121,False,2027-02-17 16:00:00,ORL
 Victor Krum,Scottie Barnes,4433134,121,False,2027-02-17 16:00:00,CHA
 Aspiration Risk,Trae Young,4277905,121,False,2027-02-17 16:00:00,MIA
-acuffing season,Tristan da Silva,4702382,121,False,2027-02-17 16:00:00,DAL
 the emergency room,Tyler Herro,4395725,121,False,2027-02-17 16:00:00,CLE
 BLACK FLAGG,Tyrese Maxey,4431678,121,False,2027-02-17 16:00:00,PHO
 Victor Krum,VJ Edgecombe,5124612,121,False,2027-02-17 16:00:00,PHO
@@ -5142,6 +5100,7 @@ T's Top Team,Shai Gilgeous-Alexander,4278073,121,False,2027-02-17 18:30:00,BOS
 "Old Heads, Young Blood",Aaron Nesmith,4396909,121,False,2027-02-17 19:00:00,SAC
 acuffing season,Andrew Nembhard,4395712,121,False,2027-02-17 19:00:00,SAC
 BLACK FLAGG,Brandin Podziemski,4709138,121,False,2027-02-17 19:00:00,NOP
+acuffing season,Brandon Williams,4397040,121,False,2027-02-17 19:00:00,NOP
 Aspiration Risk,Charles Bassey,4397886,121,False,2027-02-17 19:00:00,NOP
 acuffing season,Darius Acuff Jr.,5142620,121,False,2027-02-17 19:00:00,IND
 Victor Krum,De'Andre Hunter,4065732,121,False,2027-02-17 19:00:00,IND
@@ -5172,7 +5131,6 @@ T's Top Team,Keaton Wagler,5254165,121,False,2027-02-17 19:30:00,CHI
 Jared Dubley,Matas Buzelis,4711294,121,False,2027-02-17 19:30:00,LAC
 acuffing season,Nic Claxton,4278067,121,False,2027-02-17 19:30:00,LAC
 "Old Heads, Young Blood",Norman Powell,2595516,121,False,2027-02-17 19:30:00,LAC
-acuffing season,Tre Jones,4395626,121,False,2027-02-17 19:30:00,LAC
 Aspiration Risk,Anthony Edwards,4594268,122,False,2027-02-18 16:30:00,SAS
 the emergency room,Ayo Dosunmu,4397002,122,False,2027-02-18 16:30:00,SAS
 lee lee,Bones Hyland,4592492,122,False,2027-02-18 16:30:00,SAS
@@ -5254,7 +5212,6 @@ Aspiration Risk,Paolo Banchero,4432573,129,False,2027-02-25 16:00:00,CHA
 "Old Heads, Young Blood",Paul Reed,4278562,129,False,2027-02-25 16:00:00,MIA
 T's Top Team,Peyton Watson,4576087,129,False,2027-02-25 16:00:00,SAC
 "Old Heads, Young Blood",Precious Achiuwa,4431679,129,False,2027-02-25 16:00:00,CLE
-acuffing season,Tristan da Silva,4702382,129,False,2027-02-25 16:00:00,CHA
 Victor Krum,Wendell Carter Jr.,4277847,129,False,2027-02-25 16:00:00,CHA
 Lil Dicky Ball,Zach LaVine,3064440,129,False,2027-02-25 16:00:00,CLE
 Brunson’s Burners,Aday Mara,5174983,129,False,2027-02-25 16:30:00,NYK
@@ -5308,16 +5265,17 @@ lee lee,Onyeka Okongwu,4431680,129,False,2027-02-25 17:00:00,CHI
 BLACK FLAGG,Ryan Rollins,4591725,129,False,2027-02-25 17:00:00,WAS
 lee lee,Saddiq Bey,4397136,129,False,2027-02-25 17:00:00,PHO
 Aspiration Risk,Trae Young,4277905,129,False,2027-02-25 17:00:00,MIL
-acuffing season,Tre Jones,4395626,129,False,2027-02-25 17:00:00,ATL
 the emergency room,Tyler Herro,4395725,129,False,2027-02-25 17:00:00,WAS
 "Old Heads, Young Blood",Zion Williamson,4395628,129,False,2027-02-25 17:00:00,PHO
 BLACK FLAGG,Brandin Podziemski,4709138,129,False,2027-02-25 19:00:00,DAL
+acuffing season,Brandon Williams,4397040,129,False,2027-02-25 19:00:00,DAL
 Aspiration Risk,Charles Bassey,4397886,129,False,2027-02-25 19:00:00,DAL
 BLACK FLAGG,Cooper Flagg,5041939,129,False,2027-02-25 19:00:00,GSW
 Jared Dubley,Daniel Gafford,4278049,129,False,2027-02-25 19:00:00,GSW
 Jared Dubley,Jimmy Butler III,6430,129,False,2027-02-25 19:00:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,129,False,2027-02-25 19:00:00,GSW
 acuffing season,Morez Johnson Jr.,4873153,129,False,2027-02-25 19:00:00,GSW
+acuffing season,Naji Marshall,4278594,129,False,2027-02-25 19:00:00,GSW
 BLACK FLAGG,Santi Aldama,4593125,129,False,2027-02-25 19:00:00,GSW
 BLACK FLAGG,Stephen Curry,3975,129,False,2027-02-25 19:00:00,DAL
 "Old Heads, Young Blood",Yaxel Lendeborg,5175737,129,False,2027-02-25 19:00:00,DAL
@@ -5412,6 +5370,7 @@ lee lee,Julian Strawther,4432181,130,False,2027-02-26 19:00:00,LAL
 BLACK FLAGG,Kyrie Irving,6442,130,False,2027-02-26 19:00:00,POR
 Brunson’s Burners,Luka Doncic,3945274,130,False,2027-02-26 19:00:00,DEN
 acuffing season,Morez Johnson Jr.,4873153,130,False,2027-02-26 19:00:00,POR
+acuffing season,Naji Marshall,4278594,130,False,2027-02-26 19:00:00,POR
 Only Franz,Nikola Jokic,3112335,130,False,2027-02-26 19:00:00,LAL
 lee lee,Quentin Grimes,4397014,130,False,2027-02-26 19:00:00,DEN
 Only Franz,Rui Hachimura,4066648,130,False,2027-02-26 19:00:00,LAL
@@ -5463,7 +5422,6 @@ acuffing season,Mikel Brown Jr.,5101761,131,False,2027-02-27 17:00:00,CHI
 acuffing season,Nic Claxton,4278067,131,False,2027-02-27 17:00:00,BKN
 "Old Heads, Young Blood",Norman Powell,2595516,131,False,2027-02-27 17:00:00,BKN
 "Old Heads, Young Blood",Precious Achiuwa,4431679,131,False,2027-02-27 17:00:00,MEM
-acuffing season,Tre Jones,4395626,131,False,2027-02-27 17:00:00,BKN
 Lil Dicky Ball,Trey Murphy III,4397688,131,False,2027-02-27 17:00:00,CHI
 the emergency room,Ty Jerome,4065733,131,False,2027-02-27 17:00:00,SAC
 Lil Dicky Ball,Zach LaVine,3064440,131,False,2027-02-27 17:00:00,MEM
@@ -5507,6 +5465,7 @@ Jared Dubley,Daniel Gafford,4278049,132,False,2027-02-28 12:30:00,LAL
 BLACK FLAGG,Kyrie Irving,6442,132,False,2027-02-28 12:30:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,132,False,2027-02-28 12:30:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,132,False,2027-02-28 12:30:00,LAL
+acuffing season,Naji Marshall,4278594,132,False,2027-02-28 12:30:00,LAL
 lee lee,Quentin Grimes,4397014,132,False,2027-02-28 12:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,132,False,2027-02-28 12:30:00,LAL
 acuffing season,Walker Kessler,4433136,132,False,2027-02-28 12:30:00,DAL
@@ -5539,7 +5498,6 @@ Aspiration Risk,Nickeil Alexander-Walker,4278039,132,False,2027-02-28 13:30:00,O
 lee lee,Nikola Vucevic,6478,132,False,2027-02-28 13:30:00,ATL
 lee lee,Onyeka Okongwu,4431680,132,False,2027-02-28 13:30:00,ORL
 Aspiration Risk,Paolo Banchero,4432573,132,False,2027-02-28 13:30:00,ATL
-acuffing season,Tristan da Silva,4702382,132,False,2027-02-28 13:30:00,ATL
 Victor Krum,Wendell Carter Jr.,4277847,132,False,2027-02-28 13:30:00,ATL
 Aspiration Risk,Anthony Edwards,4594268,132,False,2027-02-28 16:00:00,BOS
 the emergency room,Ayo Dosunmu,4397002,132,False,2027-02-28 16:00:00,BOS
@@ -5617,7 +5575,6 @@ acuffing season,Nic Claxton,4278067,133,False,2027-03-01 16:00:00,DET
 "Old Heads, Young Blood",Norman Powell,2595516,133,False,2027-03-01 16:00:00,DET
 "Old Heads, Young Blood",Paul Reed,4278562,133,False,2027-03-01 16:00:00,CHI
 T's Top Team,Peyton Watson,4576087,133,False,2027-03-01 16:00:00,PHL
-acuffing season,Tre Jones,4395626,133,False,2027-03-01 16:00:00,DET
 BLACK FLAGG,Tyrese Maxey,4431678,133,False,2027-03-01 16:00:00,CLE
 Victor Krum,VJ Edgecombe,5124612,133,False,2027-03-01 16:00:00,CLE
 the emergency room,Ace Bailey,4873138,133,False,2027-03-01 17:00:00,NOP
@@ -5636,6 +5593,7 @@ lee lee,Saddiq Bey,4397136,133,False,2027-03-01 17:00:00,UTA
 T's Top Team,Alperen Sengun,4871144,133,False,2027-03-01 17:30:00,GSW
 the emergency room,Amen Thompson,4684740,133,False,2027-03-01 17:30:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,133,False,2027-03-01 17:30:00,HOU
+acuffing season,Brandon Williams,4397040,133,False,2027-03-01 17:30:00,HOU
 Aspiration Risk,Charles Bassey,4397886,133,False,2027-03-01 17:30:00,HOU
 "Old Heads, Young Blood",Fred VanVleet,2991230,133,False,2027-03-01 17:30:00,GSW
 Brunson’s Burners,Jabari Smith Jr.,4432639,133,False,2027-03-01 17:30:00,GSW
@@ -5687,7 +5645,6 @@ BLACK FLAGG,Paul George,4251,134,False,2027-03-02 16:00:00,IND
 Aspiration Risk,Payton Pritchard,4066354,134,False,2027-03-02 16:00:00,IND
 lee lee,Quentin Grimes,4397014,134,False,2027-03-02 16:00:00,ORL
 the emergency room,T.J. McConnell,2530530,134,False,2027-03-02 16:00:00,BOS
-acuffing season,Tristan da Silva,4702382,134,False,2027-03-02 16:00:00,LAL
 acuffing season,Tyrese Haliburton,4396993,134,False,2027-03-02 16:00:00,BOS
 acuffing season,Walker Kessler,4433136,134,False,2027-03-02 16:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,134,False,2027-03-02 16:00:00,LAL
@@ -5720,6 +5677,7 @@ the emergency room,Ayo Dosunmu,4397002,134,False,2027-03-02 17:00:00,OKC
 BLACK FLAGG,Bennett Stirtz,5241364,134,False,2027-03-02 17:00:00,MIN
 lee lee,Bones Hyland,4592492,134,False,2027-03-02 17:00:00,OKC
 BLACK FLAGG,Brandin Podziemski,4709138,134,False,2027-03-02 17:00:00,DAL
+acuffing season,Brandon Williams,4397040,134,False,2027-03-02 17:00:00,DAL
 lee lee,Brayden Burries,5082206,134,False,2027-03-02 17:00:00,DET
 Lil Dicky Ball,Cade Cunningham,4432166,134,False,2027-03-02 17:00:00,MIL
 Aspiration Risk,Charles Bassey,4397886,134,False,2027-03-02 17:00:00,DAL
@@ -5743,6 +5701,7 @@ BLACK FLAGG,Kyrie Irving,6442,134,False,2027-03-02 17:00:00,GSW
 acuffing season,LaMelo Ball,4432816,134,False,2027-03-02 17:00:00,OKC
 acuffing season,Morez Johnson Jr.,4873153,134,False,2027-03-02 17:00:00,GSW
 "Old Heads, Young Blood",Myles Turner,3133628,134,False,2027-03-02 17:00:00,DET
+acuffing season,Naji Marshall,4278594,134,False,2027-03-02 17:00:00,GSW
 "Old Heads, Young Blood",Paul Reed,4278562,134,False,2027-03-02 17:00:00,MIL
 Brunson’s Burners,Rudy Gobert,3032976,134,False,2027-03-02 17:00:00,OKC
 BLACK FLAGG,Ryan Rollins,4591725,134,False,2027-03-02 17:00:00,DET
@@ -5793,7 +5752,6 @@ acuffing season,Nic Claxton,4278067,135,False,2027-03-03 16:00:00,ATL
 Aspiration Risk,Nickeil Alexander-Walker,4278039,135,False,2027-03-03 16:00:00,CHI
 "Old Heads, Young Blood",Norman Powell,2595516,135,False,2027-03-03 16:00:00,ATL
 lee lee,Onyeka Okongwu,4431680,135,False,2027-03-03 16:00:00,CHI
-acuffing season,Tre Jones,4395626,135,False,2027-03-03 16:00:00,ATL
 BLACK FLAGG,Tyrese Maxey,4431678,135,False,2027-03-03 16:00:00,CHA
 Victor Krum,VJ Edgecombe,5124612,135,False,2027-03-03 16:00:00,CHA
 Lil Dicky Ball,Bam Adebayo,4066261,135,False,2027-03-03 16:30:00,TOR
@@ -5886,7 +5844,6 @@ T's Top Team,Peyton Watson,4576087,136,False,2027-03-04 16:00:00,POR
 lee lee,Quentin Grimes,4397014,136,False,2027-03-04 16:00:00,PHL
 the emergency room,T.J. McConnell,2530530,136,False,2027-03-04 16:00:00,ORL
 BLACK FLAGG,Toumani Camara,4431736,136,False,2027-03-04 16:00:00,CLE
-acuffing season,Tristan da Silva,4702382,136,False,2027-03-04 16:00:00,IND
 acuffing season,Tyrese Haliburton,4396993,136,False,2027-03-04 16:00:00,ORL
 BLACK FLAGG,Tyrese Maxey,4431678,136,False,2027-03-04 16:00:00,LAL
 Victor Krum,VJ Edgecombe,5124612,136,False,2027-03-04 16:00:00,LAL
@@ -5911,6 +5868,7 @@ Brunson’s Burners,Karl-Anthony Towns,3136195,136,False,2027-03-04 18:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,136,False,2027-03-04 18:30:00,NYK
 Brunson’s Burners,Mikal Bridges,3147657,136,False,2027-03-04 18:30:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,136,False,2027-03-04 18:30:00,NYK
+acuffing season,Naji Marshall,4278594,136,False,2027-03-04 18:30:00,NYK
 Victor Krum,OG Anunoby,3934719,136,False,2027-03-04 18:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,136,False,2027-03-04 18:30:00,NYK
 Victor Krum,Zaccharie Risacher,5211175,136,False,2027-03-04 18:30:00,NYK
@@ -5920,6 +5878,7 @@ Jared Dubley,Alex Sarr,5160992,136,False,2027-03-04 19:00:00,GSW
 the emergency room,Anthony Davis,6583,136,False,2027-03-04 19:00:00,GSW
 BLACK FLAGG,Bennett Stirtz,5241364,136,False,2027-03-04 19:00:00,SAC
 BLACK FLAGG,Brandin Podziemski,4709138,136,False,2027-03-04 19:00:00,WAS
+acuffing season,Brandon Williams,4397040,136,False,2027-03-04 19:00:00,WAS
 Aspiration Risk,Charles Bassey,4397886,136,False,2027-03-04 19:00:00,WAS
 BLACK FLAGG,Chet Holmgren,4433255,136,False,2027-03-04 19:00:00,SAC
 acuffing season,Darius Acuff Jr.,5142620,136,False,2027-03-04 19:00:00,OKC
@@ -5970,7 +5929,6 @@ Aspiration Risk,Paolo Banchero,4432573,137,False,2027-03-05 16:00:00,UTA
 BLACK FLAGG,Paul George,4251,137,False,2027-03-05 16:00:00,DET
 "Old Heads, Young Blood",Paul Reed,4278562,137,False,2027-03-05 16:00:00,BOS
 Aspiration Risk,Payton Pritchard,4066354,137,False,2027-03-05 16:00:00,DET
-acuffing season,Tristan da Silva,4702382,137,False,2027-03-05 16:00:00,UTA
 Victor Krum,Wendell Carter Jr.,4277847,137,False,2027-03-05 16:00:00,UTA
 Jared Dubley,Collin Murray-Boyles,5093267,137,False,2027-03-05 16:30:00,POR
 Brunson’s Burners,Damian Lillard,6606,137,False,2027-03-05 16:30:00,TOR
@@ -6045,7 +6003,6 @@ Aspiration Risk,Moussa Diabate,4433249,138,False,2027-03-06 14:00:00,CHI
 T's Top Team,Naz Reid,4396971,138,False,2027-03-06 14:00:00,CHI
 acuffing season,Nic Claxton,4278067,138,False,2027-03-06 14:00:00,CHA
 "Old Heads, Young Blood",Norman Powell,2595516,138,False,2027-03-06 14:00:00,CHA
-acuffing season,Tre Jones,4395626,138,False,2027-03-06 14:00:00,CHA
 Aspiration Risk,Aaron Wiggins,4397183,138,False,2027-03-06 14:30:00,CLE
 Jared Dubley,Donovan Mitchell,3908809,138,False,2027-03-06 14:30:00,ATL
 Victor Krum,Dyson Daniels,4869342,138,False,2027-03-06 14:30:00,CLE
@@ -6135,7 +6092,6 @@ Jared Dubley,Matas Buzelis,4711294,139,False,2027-03-07 14:00:00,POR
 acuffing season,Nic Claxton,4278067,139,False,2027-03-07 14:00:00,POR
 "Old Heads, Young Blood",Norman Powell,2595516,139,False,2027-03-07 14:00:00,POR
 BLACK FLAGG,Toumani Camara,4431736,139,False,2027-03-07 14:00:00,CHI
-acuffing season,Tre Jones,4395626,139,False,2027-03-07 14:00:00,POR
 T's Top Team,De'Aaron Fox,4066259,139,False,2027-03-07 16:30:00,NYK
 Lil Dicky Ball,Devin Vassell,4395630,139,False,2027-03-07 16:30:00,NYK
 Aspiration Risk,Dylan Harper,5037871,139,False,2027-03-07 16:30:00,NYK
@@ -6150,6 +6106,7 @@ T's Top Team,Tobias Harris,6440,139,False,2027-03-07 16:30:00,NYK
 T's Top Team,Alperen Sengun,4871144,139,False,2027-03-07 19:00:00,GSW
 the emergency room,Amen Thompson,4684740,139,False,2027-03-07 19:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,139,False,2027-03-07 19:00:00,HOU
+acuffing season,Brandon Williams,4397040,139,False,2027-03-07 19:00:00,HOU
 Aspiration Risk,Charles Bassey,4397886,139,False,2027-03-07 19:00:00,HOU
 "Old Heads, Young Blood",Fred VanVleet,2991230,139,False,2027-03-07 19:00:00,GSW
 Brunson’s Burners,Jabari Smith Jr.,4432639,139,False,2027-03-07 19:00:00,GSW
@@ -6234,6 +6191,7 @@ Only Franz,Isaiah Hartenstein,4222252,140,False,2027-03-08 18:30:00,DAL
 "Old Heads, Young Blood",Jared McCain,4683778,140,False,2027-03-08 18:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,140,False,2027-03-08 18:30:00,OKC
 acuffing season,Morez Johnson Jr.,4873153,140,False,2027-03-08 18:30:00,OKC
+acuffing season,Naji Marshall,4278594,140,False,2027-03-08 18:30:00,OKC
 BLACK FLAGG,Santi Aldama,4593125,140,False,2027-03-08 18:30:00,OKC
 T's Top Team,Shai Gilgeous-Alexander,4278073,140,False,2027-03-08 18:30:00,DAL
 Victor Krum,Zaccharie Risacher,5211175,140,False,2027-03-08 18:30:00,OKC
@@ -6271,7 +6229,6 @@ Aspiration Risk,Jalen Suggs,4432165,141,False,2027-03-09 16:00:00,PHO
 lee lee,Miles Bridges,4066383,141,False,2027-03-09 16:00:00,ORL
 lee lee,Nikola Vucevic,6478,141,False,2027-03-09 16:00:00,PHO
 Aspiration Risk,Paolo Banchero,4432573,141,False,2027-03-09 16:00:00,PHO
-acuffing season,Tristan da Silva,4702382,141,False,2027-03-09 16:00:00,PHO
 Victor Krum,Wendell Carter Jr.,4277847,141,False,2027-03-09 16:00:00,PHO
 lee lee,Brayden Burries,5082206,141,False,2027-03-09 16:30:00,BKN
 the emergency room,Day'Ron Sharpe,4432194,141,False,2027-03-09 16:30:00,MIL
@@ -6316,6 +6273,7 @@ BLACK FLAGG,Kyrie Irving,6442,141,False,2027-03-09 17:00:00,MEM
 Jared Dubley,Kyshawn George,5174563,141,False,2027-03-09 17:00:00,SAS
 Jared Dubley,Matas Buzelis,4711294,141,False,2027-03-09 17:00:00,BOS
 acuffing season,Morez Johnson Jr.,4873153,141,False,2027-03-09 17:00:00,MEM
+acuffing season,Naji Marshall,4278594,141,False,2027-03-09 17:00:00,MEM
 acuffing season,Nic Claxton,4278067,141,False,2027-03-09 17:00:00,BOS
 "Old Heads, Young Blood",Norman Powell,2595516,141,False,2027-03-09 17:00:00,BOS
 BLACK FLAGG,Paul George,4251,141,False,2027-03-09 17:00:00,CHI
@@ -6326,11 +6284,11 @@ BLACK FLAGG,Santi Aldama,4593125,141,False,2027-03-09 17:00:00,MEM
 Victor Krum,Stephon Castle,4845367,141,False,2027-03-09 17:00:00,WAS
 T's Top Team,Tobias Harris,6440,141,False,2027-03-09 17:00:00,WAS
 Aspiration Risk,Trae Young,4277905,141,False,2027-03-09 17:00:00,SAS
-acuffing season,Tre Jones,4395626,141,False,2027-03-09 17:00:00,BOS
 the emergency room,Ty Jerome,4065733,141,False,2027-03-09 17:00:00,DAL
 "Old Heads, Young Blood",Victor Wembanyama,5104157,141,False,2027-03-09 17:00:00,WAS
 Victor Krum,Zaccharie Risacher,5211175,141,False,2027-03-09 17:00:00,MEM
 BLACK FLAGG,Brandin Podziemski,4709138,141,False,2027-03-09 20:00:00,POR
+acuffing season,Brandon Williams,4397040,141,False,2027-03-09 20:00:00,POR
 Aspiration Risk,Charles Bassey,4397886,141,False,2027-03-09 20:00:00,POR
 Brunson’s Burners,Damian Lillard,6606,141,False,2027-03-09 20:00:00,GSW
 Jared Dubley,Deni Avdija,4683021,141,False,2027-03-09 20:00:00,GSW
@@ -6362,7 +6320,6 @@ T's Top Team,Naz Reid,4396971,142,False,2027-03-10 16:00:00,NOP
 lee lee,Nikola Vucevic,6478,142,False,2027-03-10 16:00:00,MIA
 Aspiration Risk,Paolo Banchero,4432573,142,False,2027-03-10 16:00:00,MIA
 lee lee,Saddiq Bey,4397136,142,False,2027-03-10 16:00:00,CHA
-acuffing season,Tristan da Silva,4702382,142,False,2027-03-10 16:00:00,MIA
 Victor Krum,Wendell Carter Jr.,4277847,142,False,2027-03-10 16:00:00,MIA
 "Old Heads, Young Blood",Zion Williamson,4395628,142,False,2027-03-10 16:00:00,CHA
 Brunson’s Burners,Aday Mara,5174983,142,False,2027-03-10 16:30:00,TOR
@@ -6407,6 +6364,7 @@ Aspiration Risk,Nickeil Alexander-Walker,4278039,142,False,2027-03-10 18:30:00,M
 lee lee,Onyeka Okongwu,4431680,142,False,2027-03-10 18:30:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,142,False,2027-03-10 18:30:00,ATL
 BLACK FLAGG,Brandin Podziemski,4709138,142,False,2027-03-10 19:00:00,SAC
+acuffing season,Brandon Williams,4397040,142,False,2027-03-10 19:00:00,SAC
 Only Franz,Cameron Johnson,3138196,142,False,2027-03-10 19:00:00,POR
 Aspiration Risk,Charles Bassey,4397886,142,False,2027-03-10 19:00:00,SAC
 T's Top Team,Christian Braun,4431767,142,False,2027-03-10 19:00:00,POR
@@ -6511,13 +6469,13 @@ Jared Dubley,Matas Buzelis,4711294,143,False,2027-03-11 17:00:00,PHO
 acuffing season,Mikel Brown Jr.,5101761,143,False,2027-03-11 17:00:00,ATL
 lee lee,Miles Bridges,4066383,143,False,2027-03-11 17:00:00,CHI
 acuffing season,Morez Johnson Jr.,4873153,143,False,2027-03-11 17:00:00,WAS
+acuffing season,Naji Marshall,4278594,143,False,2027-03-11 17:00:00,WAS
 acuffing season,Nic Claxton,4278067,143,False,2027-03-11 17:00:00,PHO
 Aspiration Risk,Nickeil Alexander-Walker,4278039,143,False,2027-03-11 17:00:00,BKN
 "Old Heads, Young Blood",Norman Powell,2595516,143,False,2027-03-11 17:00:00,PHO
 lee lee,Onyeka Okongwu,4431680,143,False,2027-03-11 17:00:00,BKN
 BLACK FLAGG,Santi Aldama,4593125,143,False,2027-03-11 17:00:00,WAS
 Aspiration Risk,Trae Young,4277905,143,False,2027-03-11 17:00:00,DAL
-acuffing season,Tre Jones,4395626,143,False,2027-03-11 17:00:00,PHO
 Lil Dicky Ball,Trey Murphy III,4397688,143,False,2027-03-11 17:00:00,ATL
 Victor Krum,Zaccharie Risacher,5211175,143,False,2027-03-11 17:00:00,WAS
 Only Franz,Austin Reaves,4066457,143,False,2027-03-11 19:00:00,NYK
@@ -6586,6 +6544,7 @@ Brunson’s Burners,Lauri Markkanen,4066336,144,False,2027-03-12 18:30:00,SAC
 Lil Dicky Ball,Zach LaVine,3064440,144,False,2027-03-12 18:30:00,UTA
 Only Franz,Austin Reaves,4066457,144,False,2027-03-12 19:00:00,CLE
 BLACK FLAGG,Brandin Podziemski,4709138,144,False,2027-03-12 19:00:00,DEN
+acuffing season,Brandon Williams,4397040,144,False,2027-03-12 19:00:00,DEN
 Only Franz,Cameron Johnson,3138196,144,False,2027-03-12 19:00:00,GSW
 Aspiration Risk,Charles Bassey,4397886,144,False,2027-03-12 19:00:00,DEN
 T's Top Team,Christian Braun,4431767,144,False,2027-03-12 19:00:00,GSW
@@ -6631,7 +6590,6 @@ lee lee,Onyeka Okongwu,4431680,145,False,2027-03-13 12:00:00,ORL
 Aspiration Risk,Paolo Banchero,4432573,145,False,2027-03-13 12:00:00,ATL
 "Old Heads, Young Blood",Paul Reed,4278562,145,False,2027-03-13 12:00:00,BKN
 Lil Dicky Ball,Trey Murphy III,4397688,145,False,2027-03-13 12:00:00,DET
-acuffing season,Tristan da Silva,4702382,145,False,2027-03-13 12:00:00,ATL
 Victor Krum,Wendell Carter Jr.,4277847,145,False,2027-03-13 12:00:00,ATL
 "Old Heads, Young Blood",Aaron Nesmith,4396909,145,False,2027-03-13 14:30:00,HOU
 T's Top Team,Alperen Sengun,4871144,145,False,2027-03-13 14:30:00,IND
@@ -6673,11 +6631,11 @@ BLACK FLAGG,Kyrie Irving,6442,145,False,2027-03-13 17:00:00,NOP
 Jared Dubley,Matas Buzelis,4711294,145,False,2027-03-13 17:00:00,MEM
 Jared Dubley,Michael Porter Jr.,4278104,145,False,2027-03-13 17:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,145,False,2027-03-13 17:00:00,NOP
+acuffing season,Naji Marshall,4278594,145,False,2027-03-13 17:00:00,NOP
 acuffing season,Nic Claxton,4278067,145,False,2027-03-13 17:00:00,MEM
 "Old Heads, Young Blood",Norman Powell,2595516,145,False,2027-03-13 17:00:00,MEM
 lee lee,Saddiq Bey,4397136,145,False,2027-03-13 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,145,False,2027-03-13 17:00:00,NOP
-acuffing season,Tre Jones,4395626,145,False,2027-03-13 17:00:00,MEM
 the emergency room,Ty Jerome,4065733,145,False,2027-03-13 17:00:00,CHI
 Victor Krum,Zaccharie Risacher,5211175,145,False,2027-03-13 17:00:00,NOP
 "Old Heads, Young Blood",Zion Williamson,4395628,145,False,2027-03-13 17:00:00,DAL
@@ -6778,6 +6736,7 @@ Brunson’s Burners,Rudy Gobert,3032976,146,False,2027-03-14 17:00:00,WAS
 Aspiration Risk,Trae Young,4277905,146,False,2027-03-14 17:00:00,MIN
 Only Franz,Austin Reaves,4066457,146,False,2027-03-14 19:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,146,False,2027-03-14 19:00:00,LAL
+acuffing season,Brandon Williams,4397040,146,False,2027-03-14 19:00:00,LAL
 Aspiration Risk,Charles Bassey,4397886,146,False,2027-03-14 19:00:00,LAL
 Jared Dubley,Jimmy Butler III,6430,146,False,2027-03-14 19:00:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,146,False,2027-03-14 19:00:00,GSW
@@ -6829,8 +6788,6 @@ acuffing season,Nic Claxton,4278067,147,False,2027-03-15 17:00:00,ORL
 lee lee,Nikola Vucevic,6478,147,False,2027-03-15 17:00:00,CHI
 "Old Heads, Young Blood",Norman Powell,2595516,147,False,2027-03-15 17:00:00,ORL
 Aspiration Risk,Paolo Banchero,4432573,147,False,2027-03-15 17:00:00,CHI
-acuffing season,Tre Jones,4395626,147,False,2027-03-15 17:00:00,ORL
-acuffing season,Tristan da Silva,4702382,147,False,2027-03-15 17:00:00,CHI
 the emergency room,Ty Jerome,4065733,147,False,2027-03-15 17:00:00,PHO
 Victor Krum,Wendell Carter Jr.,4277847,147,False,2027-03-15 17:00:00,CHI
 Aspiration Risk,Aaron Wiggins,4397183,147,False,2027-03-15 18:30:00,DAL
@@ -6841,6 +6798,7 @@ the emergency room,Jalen Johnson,4701230,147,False,2027-03-15 18:30:00,DAL
 Only Franz,Kingston Flemings,5149077,147,False,2027-03-15 18:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,147,False,2027-03-15 18:30:00,ATL
 acuffing season,Morez Johnson Jr.,4873153,147,False,2027-03-15 18:30:00,ATL
+acuffing season,Naji Marshall,4278594,147,False,2027-03-15 18:30:00,ATL
 Aspiration Risk,Nickeil Alexander-Walker,4278039,147,False,2027-03-15 18:30:00,DAL
 lee lee,Onyeka Okongwu,4431680,147,False,2027-03-15 18:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,147,False,2027-03-15 18:30:00,ATL
@@ -6916,7 +6874,6 @@ BLACK FLAGG,Ryan Rollins,4591725,148,False,2027-03-16 17:00:00,ORL
 lee lee,Saddiq Bey,4397136,148,False,2027-03-16 17:00:00,MIN
 T's Top Team,Shai Gilgeous-Alexander,4278073,148,False,2027-03-16 17:00:00,CHA
 the emergency room,T.J. McConnell,2530530,148,False,2027-03-16 17:00:00,DET
-acuffing season,Tristan da Silva,4702382,148,False,2027-03-16 17:00:00,MIL
 the emergency room,Tyler Herro,4395725,148,False,2027-03-16 17:00:00,ORL
 acuffing season,Tyrese Haliburton,4396993,148,False,2027-03-16 17:00:00,DET
 Victor Krum,Wendell Carter Jr.,4277847,148,False,2027-03-16 17:00:00,MIL
@@ -6936,6 +6893,7 @@ T's Top Team,Tobias Harris,6440,148,False,2027-03-16 17:30:00,HOU
 "Old Heads, Young Blood",Victor Wembanyama,5104157,148,False,2027-03-16 17:30:00,HOU
 Only Franz,Austin Reaves,4066457,148,False,2027-03-16 19:00:00,POR
 BLACK FLAGG,Brandin Podziemski,4709138,148,False,2027-03-16 19:00:00,CLE
+acuffing season,Brandon Williams,4397040,148,False,2027-03-16 19:00:00,CLE
 Aspiration Risk,Charles Bassey,4397886,148,False,2027-03-16 19:00:00,CLE
 Brunson’s Burners,Damian Lillard,6606,148,False,2027-03-16 19:00:00,LAL
 Jared Dubley,Deni Avdija,4683021,148,False,2027-03-16 19:00:00,LAL
@@ -6974,7 +6932,6 @@ Victor Krum,Josh Giddey,4871145,149,False,2027-03-17 16:00:00,PHL
 Jared Dubley,Matas Buzelis,4711294,149,False,2027-03-17 16:00:00,PHL
 acuffing season,Nic Claxton,4278067,149,False,2027-03-17 16:00:00,PHL
 "Old Heads, Young Blood",Norman Powell,2595516,149,False,2027-03-17 16:00:00,PHL
-acuffing season,Tre Jones,4395626,149,False,2027-03-17 16:00:00,PHL
 BLACK FLAGG,Tyrese Maxey,4431678,149,False,2027-03-17 16:00:00,CHI
 Victor Krum,VJ Edgecombe,5124612,149,False,2027-03-17 16:00:00,CHI
 Brunson’s Burners,Aday Mara,5174983,149,False,2027-03-17 16:30:00,DAL
@@ -6993,6 +6950,7 @@ Brunson’s Burners,Karl-Anthony Towns,3136195,149,False,2027-03-17 16:30:00,SAC
 BLACK FLAGG,Kyrie Irving,6442,149,False,2027-03-17 16:30:00,OKC
 Brunson’s Burners,Mikal Bridges,3147657,149,False,2027-03-17 16:30:00,SAC
 acuffing season,Morez Johnson Jr.,4873153,149,False,2027-03-17 16:30:00,OKC
+acuffing season,Naji Marshall,4278594,149,False,2027-03-17 16:30:00,OKC
 Victor Krum,OG Anunoby,3934719,149,False,2027-03-17 16:30:00,SAC
 "Old Heads, Young Blood",Precious Achiuwa,4431679,149,False,2027-03-17 16:30:00,NYK
 BLACK FLAGG,Santi Aldama,4593125,149,False,2027-03-17 16:30:00,OKC
@@ -7026,6 +6984,7 @@ lee lee,Onyeka Okongwu,4431680,149,False,2027-03-17 18:00:00,UTA
 Only Franz,Austin Reaves,4066457,149,False,2027-03-17 19:00:00,PHO
 Lil Dicky Ball,Bam Adebayo,4066261,149,False,2027-03-17 19:00:00,POR
 BLACK FLAGG,Brandin Podziemski,4709138,149,False,2027-03-17 19:00:00,MEM
+acuffing season,Brandon Williams,4397040,149,False,2027-03-17 19:00:00,MEM
 Aspiration Risk,Cam Spencer,4433083,149,False,2027-03-17 19:00:00,GSW
 Lil Dicky Ball,Cameron Boozer,5041935,149,False,2027-03-17 19:00:00,GSW
 BLACK FLAGG,Cedric Coward,4903027,149,False,2027-03-17 19:00:00,GSW
@@ -7088,7 +7047,6 @@ lee lee,Nikola Vucevic,6478,150,False,2027-03-18 16:30:00,BOS
 Aspiration Risk,Paolo Banchero,4432573,150,False,2027-03-18 16:30:00,BOS
 BLACK FLAGG,Paul George,4251,150,False,2027-03-18 16:30:00,ORL
 Aspiration Risk,Payton Pritchard,4066354,150,False,2027-03-18 16:30:00,ORL
-acuffing season,Tristan da Silva,4702382,150,False,2027-03-18 16:30:00,BOS
 Victor Krum,Wendell Carter Jr.,4277847,150,False,2027-03-18 16:30:00,BOS
 Only Franz,Ausar Thompson,4684742,150,False,2027-03-18 17:00:00,MIL
 Only Franz,Brandon Miller,4433287,150,False,2027-03-18 17:00:00,NOP
@@ -7192,6 +7150,7 @@ Lil Dicky Ball,Jeremiah Fears,5144091,151,False,2027-03-19 17:00:00,HOU
 BLACK FLAGG,Kyrie Irving,6442,151,False,2027-03-19 17:00:00,SAS
 Jared Dubley,Michael Porter Jr.,4278104,151,False,2027-03-19 17:00:00,HOU
 acuffing season,Morez Johnson Jr.,4873153,151,False,2027-03-19 17:00:00,SAS
+acuffing season,Naji Marshall,4278594,151,False,2027-03-19 17:00:00,SAS
 T's Top Team,Reed Sheppard,4711272,151,False,2027-03-19 17:00:00,NOP
 lee lee,Saddiq Bey,4397136,151,False,2027-03-19 17:00:00,HOU
 BLACK FLAGG,Santi Aldama,4593125,151,False,2027-03-19 17:00:00,SAS
@@ -7204,6 +7163,7 @@ Victor Krum,Zaccharie Risacher,5211175,151,False,2027-03-19 17:00:00,SAS
 Aspiration Risk,Aaron Wiggins,4397183,151,False,2027-03-19 19:00:00,LAL
 Only Franz,Austin Reaves,4066457,151,False,2027-03-19 19:00:00,ATL
 BLACK FLAGG,Brandin Podziemski,4709138,151,False,2027-03-19 19:00:00,POR
+acuffing season,Brandon Williams,4397040,151,False,2027-03-19 19:00:00,POR
 Aspiration Risk,Charles Bassey,4397886,151,False,2027-03-19 19:00:00,POR
 Brunson’s Burners,Damian Lillard,6606,151,False,2027-03-19 19:00:00,GSW
 Jared Dubley,Deni Avdija,4683021,151,False,2027-03-19 19:00:00,GSW
@@ -7255,7 +7215,6 @@ Only Franz,Nikola Jokic,3112335,152,False,2027-03-20 16:00:00,ORL
 lee lee,Nikola Vucevic,6478,152,False,2027-03-20 16:00:00,DEN
 Aspiration Risk,Paolo Banchero,4432573,152,False,2027-03-20 16:00:00,DEN
 Only Franz,Rui Hachimura,4066648,152,False,2027-03-20 16:00:00,ORL
-acuffing season,Tristan da Silva,4702382,152,False,2027-03-20 16:00:00,DEN
 Victor Krum,Wendell Carter Jr.,4277847,152,False,2027-03-20 16:00:00,DEN
 Victor Krum,Caleb Wilson,5095151,152,False,2027-03-20 16:30:00,CLE
 Jared Dubley,Donovan Mitchell,3908809,152,False,2027-03-20 16:30:00,CHI
@@ -7267,7 +7226,6 @@ Jared Dubley,Matas Buzelis,4711294,152,False,2027-03-20 16:30:00,CLE
 acuffing season,Nic Claxton,4278067,152,False,2027-03-20 16:30:00,CLE
 "Old Heads, Young Blood",Norman Powell,2595516,152,False,2027-03-20 16:30:00,CLE
 T's Top Team,Peyton Watson,4576087,152,False,2027-03-20 16:30:00,CHI
-acuffing season,Tre Jones,4395626,152,False,2027-03-20 16:30:00,CLE
 "Old Heads, Young Blood",Aaron Nesmith,4396909,152,False,2027-03-20 17:00:00,MIL
 Brunson’s Burners,Aday Mara,5174983,152,False,2027-03-20 17:00:00,MEM
 acuffing season,Andrew Nembhard,4395712,152,False,2027-03-20 17:00:00,MIL
@@ -7391,6 +7349,7 @@ Jared Dubley,Daniel Gafford,4278049,153,False,2027-03-21 19:00:00,LAL
 BLACK FLAGG,Kyrie Irving,6442,153,False,2027-03-21 19:00:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,153,False,2027-03-21 19:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,153,False,2027-03-21 19:00:00,LAL
+acuffing season,Naji Marshall,4278594,153,False,2027-03-21 19:00:00,LAL
 lee lee,Quentin Grimes,4397014,153,False,2027-03-21 19:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,153,False,2027-03-21 19:00:00,LAL
 acuffing season,Walker Kessler,4433136,153,False,2027-03-21 19:00:00,DAL
@@ -7420,7 +7379,6 @@ T's Top Team,Peyton Watson,4576087,154,False,2027-03-22 16:00:00,HOU
 T's Top Team,Reed Sheppard,4711272,154,False,2027-03-22 16:00:00,CLE
 the emergency room,T.J. McConnell,2530530,154,False,2027-03-22 16:00:00,ORL
 BLACK FLAGG,Tari Eason,4433192,154,False,2027-03-22 16:00:00,CLE
-acuffing season,Tristan da Silva,4702382,154,False,2027-03-22 16:00:00,IND
 acuffing season,Tyrese Haliburton,4396993,154,False,2027-03-22 16:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,154,False,2027-03-22 16:00:00,IND
 Aspiration Risk,AJ Dybantsa,5142718,154,False,2027-03-22 17:00:00,MIL
@@ -7453,7 +7411,6 @@ acuffing season,Nic Claxton,4278067,154,False,2027-03-22 17:00:00,SAC
 "Old Heads, Young Blood",Precious Achiuwa,4431679,154,False,2027-03-22 17:00:00,CHI
 BLACK FLAGG,Ryan Rollins,4591725,154,False,2027-03-22 17:00:00,WAS
 Aspiration Risk,Trae Young,4277905,154,False,2027-03-22 17:00:00,MIL
-acuffing season,Tre Jones,4395626,154,False,2027-03-22 17:00:00,SAC
 the emergency room,Ty Jerome,4065733,154,False,2027-03-22 17:00:00,CHA
 the emergency room,Tyler Herro,4395725,154,False,2027-03-22 17:00:00,WAS
 Lil Dicky Ball,Zach LaVine,3064440,154,False,2027-03-22 17:00:00,CHI
@@ -7475,6 +7432,7 @@ acuffing season,LaMelo Ball,4432816,154,False,2027-03-22 18:30:00,DET
 Brunson’s Burners,Rudy Gobert,3032976,154,False,2027-03-22 18:30:00,DET
 Aspiration Risk,Aaron Wiggins,4397183,154,False,2027-03-22 19:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,154,False,2027-03-22 19:00:00,ATL
+acuffing season,Brandon Williams,4397040,154,False,2027-03-22 19:00:00,ATL
 Aspiration Risk,Charles Bassey,4397886,154,False,2027-03-22 19:00:00,ATL
 Victor Krum,Dyson Daniels,4869342,154,False,2027-03-22 19:00:00,GSW
 the emergency room,Jalen Johnson,4701230,154,False,2027-03-22 19:00:00,GSW
@@ -7492,6 +7450,7 @@ acuffing season,Darius Garland,4396907,154,False,2027-03-22 19:30:00,DAL
 T's Top Team,Keaton Wagler,5254165,154,False,2027-03-22 19:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,154,False,2027-03-22 19:30:00,LAC
 acuffing season,Morez Johnson Jr.,4873153,154,False,2027-03-22 19:30:00,LAC
+acuffing season,Naji Marshall,4278594,154,False,2027-03-22 19:30:00,LAC
 BLACK FLAGG,Santi Aldama,4593125,154,False,2027-03-22 19:30:00,LAC
 Victor Krum,Zaccharie Risacher,5211175,154,False,2027-03-22 19:30:00,LAC
 the emergency room,Day'Ron Sharpe,4432194,155,False,2027-03-23 16:30:00,BOS
@@ -7638,20 +7597,20 @@ BLACK FLAGG,Kyrie Irving,6442,156,False,2027-03-24 17:00:00,MIN
 acuffing season,LaMelo Ball,4432816,156,False,2027-03-24 17:00:00,DAL
 Jared Dubley,Matas Buzelis,4711294,156,False,2027-03-24 17:00:00,ORL
 acuffing season,Morez Johnson Jr.,4873153,156,False,2027-03-24 17:00:00,MIN
+acuffing season,Naji Marshall,4278594,156,False,2027-03-24 17:00:00,MIN
 acuffing season,Nic Claxton,4278067,156,False,2027-03-24 17:00:00,ORL
 lee lee,Nikola Vucevic,6478,156,False,2027-03-24 17:00:00,CHI
 "Old Heads, Young Blood",Norman Powell,2595516,156,False,2027-03-24 17:00:00,ORL
 Aspiration Risk,Paolo Banchero,4432573,156,False,2027-03-24 17:00:00,CHI
 Brunson’s Burners,Rudy Gobert,3032976,156,False,2027-03-24 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,156,False,2027-03-24 17:00:00,MIN
-acuffing season,Tre Jones,4395626,156,False,2027-03-24 17:00:00,ORL
-acuffing season,Tristan da Silva,4702382,156,False,2027-03-24 17:00:00,CHI
 Victor Krum,Wendell Carter Jr.,4277847,156,False,2027-03-24 17:00:00,CHI
 Victor Krum,Zaccharie Risacher,5211175,156,False,2027-03-24 17:00:00,MIN
 Aspiration Risk,Aaron Wiggins,4397183,156,False,2027-03-24 19:00:00,SAC
 Brunson’s Burners,Aday Mara,5174983,156,False,2027-03-24 19:00:00,PHO
 BLACK FLAGG,Bennett Stirtz,5241364,156,False,2027-03-24 19:00:00,PHO
 BLACK FLAGG,Brandin Podziemski,4709138,156,False,2027-03-24 19:00:00,PHL
+acuffing season,Brandon Williams,4397040,156,False,2027-03-24 19:00:00,PHL
 Aspiration Risk,Charles Bassey,4397886,156,False,2027-03-24 19:00:00,PHL
 BLACK FLAGG,Chet Holmgren,4433255,156,False,2027-03-24 19:00:00,PHO
 acuffing season,Darius Acuff Jr.,5142620,156,False,2027-03-24 19:00:00,ATL
@@ -7760,9 +7719,9 @@ Victor Krum,Josh Giddey,4871145,157,False,2027-03-25 17:00:00,MEM
 Jared Dubley,Matas Buzelis,4711294,157,False,2027-03-25 17:00:00,MEM
 acuffing season,Nic Claxton,4278067,157,False,2027-03-25 17:00:00,MEM
 "Old Heads, Young Blood",Norman Powell,2595516,157,False,2027-03-25 17:00:00,MEM
-acuffing season,Tre Jones,4395626,157,False,2027-03-25 17:00:00,MEM
 the emergency room,Ty Jerome,4065733,157,False,2027-03-25 17:00:00,CHI
 BLACK FLAGG,Brandin Podziemski,4709138,157,False,2027-03-25 19:00:00,TOR
+acuffing season,Brandon Williams,4397040,157,False,2027-03-25 19:00:00,TOR
 Aspiration Risk,Charles Bassey,4397886,157,False,2027-03-25 19:00:00,TOR
 Jared Dubley,Collin Murray-Boyles,5093267,157,False,2027-03-25 19:00:00,GSW
 Brunson’s Burners,Immanuel Quickley,4395724,157,False,2027-03-25 19:00:00,GSW
@@ -7813,13 +7772,13 @@ BLACK FLAGG,Kyrie Irving,6442,158,False,2027-03-26 17:00:00,NOP
 acuffing season,LaMelo Ball,4432816,158,False,2027-03-26 17:00:00,ORL
 Jared Dubley,Michael Porter Jr.,4278104,158,False,2027-03-26 17:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,158,False,2027-03-26 17:00:00,NOP
+acuffing season,Naji Marshall,4278594,158,False,2027-03-26 17:00:00,NOP
 lee lee,Nikola Vucevic,6478,158,False,2027-03-26 17:00:00,MIN
 Aspiration Risk,Paolo Banchero,4432573,158,False,2027-03-26 17:00:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,158,False,2027-03-26 17:00:00,ORL
 lee lee,Saddiq Bey,4397136,158,False,2027-03-26 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,158,False,2027-03-26 17:00:00,NOP
 T's Top Team,Shai Gilgeous-Alexander,4278073,158,False,2027-03-26 17:00:00,LAC
-acuffing season,Tristan da Silva,4702382,158,False,2027-03-26 17:00:00,MIN
 Victor Krum,Wendell Carter Jr.,4277847,158,False,2027-03-26 17:00:00,MIN
 Victor Krum,Zaccharie Risacher,5211175,158,False,2027-03-26 17:00:00,NOP
 "Old Heads, Young Blood",Zion Williamson,4395628,158,False,2027-03-26 17:00:00,DAL
@@ -7865,6 +7824,7 @@ the emergency room,Ace Bailey,4873138,159,False,2027-03-27 16:00:00,ATL
 Jared Dubley,Alex Sarr,5160992,159,False,2027-03-27 16:00:00,GSW
 the emergency room,Anthony Davis,6583,159,False,2027-03-27 16:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,159,False,2027-03-27 16:00:00,WAS
+acuffing season,Brandon Williams,4397040,159,False,2027-03-27 16:00:00,WAS
 Brunson’s Burners,Brice Sensabaugh,5105839,159,False,2027-03-27 16:00:00,ATL
 Aspiration Risk,Charles Bassey,4397886,159,False,2027-03-27 16:00:00,WAS
 Brunson’s Burners,Darryn Peterson,5041955,159,False,2027-03-27 16:00:00,ATL
@@ -7900,7 +7860,6 @@ acuffing season,Nic Claxton,4278067,159,False,2027-03-27 17:00:00,LAC
 "Old Heads, Young Blood",Norman Powell,2595516,159,False,2027-03-27 17:00:00,LAC
 BLACK FLAGG,Paul George,4251,159,False,2027-03-27 17:00:00,MIA
 Aspiration Risk,Payton Pritchard,4066354,159,False,2027-03-27 17:00:00,MIA
-acuffing season,Tre Jones,4395626,159,False,2027-03-27 17:00:00,LAC
 lee lee,Brayden Burries,5082206,159,False,2027-03-27 19:00:00,POR
 Jared Dubley,Collin Murray-Boyles,5093267,159,False,2027-03-27 19:00:00,SAC
 Brunson’s Burners,Damian Lillard,6606,159,False,2027-03-27 19:00:00,MIL
@@ -7937,7 +7896,6 @@ Brunson’s Burners,Mikal Bridges,3147657,160,False,2027-03-28 09:30:00,ORL
 lee lee,Nikola Vucevic,6478,160,False,2027-03-28 09:30:00,NYK
 Victor Krum,OG Anunoby,3934719,160,False,2027-03-28 09:30:00,ORL
 Aspiration Risk,Paolo Banchero,4432573,160,False,2027-03-28 09:30:00,NYK
-acuffing season,Tristan da Silva,4702382,160,False,2027-03-28 09:30:00,NYK
 Victor Krum,Wendell Carter Jr.,4277847,160,False,2027-03-28 09:30:00,NYK
 T's Top Team,Alperen Sengun,4871144,160,False,2027-03-28 12:00:00,LAL
 the emergency room,Amen Thompson,4684740,160,False,2027-03-28 12:00:00,LAL
@@ -7980,6 +7938,7 @@ Jared Dubley,Kyshawn George,5174563,160,False,2027-03-28 15:00:00,DAL
 Brunson’s Burners,Lauri Markkanen,4066336,160,False,2027-03-28 15:00:00,CHA
 acuffing season,Morez Johnson Jr.,4873153,160,False,2027-03-28 15:00:00,WAS
 Aspiration Risk,Moussa Diabate,4433249,160,False,2027-03-28 15:00:00,UTA
+acuffing season,Naji Marshall,4278594,160,False,2027-03-28 15:00:00,WAS
 T's Top Team,Naz Reid,4396971,160,False,2027-03-28 15:00:00,UTA
 BLACK FLAGG,Santi Aldama,4593125,160,False,2027-03-28 15:00:00,WAS
 Aspiration Risk,Trae Young,4277905,160,False,2027-03-28 15:00:00,DAL
@@ -8068,6 +8027,7 @@ lee lee,Onyeka Okongwu,4431680,161,False,2027-03-29 16:00:00,MIN
 T's Top Team,Peyton Watson,4576087,161,False,2027-03-29 16:00:00,MIA
 Brunson’s Burners,Rudy Gobert,3032976,161,False,2027-03-29 16:00:00,ATL
 BLACK FLAGG,Brandin Podziemski,4709138,161,False,2027-03-29 16:30:00,BKN
+acuffing season,Brandon Williams,4397040,161,False,2027-03-29 16:30:00,BKN
 Aspiration Risk,Charles Bassey,4397886,161,False,2027-03-29 16:30:00,BKN
 the emergency room,Day'Ron Sharpe,4432194,161,False,2027-03-29 16:30:00,GSW
 Jared Dubley,Jimmy Butler III,6430,161,False,2027-03-29 16:30:00,BKN
@@ -8091,6 +8051,7 @@ BLACK FLAGG,Kyrie Irving,6442,161,False,2027-03-29 17:00:00,MIL
 Jared Dubley,Matas Buzelis,4711294,161,False,2027-03-29 17:00:00,IND
 acuffing season,Morez Johnson Jr.,4873153,161,False,2027-03-29 17:00:00,MIL
 "Old Heads, Young Blood",Myles Turner,3133628,161,False,2027-03-29 17:00:00,DAL
+acuffing season,Naji Marshall,4278594,161,False,2027-03-29 17:00:00,MIL
 acuffing season,Nic Claxton,4278067,161,False,2027-03-29 17:00:00,IND
 "Old Heads, Young Blood",Norman Powell,2595516,161,False,2027-03-29 17:00:00,IND
 T's Top Team,Obi Toppin,4278355,161,False,2027-03-29 17:00:00,CHI
@@ -8098,7 +8059,6 @@ Lil Dicky Ball,Pascal Siakam,3149673,161,False,2027-03-29 17:00:00,CHI
 BLACK FLAGG,Ryan Rollins,4591725,161,False,2027-03-29 17:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,161,False,2027-03-29 17:00:00,MIL
 the emergency room,T.J. McConnell,2530530,161,False,2027-03-29 17:00:00,CHI
-acuffing season,Tre Jones,4395626,161,False,2027-03-29 17:00:00,IND
 the emergency room,Tyler Herro,4395725,161,False,2027-03-29 17:00:00,DAL
 acuffing season,Tyrese Haliburton,4396993,161,False,2027-03-29 17:00:00,CHI
 Victor Krum,Zaccharie Risacher,5211175,161,False,2027-03-29 17:00:00,MIL
@@ -8164,7 +8124,6 @@ BLACK FLAGG,Paul George,4251,162,False,2027-03-30 17:00:00,IND
 Aspiration Risk,Payton Pritchard,4066354,162,False,2027-03-30 17:00:00,IND
 lee lee,Quentin Grimes,4397014,162,False,2027-03-30 17:00:00,MEM
 the emergency room,T.J. McConnell,2530530,162,False,2027-03-30 17:00:00,BOS
-acuffing season,Tristan da Silva,4702382,162,False,2027-03-30 17:00:00,NYK
 the emergency room,Ty Jerome,4065733,162,False,2027-03-30 17:00:00,LAL
 acuffing season,Tyrese Haliburton,4396993,162,False,2027-03-30 17:00:00,BOS
 acuffing season,Walker Kessler,4433136,162,False,2027-03-30 17:00:00,MEM
@@ -8202,6 +8161,7 @@ the emergency room,Anthony Davis,6583,163,False,2027-03-31 16:00:00,CHI
 Only Franz,Ausar Thompson,4684742,163,False,2027-03-31 16:00:00,TOR
 BLACK FLAGG,Brandin Podziemski,4709138,163,False,2027-03-31 16:00:00,PHL
 Only Franz,Brandon Ingram,3913176,163,False,2027-03-31 16:00:00,ATL
+acuffing season,Brandon Williams,4397040,163,False,2027-03-31 16:00:00,PHL
 Lil Dicky Ball,Brook Lopez,3448,163,False,2027-03-31 16:00:00,ATL
 Lil Dicky Ball,Cade Cunningham,4432166,163,False,2027-03-31 16:00:00,TOR
 Victor Krum,Caleb Wilson,5095151,163,False,2027-03-31 16:00:00,WAS
@@ -8240,7 +8200,6 @@ T's Top Team,RJ Barrett,4395625,163,False,2027-03-31 16:00:00,DET
 Victor Krum,Scottie Barnes,4433134,163,False,2027-03-31 16:00:00,DET
 BLACK FLAGG,Stephen Curry,3975,163,False,2027-03-31 16:00:00,PHL
 Aspiration Risk,Trae Young,4277905,163,False,2027-03-31 16:00:00,CHI
-acuffing season,Tre Jones,4395626,163,False,2027-03-31 16:00:00,WAS
 BLACK FLAGG,Tyrese Maxey,4431678,163,False,2027-03-31 16:00:00,GSW
 Victor Krum,VJ Edgecombe,5124612,163,False,2027-03-31 16:00:00,GSW
 "Old Heads, Young Blood",Yaxel Lendeborg,5175737,163,False,2027-03-31 16:00:00,PHL
@@ -8297,6 +8256,7 @@ Lil Dicky Ball,Jamal Murray,3936299,163,False,2027-03-31 18:30:00,DAL
 lee lee,Julian Strawther,4432181,163,False,2027-03-31 18:30:00,DAL
 BLACK FLAGG,Kyrie Irving,6442,163,False,2027-03-31 18:30:00,DEN
 acuffing season,Morez Johnson Jr.,4873153,163,False,2027-03-31 18:30:00,DEN
+acuffing season,Naji Marshall,4278594,163,False,2027-03-31 18:30:00,DEN
 Only Franz,Nikola Jokic,3112335,163,False,2027-03-31 18:30:00,DAL
 Only Franz,Rui Hachimura,4066648,163,False,2027-03-31 18:30:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,163,False,2027-03-31 18:30:00,DEN
@@ -8336,7 +8296,6 @@ BLACK FLAGG,Paul George,4251,164,False,2027-04-01 16:00:00,CLE
 Aspiration Risk,Payton Pritchard,4066354,164,False,2027-04-01 16:00:00,CLE
 T's Top Team,Peyton Watson,4576087,164,False,2027-04-01 16:00:00,BOS
 the emergency room,T.J. McConnell,2530530,164,False,2027-04-01 16:00:00,ORL
-acuffing season,Tristan da Silva,4702382,164,False,2027-04-01 16:00:00,IND
 acuffing season,Tyrese Haliburton,4396993,164,False,2027-04-01 16:00:00,ORL
 Victor Krum,Wendell Carter Jr.,4277847,164,False,2027-04-01 16:00:00,IND
 Only Franz,Brandon Miller,4433287,164,False,2027-04-01 16:30:00,NYK
@@ -8376,6 +8335,7 @@ the emergency room,Ayo Dosunmu,4397002,165,False,2027-04-02 16:30:00,GSW
 Lil Dicky Ball,Bam Adebayo,4066261,165,False,2027-04-02 16:30:00,BOS
 lee lee,Bones Hyland,4592492,165,False,2027-04-02 16:30:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,165,False,2027-04-02 16:30:00,MIN
+acuffing season,Brandon Williams,4397040,165,False,2027-04-02 16:30:00,MIN
 Aspiration Risk,Charles Bassey,4397886,165,False,2027-04-02 16:30:00,MIN
 acuffing season,Davion Mitchell,4278053,165,False,2027-04-02 16:30:00,BOS
 the emergency room,Day'Ron Sharpe,4432194,165,False,2027-04-02 16:30:00,NYK
@@ -8427,6 +8387,7 @@ Jared Dubley,Matas Buzelis,4711294,165,False,2027-04-02 17:00:00,DET
 acuffing season,Morez Johnson Jr.,4873153,165,False,2027-04-02 17:00:00,SAC
 Aspiration Risk,Moussa Diabate,4433249,165,False,2027-04-02 17:00:00,MIL
 "Old Heads, Young Blood",Myles Turner,3133628,165,False,2027-04-02 17:00:00,CHA
+acuffing season,Naji Marshall,4278594,165,False,2027-04-02 17:00:00,SAC
 T's Top Team,Naz Reid,4396971,165,False,2027-04-02 17:00:00,MIL
 acuffing season,Nic Claxton,4278067,165,False,2027-04-02 17:00:00,DET
 "Old Heads, Young Blood",Norman Powell,2595516,165,False,2027-04-02 17:00:00,DET
@@ -8434,7 +8395,6 @@ acuffing season,Nic Claxton,4278067,165,False,2027-04-02 17:00:00,DET
 "Old Heads, Young Blood",Precious Achiuwa,4431679,165,False,2027-04-02 17:00:00,DAL
 BLACK FLAGG,Ryan Rollins,4591725,165,False,2027-04-02 17:00:00,CHA
 BLACK FLAGG,Santi Aldama,4593125,165,False,2027-04-02 17:00:00,SAC
-acuffing season,Tre Jones,4395626,165,False,2027-04-02 17:00:00,DET
 the emergency room,Tyler Herro,4395725,165,False,2027-04-02 17:00:00,CHA
 Victor Krum,Zaccharie Risacher,5211175,165,False,2027-04-02 17:00:00,SAC
 Lil Dicky Ball,Zach LaVine,3064440,165,False,2027-04-02 17:00:00,DAL
@@ -8523,7 +8483,6 @@ Jared Dubley,Kyshawn George,5174563,166,False,2027-04-03 16:00:00,ORL
 lee lee,Nikola Vucevic,6478,166,False,2027-04-03 16:00:00,WAS
 Aspiration Risk,Paolo Banchero,4432573,166,False,2027-04-03 16:00:00,WAS
 Aspiration Risk,Trae Young,4277905,166,False,2027-04-03 16:00:00,ORL
-acuffing season,Tristan da Silva,4702382,166,False,2027-04-03 16:00:00,WAS
 Victor Krum,Wendell Carter Jr.,4277847,166,False,2027-04-03 16:00:00,WAS
 Aspiration Risk,Aaron Wiggins,4397183,167,False,2027-04-04 10:00:00,PHL
 Victor Krum,Dyson Daniels,4869342,167,False,2027-04-04 10:00:00,PHL
@@ -8577,6 +8536,7 @@ BLACK FLAGG,Kyrie Irving,6442,167,False,2027-04-04 12:00:00,MIN
 acuffing season,LaMelo Ball,4432816,167,False,2027-04-04 12:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,167,False,2027-04-04 12:00:00,MIN
 Aspiration Risk,Moussa Diabate,4433249,167,False,2027-04-04 12:00:00,CLE
+acuffing season,Naji Marshall,4278594,167,False,2027-04-04 12:00:00,MIN
 T's Top Team,Naz Reid,4396971,167,False,2027-04-04 12:00:00,CLE
 "Old Heads, Young Blood",Paul Reed,4278562,167,False,2027-04-04 12:00:00,MIA
 T's Top Team,Peyton Watson,4576087,167,False,2027-04-04 12:00:00,CHA
@@ -8611,7 +8571,6 @@ acuffing season,Nic Claxton,4278067,167,False,2027-04-04 13:00:00,HOU
 "Old Heads, Young Blood",Norman Powell,2595516,167,False,2027-04-04 13:00:00,HOU
 T's Top Team,Reed Sheppard,4711272,167,False,2027-04-04 13:00:00,CHI
 BLACK FLAGG,Tari Eason,4433192,167,False,2027-04-04 13:00:00,CHI
-acuffing season,Tre Jones,4395626,167,False,2027-04-04 13:00:00,HOU
 Only Franz,Brandon Ingram,3913176,167,False,2027-04-04 13:30:00,PHO
 Lil Dicky Ball,Brook Lopez,3448,167,False,2027-04-04 13:30:00,PHO
 acuffing season,Darius Garland,4396907,167,False,2027-04-04 13:30:00,PHO
@@ -8647,6 +8606,7 @@ Only Franz,Rui Hachimura,4066648,167,False,2027-04-04 14:00:00,MEM
 BLACK FLAGG,Toumani Camara,4431736,167,False,2027-04-04 14:00:00,UTA
 the emergency room,Ty Jerome,4065733,167,False,2027-04-04 14:00:00,DEN
 BLACK FLAGG,Brandin Podziemski,4709138,167,False,2027-04-04 15:00:00,SAC
+acuffing season,Brandon Williams,4397040,167,False,2027-04-04 15:00:00,SAC
 Aspiration Risk,Charles Bassey,4397886,167,False,2027-04-04 15:00:00,SAC
 acuffing season,Darius Acuff Jr.,5142620,167,False,2027-04-04 15:00:00,GSW
 Victor Krum,De'Andre Hunter,4065732,167,False,2027-04-04 15:00:00,GSW
@@ -8694,7 +8654,6 @@ lee lee,Nikola Vucevic,6478,168,False,2027-04-05 16:00:00,MIA
 Aspiration Risk,Paolo Banchero,4432573,168,False,2027-04-05 16:00:00,MIA
 T's Top Team,Peyton Watson,4576087,168,False,2027-04-05 16:00:00,BKN
 Lil Dicky Ball,Trey Murphy III,4397688,168,False,2027-04-05 16:00:00,CLE
-acuffing season,Tristan da Silva,4702382,168,False,2027-04-05 16:00:00,MIA
 Victor Krum,Wendell Carter Jr.,4277847,168,False,2027-04-05 16:00:00,MIA
 Aspiration Risk,AJ Dybantsa,5142718,168,False,2027-04-05 17:00:00,NOP
 Jared Dubley,Alex Sarr,5160992,168,False,2027-04-05 17:00:00,NOP
@@ -8778,7 +8737,6 @@ lee lee,Onyeka Okongwu,4431680,169,False,2027-04-06 17:00:00,NYK
 BLACK FLAGG,Ryan Rollins,4591725,169,False,2027-04-06 17:00:00,CHI
 Victor Krum,Stephon Castle,4845367,169,False,2027-04-06 17:00:00,SAC
 T's Top Team,Tobias Harris,6440,169,False,2027-04-06 17:00:00,SAC
-acuffing season,Tre Jones,4395626,169,False,2027-04-06 17:00:00,MIL
 the emergency room,Ty Jerome,4065733,169,False,2027-04-06 17:00:00,DET
 the emergency room,Tyler Herro,4395725,169,False,2027-04-06 17:00:00,CHI
 "Old Heads, Young Blood",Victor Wembanyama,5104157,169,False,2027-04-06 17:00:00,SAC
@@ -8816,6 +8774,7 @@ Jared Dubley,Daniel Gafford,4278049,169,False,2027-04-06 19:00:00,LAL
 BLACK FLAGG,Kyrie Irving,6442,169,False,2027-04-06 19:00:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,169,False,2027-04-06 19:00:00,DAL
 acuffing season,Morez Johnson Jr.,4873153,169,False,2027-04-06 19:00:00,LAL
+acuffing season,Naji Marshall,4278594,169,False,2027-04-06 19:00:00,LAL
 lee lee,Quentin Grimes,4397014,169,False,2027-04-06 19:00:00,DAL
 BLACK FLAGG,Santi Aldama,4593125,169,False,2027-04-06 19:00:00,LAL
 acuffing season,Walker Kessler,4433136,169,False,2027-04-06 19:00:00,DAL
@@ -8832,6 +8791,7 @@ T's Top Team,Keaton Wagler,5254165,169,False,2027-04-06 19:30:00,MIN
 acuffing season,LaMelo Ball,4432816,169,False,2027-04-06 19:30:00,LAC
 Brunson’s Burners,Rudy Gobert,3032976,169,False,2027-04-06 19:30:00,LAC
 BLACK FLAGG,Brandin Podziemski,4709138,169,False,2027-04-06 20:00:00,PHO
+acuffing season,Brandon Williams,4397040,169,False,2027-04-06 20:00:00,PHO
 Aspiration Risk,Charles Bassey,4397886,169,False,2027-04-06 20:00:00,PHO
 BLACK FLAGG,Dejounte Murray,3907497,169,False,2027-04-06 20:00:00,GSW
 "Old Heads, Young Blood",Devin Booker,3136193,169,False,2027-04-06 20:00:00,GSW
@@ -8866,7 +8826,6 @@ BLACK FLAGG,Paul George,4251,170,False,2027-04-07 16:00:00,ORL
 "Old Heads, Young Blood",Paul Reed,4278562,170,False,2027-04-07 16:00:00,IND
 Aspiration Risk,Payton Pritchard,4066354,170,False,2027-04-07 16:00:00,ORL
 the emergency room,T.J. McConnell,2530530,170,False,2027-04-07 16:00:00,DET
-acuffing season,Tristan da Silva,4702382,170,False,2027-04-07 16:00:00,BOS
 acuffing season,Tyrese Haliburton,4396993,170,False,2027-04-07 16:00:00,DET
 Victor Krum,Wendell Carter Jr.,4277847,170,False,2027-04-07 16:00:00,BOS
 Jared Dubley,Collin Murray-Boyles,5093267,170,False,2027-04-07 16:30:00,BKN
@@ -8913,7 +8872,6 @@ T's Top Team,Naz Reid,4396971,170,False,2027-04-07 17:00:00,CHI
 acuffing season,Nic Claxton,4278067,170,False,2027-04-07 17:00:00,CHA
 "Old Heads, Young Blood",Norman Powell,2595516,170,False,2027-04-07 17:00:00,CHA
 Aspiration Risk,Trae Young,4277905,170,False,2027-04-07 17:00:00,MEM
-acuffing season,Tre Jones,4395626,170,False,2027-04-07 17:00:00,CHA
 the emergency room,Ty Jerome,4065733,170,False,2027-04-07 17:00:00,WAS
 T's Top Team,Alperen Sengun,4871144,170,False,2027-04-07 17:30:00,SAC
 the emergency room,Amen Thompson,4684740,170,False,2027-04-07 17:30:00,SAC
@@ -8944,6 +8902,7 @@ BLACK FLAGG,Kyrie Irving,6442,170,False,2027-04-07 19:00:00,POR
 acuffing season,LaMelo Ball,4432816,170,False,2027-04-07 19:00:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,170,False,2027-04-07 19:00:00,MIN
 acuffing season,Morez Johnson Jr.,4873153,170,False,2027-04-07 19:00:00,POR
+acuffing season,Naji Marshall,4278594,170,False,2027-04-07 19:00:00,POR
 lee lee,Quentin Grimes,4397014,170,False,2027-04-07 19:00:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,170,False,2027-04-07 19:00:00,LAL
 BLACK FLAGG,Santi Aldama,4593125,170,False,2027-04-07 19:00:00,POR
@@ -8998,6 +8957,7 @@ lee lee,Saddiq Bey,4397136,171,False,2027-04-08 18:00:00,UTA
 Brunson’s Burners,Aday Mara,5174983,171,False,2027-04-08 18:30:00,GSW
 BLACK FLAGG,Bennett Stirtz,5241364,171,False,2027-04-08 18:30:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,171,False,2027-04-08 18:30:00,OKC
+acuffing season,Brandon Williams,4397040,171,False,2027-04-08 18:30:00,OKC
 Aspiration Risk,Charles Bassey,4397886,171,False,2027-04-08 18:30:00,OKC
 BLACK FLAGG,Chet Holmgren,4433255,171,False,2027-04-08 18:30:00,GSW
 Only Franz,Isaiah Hartenstein,4222252,171,False,2027-04-08 18:30:00,GSW
@@ -9066,7 +9026,6 @@ T's Top Team,RJ Barrett,4395625,172,False,2027-04-09 16:00:00,ORL
 Victor Krum,Scottie Barnes,4433134,172,False,2027-04-09 16:00:00,ORL
 the emergency room,T.J. McConnell,2530530,172,False,2027-04-09 16:00:00,CLE
 Lil Dicky Ball,Trey Murphy III,4397688,172,False,2027-04-09 16:00:00,CHA
-acuffing season,Tristan da Silva,4702382,172,False,2027-04-09 16:00:00,TOR
 acuffing season,Tyrese Haliburton,4396993,172,False,2027-04-09 16:00:00,CLE
 Victor Krum,Wendell Carter Jr.,4277847,172,False,2027-04-09 16:00:00,TOR
 Aspiration Risk,AJ Dybantsa,5142718,172,False,2027-04-09 17:00:00,MIA
@@ -9076,6 +9035,7 @@ the emergency room,Anthony Davis,6583,172,False,2027-04-09 17:00:00,MIA
 Lil Dicky Ball,Bam Adebayo,4066261,172,False,2027-04-09 17:00:00,WAS
 BLACK FLAGG,Bennett Stirtz,5241364,172,False,2027-04-09 17:00:00,GSW
 BLACK FLAGG,Brandin Podziemski,4709138,172,False,2027-04-09 17:00:00,OKC
+acuffing season,Brandon Williams,4397040,172,False,2027-04-09 17:00:00,OKC
 lee lee,Brayden Burries,5082206,172,False,2027-04-09 17:00:00,CHI
 Victor Krum,Caleb Wilson,5095151,172,False,2027-04-09 17:00:00,MIL
 Aspiration Risk,Charles Bassey,4397886,172,False,2027-04-09 17:00:00,OKC
@@ -9099,7 +9059,6 @@ BLACK FLAGG,Ryan Rollins,4591725,172,False,2027-04-09 17:00:00,CHI
 T's Top Team,Shai Gilgeous-Alexander,4278073,172,False,2027-04-09 17:00:00,GSW
 BLACK FLAGG,Stephen Curry,3975,172,False,2027-04-09 17:00:00,OKC
 Aspiration Risk,Trae Young,4277905,172,False,2027-04-09 17:00:00,MIA
-acuffing season,Tre Jones,4395626,172,False,2027-04-09 17:00:00,MIL
 the emergency room,Tyler Herro,4395725,172,False,2027-04-09 17:00:00,CHI
 "Old Heads, Young Blood",Yaxel Lendeborg,5175737,172,False,2027-04-09 17:00:00,OKC
 T's Top Team,Alperen Sengun,4871144,172,False,2027-04-09 17:30:00,POR
@@ -9163,6 +9122,7 @@ acuffing season,LaMelo Ball,4432816,172,False,2027-04-09 19:00:00,LAL
 Brunson’s Burners,Luka Doncic,3945274,172,False,2027-04-09 19:00:00,MIN
 lee lee,Miles Bridges,4066383,172,False,2027-04-09 19:00:00,MEM
 acuffing season,Morez Johnson Jr.,4873153,172,False,2027-04-09 19:00:00,SAC
+acuffing season,Naji Marshall,4278594,172,False,2027-04-09 19:00:00,SAC
 "Old Heads, Young Blood",Precious Achiuwa,4431679,172,False,2027-04-09 19:00:00,DAL
 lee lee,Quentin Grimes,4397014,172,False,2027-04-09 19:00:00,MIN
 Brunson’s Burners,Rudy Gobert,3032976,172,False,2027-04-09 19:00:00,LAL
@@ -9258,9 +9218,7 @@ lee lee,Saddiq Bey,4397136,174,False,2027-04-11 15:00:00,CHI
 Victor Krum,Scottie Barnes,4433134,174,False,2027-04-11 15:00:00,BKN
 the emergency room,T.J. McConnell,2530530,174,False,2027-04-11 15:00:00,NYK
 Aspiration Risk,Trae Young,4277905,174,False,2027-04-11 15:00:00,DET
-acuffing season,Tre Jones,4395626,174,False,2027-04-11 15:00:00,NOP
 Lil Dicky Ball,Trey Murphy III,4397688,174,False,2027-04-11 15:00:00,TOR
-acuffing season,Tristan da Silva,4702382,174,False,2027-04-11 15:00:00,MIA
 the emergency room,Tyler Herro,4395725,174,False,2027-04-11 15:00:00,BOS
 acuffing season,Tyrese Haliburton,4396993,174,False,2027-04-11 15:00:00,NYK
 BLACK FLAGG,Tyrese Maxey,4431678,174,False,2027-04-11 15:00:00,CHA
@@ -9278,6 +9236,7 @@ BLACK FLAGG,Bennett Stirtz,5241364,174,False,2027-04-11 17:30:00,DEN
 lee lee,Bones Hyland,4592492,174,False,2027-04-11 17:30:00,HOU
 BLACK FLAGG,Brandin Podziemski,4709138,174,False,2027-04-11 17:30:00,UTA
 Only Franz,Brandon Ingram,3913176,174,False,2027-04-11 17:30:00,SAC
+acuffing season,Brandon Williams,4397040,174,False,2027-04-11 17:30:00,UTA
 Brunson’s Burners,Brice Sensabaugh,5105839,174,False,2027-04-11 17:30:00,GSW
 Lil Dicky Ball,Brook Lopez,3448,174,False,2027-04-11 17:30:00,SAC
 Aspiration Risk,Cam Spencer,4433083,174,False,2027-04-11 17:30:00,DAL
@@ -9328,6 +9287,7 @@ Brunson’s Burners,Lauri Markkanen,4066336,174,False,2027-04-11 17:30:00,GSW
 Brunson’s Burners,Luka Doncic,3945274,174,False,2027-04-11 17:30:00,PHO
 lee lee,Miles Bridges,4066383,174,False,2027-04-11 17:30:00,LAL
 acuffing season,Morez Johnson Jr.,4873153,174,False,2027-04-11 17:30:00,MEM
+acuffing season,Naji Marshall,4278594,174,False,2027-04-11 17:30:00,MEM
 Only Franz,Nikola Jokic,3112335,174,False,2027-04-11 17:30:00,OKC
 "Old Heads, Young Blood",Precious Achiuwa,4431679,174,False,2027-04-11 17:30:00,LAC
 lee lee,Quentin Grimes,4397014,174,False,2027-04-11 17:30:00,PHO

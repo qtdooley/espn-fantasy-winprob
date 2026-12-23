@@ -1,189 +1,189 @@
 fantasy_team,team_id,player,player_id,nba_team,position,lineup_slot,injury_status,injured,expected_return,games_played,fppg_season,fppg_last30,fppg_projected,fppg_last_season,fppg_prior,fppg_model,games_left_this_matchup
 Tyrese's,1,Tyrese Haliburton,4396993,IND,PG,IR,OUT,True,,8,43.25,35.25,48.63,,48.63,40.4,3
-Tyrese's,1,Kyrie Irving,6442,DAL,PG,G,OUT,True,,20,35.6,27.71,44.2,,44.2,31.01,3
-Tyrese's,1,Zion Williamson,4395628,NOP,PF,F,ACTIVE,False,,28,39.86,40.42,39.97,35.6,37.78,40.02,2
-Tyrese's,1,Ausar Thompson,4684742,DET,SF,F,ACTIVE,False,,27,37.22,40.46,30.8,29.97,30.38,38.89,4
-Tyrese's,1,Cedric Coward,4903027,MEM,SF,G,ACTIVE,False,,30,35.9,35.5,29.74,26.39,28.06,34.44,3
-Tyrese's,1,Jalen Suggs,4432165,ORL,PG,G,ACTIVE,False,,20,28.65,31.38,29.21,33.79,31.5,31.4,3
-Tyrese's,1,Aday Mara,5174983,OKC,C,UT,ACTIVE,False,,23,28.13,33.29,0.0,,0.0,33.29,4
-Tyrese's,1,Derik Queen,4869780,NOP,C,BE,ACTIVE,False,,31,25.19,25.85,30.49,28.33,29.41,26.34,2
-Tyrese's,1,Matas Buzelis,4711294,CHI,SF,UT,ACTIVE,False,,29,27.17,30.43,32.54,31.55,32.05,30.67,2
+Tyrese's,1,Kyrie Irving,6442,DAL,PG,BE,OUT,True,,20,35.6,26.0,44.2,,44.2,29.64,2
+Tyrese's,1,Zion Williamson,4395628,NOP,PF,UT,ACTIVE,False,,28,39.86,40.42,39.97,35.6,37.78,40.02,2
+Tyrese's,1,Ausar Thompson,4684742,DET,SF,F,ACTIVE,False,,28,37.82,40.46,30.8,29.97,30.38,38.93,3
+Tyrese's,1,Cedric Coward,4903027,MEM,SF,G,DAY_TO_DAY,False,,30,35.83,35.36,29.74,26.39,28.06,34.32,3
+Tyrese's,1,Jalen Suggs,4432165,ORL,PG,G,ACTIVE,False,,20,28.65,33.17,29.21,33.79,31.5,32.84,3
+Tyrese's,1,Aday Mara,5174983,OKC,C,UT,ACTIVE,False,,24,28.71,34.38,0.0,,0.0,34.38,3
+Tyrese's,1,Derik Queen,4869780,NOP,C,F,ACTIVE,False,,31,25.19,25.85,30.49,28.33,29.41,26.34,2
+Tyrese's,1,Matas Buzelis,4711294,CHI,SF,F,ACTIVE,False,,29,27.17,29.85,32.54,31.55,32.05,30.17,2
 Tyrese's,1,Khaman Maluach,5203685,PHO,C,BE,ACTIVE,False,,29,19.83,20.79,22.14,8.46,15.3,25.0,2
-Tyrese's,1,Onyeka Okongwu,4431680,ATL,C,UT,ACTIVE,False,,28,33.57,33.58,34.81,35.11,34.96,33.79,3
-Tyrese's,1,Jalen Duren,4433621,DET,C,C,OUT,True,,3,28.33,22.0,42.16,38.77,40.47,33.54,4
+Tyrese's,1,Onyeka Okongwu,4431680,ATL,C,C,ACTIVE,False,,28,33.57,35.18,34.81,35.11,34.96,35.15,3
+Tyrese's,1,Jalen Duren,4433621,DET,C,BE,OUT,True,,3,28.33,22.0,42.16,38.77,40.47,33.54,3
 Tyrese's,1,Ty Jerome,4065733,MEM,SG,IR,OUT,True,,19,35.37,29.43,43.56,37.13,40.34,31.7,3
-Tyrese's,1,Aaron Nesmith,4396909,IND,SF,BE,ACTIVE,False,,26,22.5,26.83,24.61,23.29,23.95,26.37,3
-Tyrese's,1,Morez Johnson Jr.,4873153,DAL,PF,F,ACTIVE,False,,26,15.73,19.91,24.52,,24.52,25.0,3
-Tyrese's,1,DeMar DeRozan,3978,DEN,SF,BE,ACTIVE,False,,25,16.6,17.08,29.83,32.21,31.02,25.0,3
+Tyrese's,1,Aaron Nesmith,4396909,IND,SF,G,ACTIVE,False,,26,22.5,27.82,24.61,23.29,23.95,27.2,3
+Tyrese's,1,Morez Johnson Jr.,4873153,DAL,PF,UT,ACTIVE,False,,27,16.59,21.27,24.52,,24.52,25.0,2
+Tyrese's,1,DeMar DeRozan,3978,DEN,SF,BE,ACTIVE,False,,25,16.6,18.64,29.83,32.21,31.02,25.0,3
 Yong,2,Anthony Edwards,4594268,MIN,SG,IR,OUT,True,,4,51.25,0.0,47.2,45.57,46.39,48.55,3
-Yong,2,Jalen Brunson,3934672,NYK,PG,BE,DAY_TO_DAY,False,,28,38.43,34.5,43.83,42.18,43.0,35.79,3
-Yong,2,Desmond Bane,4066320,ORL,SG,BE,ACTIVE,False,,27,33.52,34.31,38.25,35.62,36.94,34.72,3
+Yong,2,Jalen Brunson,3934672,NYK,PG,G,DAY_TO_DAY,False,,28,38.43,34.73,43.83,42.18,43.0,35.98,3
+Yong,2,Desmond Bane,4066320,ORL,SG,G,ACTIVE,False,,27,33.52,34.42,38.25,35.62,36.94,34.81,3
 Yong,2,Jaylen Brown,3917376,PHL,SF,UT,ACTIVE,False,,18,34.56,21.0,38.61,43.59,41.1,25.37,3
 Yong,2,Kon Knueppel,5061575,CHA,SF,IR,OUT,True,,1,-2.0,0.0,35.23,32.69,33.96,27.97,3
 Yong,2,Jarrett Allen,4066328,CLE,C,C,ACTIVE,False,,27,31.0,30.77,36.86,33.3,35.08,31.44,2
 Yong,2,Norman Powell,2595516,CHI,SG,F,ACTIVE,False,,19,29.37,28.67,35.97,32.53,34.25,29.83,2
-Yong,2,Brandin Podziemski,4709138,GSW,SG,G,ACTIVE,False,,26,31.96,32.58,30.84,28.49,29.66,32.11,4
-Yong,2,Yaxel Lendeborg,5175737,GSW,SF,F,ACTIVE,False,,28,34.43,33.5,33.72,,33.72,33.53,4
-Yong,2,Kyshawn George,5174563,WAS,SG,G,ACTIVE,False,,29,34.79,36.08,30.15,31.23,30.69,35.29,4
-Yong,2,Anthony Black,4712849,ORL,PG,BE,ACTIVE,False,,24,31.33,25.83,28.16,29.84,29.0,26.38,3
-Yong,2,Jalen Smith,4397189,CHI,PF,BE,DAY_TO_DAY,False,,24,30.0,27.18,22.36,23.17,22.77,26.42,2
-Yong,2,Kelly Oubre Jr.,3133603,IND,SF,F,ACTIVE,False,,27,25.59,29.54,23.22,27.26,25.24,28.87,3
-Yong,2,Tari Eason,4433192,HOU,SF,UT,ACTIVE,False,,29,26.14,30.0,23.24,23.33,23.28,29.01,2
-Yong,2,Kevin Huerter,4066372,DET,SG,G,ACTIVE,False,,27,22.89,22.08,22.86,22.54,22.7,25.0,4
-Yong,2,Jose Alvarado,4277869,NYK,PG,UT,ACTIVE,False,,21,10.52,13.33,19.47,18.93,19.2,25.0,3
-Anything Is Possible,3,Cade Cunningham,4432166,DET,PG,IR,OUT,True,,15,47.87,31.0,50.42,50.41,50.41,35.85,4
-Anything Is Possible,3,Domantas Sabonis,3155942,SAC,C,UT,ACTIVE,False,,27,34.22,31.17,46.7,34.84,40.77,32.67,2
+Yong,2,Brandin Podziemski,4709138,GSW,SG,G,ACTIVE,False,,27,33.33,36.92,30.84,28.49,29.66,35.79,3
+Yong,2,Yaxel Lendeborg,5175737,GSW,SF,F,ACTIVE,False,,29,34.31,34.67,33.72,,33.72,34.53,3
+Yong,2,Kyshawn George,5174563,WAS,SG,UT,ACTIVE,False,,30,34.63,35.17,30.15,31.23,30.69,34.53,3
+Yong,2,Anthony Black,4712849,ORL,PG,BE,ACTIVE,False,,24,31.33,25.73,28.16,29.84,29.0,26.29,3
+Yong,2,Jalen Smith,4397189,CHI,PF,BE,OUT,True,,24,30.0,24.1,22.36,23.17,22.77,25.0,2
+Yong,2,Kelly Oubre Jr.,3133603,IND,SF,F,ACTIVE,False,,27,25.59,30.67,23.22,27.26,25.24,29.82,3
+Yong,2,Tari Eason,4433192,HOU,SF,UT,DAY_TO_DAY,False,,29,26.14,30.0,23.24,23.33,23.28,29.01,2
+Yong,2,Kevin Huerter,4066372,DET,SG,BE,ACTIVE,False,,28,22.68,23.58,22.86,22.54,22.7,25.0,3
+Yong,2,Jose Alvarado,4277869,NYK,PG,BE,ACTIVE,False,,21,10.52,12.36,19.47,18.93,19.2,25.0,3
+Anything Is Possible,3,Cade Cunningham,4432166,DET,PG,IR,OUT,True,,15,47.87,0.0,50.42,50.41,50.41,48.51,3
+Anything Is Possible,3,Domantas Sabonis,3155942,SAC,C,UT,DAY_TO_DAY,False,,27,34.22,31.17,46.7,34.84,40.77,32.67,2
 Anything Is Possible,3,James Harden,3992,CLE,PG,G,ACTIVE,False,,28,36.21,36.75,42.08,43.5,42.79,37.67,2
 Anything Is Possible,3,Paolo Banchero,4432573,ORL,PF,IR,OUT,True,,2,45.0,0.0,38.97,37.86,38.41,40.3,3
-Anything Is Possible,3,Dyson Daniels,4869342,ATL,SG,G,ACTIVE,False,,28,38.86,40.0,35.65,36.46,36.05,39.4,3
-Anything Is Possible,3,Mikal Bridges,3147657,NYK,SF,BE,ACTIVE,False,,29,25.28,32.92,32.84,33.3,33.07,32.94,3
-Anything Is Possible,3,Alex Sarr,5160992,WAS,C,F,ACTIVE,False,,28,26.39,24.25,36.61,36.48,36.55,26.11,4
-Anything Is Possible,3,AJ Dybantsa,5142718,WAS,SF,F,ACTIVE,False,,25,28.88,29.75,34.94,,34.94,30.62,4
-Anything Is Possible,3,John Collins,3908845,DET,PF,F,DAY_TO_DAY,False,,28,24.21,27.38,31.78,26.35,29.07,27.64,4
-Anything Is Possible,3,Jabari Smith Jr.,4432639,HOU,PF,UT,OUT,True,,29,30.0,27.08,27.64,30.64,29.14,27.38,2
-Anything Is Possible,3,Devin Vassell,4395630,SAS,SG,G,DAY_TO_DAY,False,,28,29.25,32.31,26.83,26.72,26.77,31.47,3
-Anything Is Possible,3,Jeremiah Fears,5144091,NOP,SG,UT,ACTIVE,False,,31,29.42,26.85,27.3,25.56,26.43,26.79,2
+Anything Is Possible,3,Dyson Daniels,4869342,ATL,SG,G,ACTIVE,False,,28,38.86,39.0,35.65,36.46,36.05,38.55,3
+Anything Is Possible,3,Mikal Bridges,3147657,NYK,SF,UT,ACTIVE,False,,29,25.28,34.92,32.84,33.3,33.07,34.65,3
+Anything Is Possible,3,Alex Sarr,5160992,WAS,C,F,ACTIVE,False,,29,26.38,23.25,36.61,36.48,36.55,25.21,3
+Anything Is Possible,3,AJ Dybantsa,5142718,WAS,SF,F,ACTIVE,False,,26,29.42,30.75,34.94,,34.94,31.43,3
+Anything Is Possible,3,John Collins,3908845,DET,PF,UT,ACTIVE,False,,29,24.24,26.46,31.78,26.35,29.07,26.84,3
+Anything Is Possible,3,Jabari Smith Jr.,4432639,HOU,PF,BE,OUT,True,,29,30.0,27.08,27.64,30.64,29.14,27.38,2
+Anything Is Possible,3,Devin Vassell,4395630,SAS,SG,F,ACTIVE,False,,28,29.25,32.31,26.83,26.72,26.77,31.47,3
+Anything Is Possible,3,Jeremiah Fears,5144091,NOP,SG,G,ACTIVE,False,,31,29.42,26.85,27.3,25.56,26.43,26.79,2
 Anything Is Possible,3,Julian Champagnie,4592479,SAS,SF,BE,ACTIVE,False,,31,23.26,23.43,23.34,24.23,23.79,25.0,3
-Anything Is Possible,3,Jaxson Hayes,4397077,UTA,C,BE,ACTIVE,False,,26,24.81,23.5,16.52,18.68,17.6,25.0,3
+Anything Is Possible,3,Jaxson Hayes,4397077,UTA,C,C,ACTIVE,False,,26,24.81,24.73,16.52,18.68,17.6,25.0,3
 Anything Is Possible,3,Quentin Grimes,4397014,LAL,SG,BE,ACTIVE,False,,27,22.67,21.92,28.11,25.11,26.61,25.0,3
-Anything Is Possible,3,Charles Bassey,4397886,GSW,C,C,ACTIVE,False,,26,22.27,25.75,14.53,15.69,15.11,25.0,4
-Don't Ask,4,Jalen Johnson,4701230,ATL,PF,IR,OUT,True,,21,38.24,33.25,50.03,48.56,49.3,36.34,3
-Don't Ask,4,Josh Giddey,4871145,CHI,PG,BE,ACTIVE,False,,27,32.04,36.08,46.16,41.94,44.05,37.33,2
+Anything Is Possible,3,Charles Bassey,4397886,GSW,C,BE,ACTIVE,False,,27,22.63,24.92,14.53,15.69,15.11,25.0,3
+Don't Ask,4,Jalen Johnson,4701230,ATL,PF,IR,OUT,True,,21,38.24,35.29,50.03,48.56,49.3,37.98,3
+Don't Ask,4,Josh Giddey,4871145,CHI,PG,UT,ACTIVE,False,,27,32.04,32.18,46.16,41.94,44.05,34.03,2
 Don't Ask,4,Evan Mobley,4432158,CLE,PF,F,ACTIVE,False,,19,34.26,29.86,43.36,40.89,42.12,32.42,2
-Don't Ask,4,Darius Garland,4396907,LAC,PG,IR,DAY_TO_DAY,False,,27,32.3,32.33,40.38,34.42,37.4,33.12,3
+Don't Ask,4,Darius Garland,4396907,LAC,PG,IR,ACTIVE,False,,27,32.3,32.33,40.38,34.42,37.4,33.12,3
 Don't Ask,4,Walker Kessler,4433136,LAL,C,UT,ACTIVE,False,,28,39.04,38.25,38.61,40.6,39.61,38.46,3
 Don't Ask,4,Rudy Gobert,3032976,MIN,C,BE,ACTIVE,False,,28,25.18,28.92,34.31,33.01,33.66,29.64,3
-Don't Ask,4,Dylan Harper,5037871,SAS,PG,UT,ACTIVE,False,,24,34.62,33.78,32.26,25.09,28.67,32.9,3
+Don't Ask,4,Dylan Harper,5037871,SAS,PG,G,ACTIVE,False,,24,34.62,33.78,32.26,25.09,28.67,32.9,3
 Don't Ask,4,OG Anunoby,3934719,NYK,SF,F,ACTIVE,False,,23,30.26,34.0,33.09,33.04,33.06,33.83,3
 Don't Ask,4,Ayo Dosunmu,4397002,MIN,SG,G,ACTIVE,False,,30,33.6,33.85,30.36,28.97,29.66,33.25,3
-Don't Ask,4,Daniel Gafford,4278049,DAL,C,C,ACTIVE,False,,27,29.15,33.64,29.32,25.15,27.23,32.64,3
+Don't Ask,4,Daniel Gafford,4278049,DAL,C,UT,ACTIVE,False,,28,29.68,34.73,29.32,25.15,27.23,33.59,2
 Don't Ask,4,Brandon Ingram,3913176,LAC,SF,F,ACTIVE,False,,12,27.67,27.67,38.4,35.61,37.0,30.42,3
-Don't Ask,4,Davion Mitchell,4278053,MIA,PG,G,ACTIVE,False,,28,38.04,32.54,25.52,27.19,26.36,31.6,3
-Don't Ask,4,Jusuf Nurkic,3102530,UTA,C,BE,ACTIVE,False,,11,29.82,29.82,27.57,32.54,30.05,29.89,3
+Don't Ask,4,Davion Mitchell,4278053,MIA,PG,G,ACTIVE,False,,28,38.04,33.58,25.52,27.19,26.36,32.49,3
+Don't Ask,4,Jusuf Nurkic,3102530,UTA,C,C,ACTIVE,False,,11,29.82,29.82,27.57,32.54,30.05,29.89,3
 Don't Ask,4,Tobias Harris,6440,SAS,PF,BE,ACTIVE,False,,4,25.0,25.0,30.07,27.03,28.55,26.97,3
-Don't Ask,4,Bennett Stirtz,5241364,OKC,PG,G,ACTIVE,False,,28,18.18,21.92,0.0,,0.0,25.0,4
-you know what to do with that,5,Nikola Jokic,3112335,DEN,C,C,ACTIVE,False,,27,54.67,50.92,67.19,66.31,66.75,53.39,3
-you know what to do with that,5,Alperen Sengun,4871144,HOU,C,UT,ACTIVE,False,,26,48.62,48.82,43.01,43.86,43.44,47.95,2
+Don't Ask,4,Bennett Stirtz,5241364,OKC,PG,BE,ACTIVE,False,,29,18.1,20.0,0.0,,0.0,25.0,3
+you know what to do with that,5,Nikola Jokic,3112335,DEN,C,UT,ACTIVE,False,,27,54.67,48.17,67.19,66.31,66.75,51.07,3
+you know what to do with that,5,Alperen Sengun,4871144,HOU,C,C,ACTIVE,False,,26,48.62,48.82,43.01,43.86,43.44,47.95,2
 you know what to do with that,5,Deni Avdija,4683021,POR,SF,F,ACTIVE,False,,27,40.56,39.31,40.38,41.24,40.81,39.54,3
-you know what to do with that,5,Nickeil Alexander-Walker,4278039,ATL,SG,G,ACTIVE,False,,28,32.07,30.08,34.05,36.38,35.22,30.86,3
+you know what to do with that,5,Nickeil Alexander-Walker,4278039,ATL,SG,G,ACTIVE,False,,28,32.07,30.0,34.05,36.38,35.22,30.79,3
 you know what to do with that,5,Michael Porter Jr.,4278104,NOP,SF,F,ACTIVE,False,,28,32.96,32.64,38.93,39.31,39.12,33.62,2
 you know what to do with that,5,De'Aaron Fox,4066259,SAS,PG,IR,OUT,True,,22,28.27,26.33,38.19,36.71,37.45,28.39,3
 you know what to do with that,5,Donovan Clingan,5105565,POR,C,UT,ACTIVE,False,,29,34.72,33.31,33.86,35.1,34.48,33.48,3
-you know what to do with that,5,RJ Barrett,4395625,TOR,SF,G,ACTIVE,False,,19,31.89,25.4,32.56,32.02,32.29,26.84,3
-you know what to do with that,5,Toumani Camara,4431736,POR,PF,BE,ACTIVE,False,,29,25.14,27.54,23.77,27.11,25.44,27.23,3
+you know what to do with that,5,RJ Barrett,4395625,TOR,SF,G,ACTIVE,False,,20,30.7,22.5,32.56,32.02,32.29,25.0,2
+you know what to do with that,5,Toumani Camara,4431736,POR,PF,F,ACTIVE,False,,29,25.14,27.54,23.77,27.11,25.44,27.23,3
 you know what to do with that,5,De'Andre Hunter,4065732,SAC,SF,BE,ACTIVE,False,,26,24.42,25.67,23.88,21.0,22.44,25.15,2
-you know what to do with that,5,Tre Jones,4395626,CHI,PG,UT,ACTIVE,False,,29,25.55,28.29,25.76,31.57,28.66,28.35,2
-you know what to do with that,5,Naji Marshall,4278594,DAL,SF,F,DAY_TO_DAY,False,,24,21.92,21.0,22.39,28.09,25.24,25.0,3
+you know what to do with that,5,Tre Jones,4395626,CHI,PG,UT,ACTIVE,False,,29,25.55,29.08,25.76,31.57,28.66,29.02,2
+you know what to do with that,5,Naji Marshall,4278594,DAL,SF,BE,ACTIVE,False,,25,21.32,18.64,22.39,28.09,25.24,25.0,2
 you know what to do with that,5,Reed Sheppard,4711272,HOU,SG,BE,ACTIVE,False,,26,20.46,21.08,29.92,29.73,29.83,25.0,2
-you know what to do with that,5,Duncan Robinson,3157465,DET,SF,G,ACTIVE,False,,21,26.24,21.56,21.61,22.71,22.16,25.0,4
-KotaroLivesAlone,6,Scottie Barnes,4433134,TOR,SF,G,OUT,True,,20,50.8,59.33,43.68,44.05,43.86,56.24,3
+you know what to do with that,5,Duncan Robinson,3157465,DET,SF,G,ACTIVE,False,,22,26.77,23.2,21.61,22.71,22.16,25.0,3
+KotaroLivesAlone,6,Scottie Barnes,4433134,TOR,SF,BE,OUT,True,,20,50.8,59.33,43.68,44.05,43.86,56.24,2
 KotaroLivesAlone,6,Amen Thompson,4684740,HOU,SF,G,ACTIVE,False,,28,33.43,33.92,39.96,40.43,40.2,34.87,2
-KotaroLivesAlone,6,Derrick White,3078576,BOS,SG,G,ACTIVE,False,,27,31.19,33.58,37.01,37.21,37.11,34.13,2
+KotaroLivesAlone,6,Derrick White,3078576,BOS,SG,G,ACTIVE,False,,27,31.19,34.64,37.01,37.21,37.11,35.03,2
 KotaroLivesAlone,6,Julius Randle,3064514,BKN,PF,F,ACTIVE,False,,29,34.31,34.57,37.04,37.23,37.13,34.95,3
-KotaroLivesAlone,6,Franz Wagner,4566434,ORL,SF,F,OUT,True,,23,44.78,41.75,38.66,33.88,36.27,40.77,3
-KotaroLivesAlone,6,Josh Hart,3062679,NYK,SF,UT,ACTIVE,False,,24,26.46,30.91,33.01,31.8,32.41,31.17,3
-KotaroLivesAlone,6,Darryn Peterson,5041955,UTA,SG,UT,OUT,True,,27,30.15,27.9,32.74,,32.74,28.66,3
+KotaroLivesAlone,6,Franz Wagner,4566434,ORL,SF,BE,OUT,True,,23,44.78,42.57,38.66,33.88,36.27,41.45,3
+KotaroLivesAlone,6,Josh Hart,3062679,NYK,SF,F,ACTIVE,False,,24,26.46,30.2,33.01,31.8,32.41,30.58,3
+KotaroLivesAlone,6,Darryn Peterson,5041955,UTA,SG,BE,OUT,True,,27,30.15,30.11,32.74,,32.74,30.52,3
 KotaroLivesAlone,6,Myles Turner,3133628,MIL,C,IR,OUT,True,,19,26.16,29.5,28.46,27.42,27.94,29.18,2
-KotaroLivesAlone,6,Moussa Diabate,4433249,CHA,PF,C,ACTIVE,False,,25,29.84,30.17,24.0,25.95,24.98,29.3,3
-KotaroLivesAlone,6,Christian Braun,4431767,DEN,SG,F,ACTIVE,False,,26,28.46,24.67,23.14,24.89,24.02,25.0,3
-KotaroLivesAlone,6,P.J. Washington,4278078,DAL,PF,IR,OUT,True,,22,26.82,27.71,26.91,28.71,27.81,27.73,3
-KotaroLivesAlone,6,Rui Hachimura,4066648,DEN,PF,UT,ACTIVE,False,,24,25.67,28.18,23.89,20.37,22.13,27.14,3
-KotaroLivesAlone,6,Aaron Wiggins,4397183,ATL,SG,BE,OUT,True,,26,23.92,20.6,19.24,18.78,19.01,25.0,3
-KotaroLivesAlone,6,Cameron Johnson,3138196,DEN,SF,BE,ACTIVE,False,,24,24.12,25.46,26.09,25.06,25.57,25.48,3
-KotaroLivesAlone,6,Ousmane Dieng,4997526,MIL,SF,BE,ACTIVE,False,,21,16.43,24.64,0.0,15.6,15.6,25.0,2
-KotaroLivesAlone,6,Egor Demin,5175643,BKN,PG,BE,ACTIVE,False,,22,19.09,20.46,30.04,21.79,25.91,25.0,3
-The Galumphs,7,Victor Wembanyama,5104157,SAS,C,IR,DAY_TO_DAY,False,,28,68.14,69.64,60.49,55.41,57.95,67.87,3
+KotaroLivesAlone,6,Moussa Diabate,4433249,CHA,PF,C,OUT,True,,25,29.84,30.17,24.0,25.95,24.98,29.3,3
+KotaroLivesAlone,6,Christian Braun,4431767,DEN,SG,G,ACTIVE,False,,26,28.46,23.09,23.14,24.89,24.02,25.0,3
+KotaroLivesAlone,6,P.J. Washington,4278078,DAL,PF,IR,OUT,True,,22,26.82,27.71,26.91,28.71,27.81,27.73,2
+KotaroLivesAlone,6,Rui Hachimura,4066648,DEN,PF,F,ACTIVE,False,,24,25.67,28.18,23.89,20.37,22.13,27.14,3
+KotaroLivesAlone,6,Aaron Wiggins,4397183,ATL,SG,BE,OUT,True,,26,23.92,21.44,19.24,18.78,19.01,25.0,3
+KotaroLivesAlone,6,Cameron Johnson,3138196,DEN,SF,UT,ACTIVE,False,,24,24.12,24.5,26.09,25.06,25.57,25.0,3
+KotaroLivesAlone,6,Ousmane Dieng,4997526,MIL,SF,UT,ACTIVE,False,,21,16.43,24.64,0.0,15.6,15.6,25.0,2
+KotaroLivesAlone,6,Egor Demin,5175643,BKN,PG,UT,ACTIVE,False,,22,19.09,20.46,30.04,21.79,25.91,25.0,3
+The Galumphs,7,Victor Wembanyama,5104157,SAS,C,IR,ACTIVE,False,,28,68.14,69.64,60.49,55.41,57.95,67.87,3
 The Galumphs,7,Kevin Durant,3202,HOU,PF,F,ACTIVE,False,,29,35.41,36.75,42.9,43.83,43.36,37.72,2
 The Galumphs,7,Austin Reaves,4066457,LAL,SG,G,ACTIVE,False,,23,39.61,40.73,43.33,40.06,41.7,40.9,3
 The Galumphs,7,Dejounte Murray,3907497,PHO,SG,UT,ACTIVE,False,,16,24.81,18.43,39.02,36.0,37.51,25.0,2
-The Galumphs,7,Chet Holmgren,4433255,OKC,C,IR,OUT,True,,3,34.33,0.0,37.94,38.04,37.99,36.62,4
+The Galumphs,7,Chet Holmgren,4433255,OKC,C,IR,OUT,True,,3,34.33,0.0,37.94,38.04,37.99,36.62,3
 The Galumphs,7,Jaren Jackson Jr.,4277961,UTA,C,F,ACTIVE,False,,8,25.12,25.0,38.07,34.88,36.48,29.41,3
 The Galumphs,7,Paul George,4251,BOS,SF,F,ACTIVE,False,,23,35.78,30.0,38.47,35.27,36.87,31.23,2
-The Galumphs,7,Immanuel Quickley,4395724,TOR,PG,G,ACTIVE,False,,25,34.76,34.82,34.92,35.49,35.2,34.88,3
+The Galumphs,7,Immanuel Quickley,4395724,TOR,PG,G,ACTIVE,False,,26,35.69,36.83,34.92,35.49,35.2,36.57,2
 The Galumphs,7,Zach Edey,4600663,MEM,C,BE,ACTIVE,False,,25,21.76,21.75,33.16,34.18,33.67,25.0,3
-The Galumphs,7,Day'Ron Sharpe,4432194,BKN,C,C,DAY_TO_DAY,False,,28,31.61,35.0,27.03,23.15,25.09,33.5,3
+The Galumphs,7,Day'Ron Sharpe,4432194,BKN,C,C,DAY_TO_DAY,False,,28,31.57,34.92,27.03,23.15,25.09,33.43,3
 The Galumphs,7,Grayson Allen,3135045,CHA,SG,UT,ACTIVE,False,,24,27.04,28.09,26.6,30.47,28.54,28.17,3
 The Galumphs,7,Jrue Holiday,3995,POR,PG,UT,ACTIVE,False,,24,29.79,29.75,28.07,33.08,30.57,29.89,3
 The Galumphs,7,Cam Spencer,4433083,MEM,SG,G,ACTIVE,False,,31,32.03,35.5,0.0,27.15,27.15,34.34,3
 The Galumphs,7,Jake LaRavia,4592691,LAL,PF,BE,ACTIVE,False,,28,21.0,23.08,23.73,20.52,22.12,25.0,3
-The Galumphs,7,Buddy Hield,2990984,CHI,SG,BE,ACTIVE,False,,27,21.22,26.07,16.85,15.1,15.98,25.0,2
+The Galumphs,7,Buddy Hield,2990984,CHI,SG,BE,ACTIVE,False,,27,21.22,23.15,16.85,15.1,15.98,25.0,2
 The Galumphs,7,Meleek Thomas,5041951,CLE,SG,BE,ACTIVE,False,,25,21.4,17.64,0.0,,0.0,25.0,2
 Flashy like Primo,8,Luka Doncic,3945274,LAL,PG,G,ACTIVE,False,,24,59.25,56.56,60.63,59.14,59.89,57.13,3
-Flashy like Primo,8,Devin Booker,3136193,PHO,PG,UT,ACTIVE,False,,29,39.21,39.36,43.24,39.22,41.23,39.64,2
-Flashy like Primo,8,Anthony Davis,6583,WAS,C,C,ACTIVE,False,,25,48.52,53.4,49.56,43.5,46.53,52.26,4
+Flashy like Primo,8,Devin Booker,3136193,PHO,PG,G,ACTIVE,False,,29,39.21,39.36,43.24,39.22,41.23,39.64,2
+Flashy like Primo,8,Anthony Davis,6583,WAS,C,C,ACTIVE,False,,26,48.5,53.8,49.56,43.5,46.53,52.63,3
 Flashy like Primo,8,Naz Reid,4396971,CHA,C,F,ACTIVE,False,,28,28.61,28.38,35.51,29.6,32.55,29.01,3
 Flashy like Primo,8,Tyler Herro,4395725,MIL,SG,UT,OUT,True,,26,33.42,31.3,38.81,35.55,37.18,32.25,2
 Flashy like Primo,8,Caleb Wilson,5095151,CHI,SF,IR,OUT,True,,10,32.9,0.0,37.85,,37.85,34.55,2
-Flashy like Primo,8,Ivica Zubac,4017837,IND,C,BE,ACTIVE,False,,24,25.67,27.23,35.46,31.44,33.45,28.3,3
+Flashy like Primo,8,Ivica Zubac,4017837,IND,C,UT,DAY_TO_DAY,False,,24,25.67,27.58,35.46,31.44,33.45,28.59,3
 Flashy like Primo,8,CJ McCollum,2490149,ATL,SG,BE,OUT,True,,14,28.0,0.0,32.38,31.86,32.12,29.08,3
-Flashy like Primo,8,Darius Acuff Jr.,5142620,SAC,PG,UT,ACTIVE,False,,28,37.79,37.25,35.25,,35.25,36.95,2
-Flashy like Primo,8,Peyton Watson,4576087,CLE,SF,BE,DAY_TO_DAY,False,,25,24.08,24.42,29.25,28.74,28.99,25.18,2
-Flashy like Primo,8,Jimmy Butler III,6430,GSW,SF,IR,OUT,True,,0,0.0,0.0,38.81,39.05,38.93,38.93,4
-Flashy like Primo,8,Jared McCain,4683778,OKC,SG,G,ACTIVE,False,,28,23.54,25.5,24.23,14.06,19.14,25.0,4
+Flashy like Primo,8,Darius Acuff Jr.,5142620,SAC,PG,G,ACTIVE,False,,28,37.71,37.08,35.25,,35.25,36.8,2
+Flashy like Primo,8,Peyton Watson,4576087,CLE,SF,F,DAY_TO_DAY,False,,25,24.08,24.42,29.25,28.74,28.99,25.18,2
+Flashy like Primo,8,Jimmy Butler III,6430,GSW,SF,IR,OUT,True,,0,0.0,0.0,38.81,39.05,38.93,38.93,3
+Flashy like Primo,8,Jared McCain,4683778,OKC,SG,BE,ACTIVE,False,,29,23.28,24.83,24.23,14.06,19.14,25.0,3
 Flashy like Primo,8,Saddiq Bey,4397136,NOP,SF,F,ACTIVE,False,,31,25.55,22.08,25.87,30.67,28.27,25.0,2
-Flashy like Primo,8,Isaiah Joe,4395702,DET,SG,G,ACTIVE,False,,17,26.41,32.5,20.07,20.1,20.09,29.68,4
-Flashy like Primo,8,Tristan da Silva,4702382,ORL,SF,BE,ACTIVE,False,,26,23.54,23.85,17.17,20.45,18.81,25.0,3
-Flashy like Primo,8,Zaccharie Risacher,5211175,DAL,SF,F,ACTIVE,False,,27,21.81,21.73,20.31,19.84,20.07,25.0,3
-MVPKNEE,9,Jayson Tatum,4065648,BOS,PF,F,ACTIVE,False,,26,47.38,50.58,48.1,42.62,45.36,49.74,2
-MVPKNEE,9,Jamal Murray,3936299,DEN,PG,G,ACTIVE,False,,26,47.85,49.0,43.93,46.64,45.28,48.4,3
-MVPKNEE,9,Stephen Curry,3975,GSW,PG,G,DAY_TO_DAY,False,,16,45.81,48.67,43.15,42.93,43.04,47.33,4
+Flashy like Primo,8,Isaiah Joe,4395702,DET,SG,UT,ACTIVE,False,,18,26.89,32.0,20.07,20.1,20.09,29.41,3
+Flashy like Primo,8,Tristan da Silva,4702382,ORL,SF,BE,ACTIVE,False,,26,23.54,23.75,17.17,20.45,18.81,25.0,3
+Flashy like Primo,8,Zaccharie Risacher,5211175,DAL,SF,BE,ACTIVE,False,,28,22.68,23.73,20.31,19.84,20.07,25.0,2
+MVPKNEE,9,Jayson Tatum,4065648,BOS,PF,F,ACTIVE,False,,26,47.38,51.18,48.1,42.62,45.36,50.24,2
+MVPKNEE,9,Jamal Murray,3936299,DEN,PG,G,ACTIVE,False,,26,47.85,45.36,43.93,46.64,45.28,45.35,3
+MVPKNEE,9,Stephen Curry,3975,GSW,PG,G,DAY_TO_DAY,False,,16,45.81,48.67,43.15,42.93,43.04,47.33,3
 MVPKNEE,9,Brandon Miller,4433287,CHA,SF,F,ACTIVE,False,,26,28.31,28.31,37.41,34.18,35.8,29.52,3
 MVPKNEE,9,Joel Embiid,3059318,PHL,C,IR,OUT,True,,21,37.48,41.43,45.35,43.5,44.42,42.01,3
 MVPKNEE,9,Coby White,4395651,CHA,PG,UT,ACTIVE,False,,20,28.3,35.75,32.86,26.12,29.49,34.5,3
-MVPKNEE,9,Fred VanVleet,2991230,HOU,PG,UT,ACTIVE,False,,24,32.83,32.6,33.43,,33.43,32.74,2
+MVPKNEE,9,Fred VanVleet,2991230,HOU,PG,G,ACTIVE,False,,24,32.83,32.6,33.43,,33.43,32.74,2
 MVPKNEE,9,Jaime Jaquez Jr.,4432848,MIL,SF,IR,OUT,True,,24,25.58,28.29,28.22,29.81,29.02,28.42,2
-MVPKNEE,9,Isaiah Hartenstein,4222252,OKC,C,C,ACTIVE,False,,26,28.62,27.5,30.52,30.0,30.26,27.95,4
+MVPKNEE,9,Isaiah Hartenstein,4222252,OKC,C,C,ACTIVE,False,,27,28.74,29.5,30.52,30.0,30.26,29.62,3
 MVPKNEE,9,Brayden Burries,5082206,MIL,SG,UT,ACTIVE,False,,31,25.0,28.36,23.52,,23.52,27.69,2
-MVPKNEE,9,Pelle Larsson,4601025,MIA,SG,BE,ACTIVE,False,,25,22.2,21.69,0.0,22.63,22.63,25.0,3
-MVPKNEE,9,Kingston Flemings,5149077,ATL,SG,BE,ACTIVE,False,,24,21.5,24.25,23.72,,23.72,25.0,3
-MVPKNEE,9,Collin Murray-Boyles,5093267,TOR,PF,F,ACTIVE,False,,22,27.64,36.88,24.83,23.11,23.97,34.49,3
+MVPKNEE,9,Pelle Larsson,4601025,MIA,SG,BE,ACTIVE,False,,25,22.2,19.58,0.0,22.63,22.63,25.0,3
+MVPKNEE,9,Kingston Flemings,5149077,ATL,SG,BE,ACTIVE,False,,24,21.5,24.36,23.72,,23.72,25.0,3
+MVPKNEE,9,Collin Murray-Boyles,5093267,TOR,PF,F,ACTIVE,False,,23,29.3,40.11,24.83,23.11,23.97,37.23,2
 MVPKNEE,9,Ryan Kalkbrenner,4576060,CHA,C,BE,ACTIVE,False,,27,18.26,19.33,22.75,22.14,22.45,25.0,3
-MVPKNEE,9,Derrick Jones Jr.,3936099,DEN,SF,BE,ACTIVE,False,,26,24.46,25.92,19.06,22.94,21.0,25.13,3
-MVPKNEE,9,Jamal Shead,4432241,TOR,PG,G,ACTIVE,False,,28,21.57,21.25,20.74,20.01,20.38,25.0,3
-Towns Syndrome,10,Shai Gilgeous-Alexander,4278073,OKC,PG,G,ACTIVE,False,,27,47.67,47.73,56.84,55.49,56.17,49.05,4
+MVPKNEE,9,Derrick Jones Jr.,3936099,DEN,SF,UT,ACTIVE,False,,26,24.46,25.92,19.06,22.94,21.0,25.13,3
+MVPKNEE,9,Jamal Shead,4432241,TOR,PG,BE,ACTIVE,False,,29,21.52,21.15,20.74,20.01,20.38,25.0,2
+Towns Syndrome,10,Shai Gilgeous-Alexander,4278073,OKC,PG,G,ACTIVE,False,,28,47.71,47.83,56.84,55.49,56.17,49.09,3
 Towns Syndrome,10,LaMelo Ball,4432816,MIN,PG,G,ACTIVE,False,,23,37.43,48.5,46.43,39.69,43.06,47.53,3
-Towns Syndrome,10,Karl-Anthony Towns,3136195,NYK,C,C,ACTIVE,False,,27,45.74,46.92,44.09,39.29,41.69,46.1,3
-Towns Syndrome,10,Lauri Markkanen,4066336,UTA,PF,BE,ACTIVE,False,,14,28.21,25.0,38.65,42.05,40.35,29.04,3
+Towns Syndrome,10,Karl-Anthony Towns,3136195,NYK,C,C,ACTIVE,False,,27,45.74,44.36,44.09,39.29,41.69,43.94,3
+Towns Syndrome,10,Lauri Markkanen,4066336,UTA,PF,F,ACTIVE,False,,14,28.21,25.0,38.65,42.05,40.35,29.04,3
 Towns Syndrome,10,Stephon Castle,4845367,SAS,PG,G,ACTIVE,False,,30,38.0,44.15,36.86,35.01,35.94,42.98,3
 Towns Syndrome,10,Cameron Boozer,5041935,MEM,PF,F,ACTIVE,False,,17,34.59,17.0,35.61,,35.61,25.0,3
 Towns Syndrome,10,VJ Edgecombe,5124612,PHL,SG,UT,ACTIVE,False,,28,33.71,32.75,33.69,34.0,33.84,32.92,3
-Towns Syndrome,10,Dillon Brooks,3155526,PHO,SF,IR,DAY_TO_DAY,False,,27,25.78,28.83,26.87,28.04,27.45,28.62,2
-Towns Syndrome,10,Jakob Poeltl,3134908,TOR,C,UT,DAY_TO_DAY,False,,25,26.92,30.82,31.65,27.41,29.53,30.61,3
-Towns Syndrome,10,Klay Thompson,6475,MIA,SG,BE,ACTIVE,False,,28,25.61,25.86,19.5,18.46,18.98,25.0,3
+Towns Syndrome,10,Dillon Brooks,3155526,PHO,SF,IR,OUT,True,,27,25.78,28.83,26.87,28.04,27.45,28.62,2
+Towns Syndrome,10,Jakob Poeltl,3134908,TOR,C,BE,DAY_TO_DAY,False,,25,26.92,30.82,31.65,27.41,29.53,30.61,2
+Towns Syndrome,10,Klay Thompson,6475,MIA,SG,UT,ACTIVE,False,,28,25.61,25.62,19.5,18.46,18.98,25.0,3
 Towns Syndrome,10,Miles Bridges,4066383,PHO,SF,F,ACTIVE,False,,29,32.45,29.79,33.92,30.92,32.42,30.18,2
-Towns Syndrome,10,Mikel Brown Jr.,5101761,BKN,PG,BE,DAY_TO_DAY,False,,24,24.29,29.92,26.14,,26.14,29.27,3
+Towns Syndrome,10,Mikel Brown Jr.,5101761,BKN,PG,UT,ACTIVE,False,,24,24.33,30.0,26.14,,26.14,29.33,3
 Towns Syndrome,10,Bones Hyland,4592492,MIN,PG,IR,DAY_TO_DAY,False,,28,25.14,34.18,17.13,17.82,17.48,31.65,3
-Towns Syndrome,10,Keaton Wagler,5254165,LAC,PG,BE,ACTIVE,False,,28,17.0,13.85,26.61,,26.61,25.0,3
-Towns Syndrome,10,Kenrich Williams,3133626,OKC,SF,F,ACTIVE,False,,28,19.64,22.17,14.17,13.95,14.06,25.0,4
-Towns Syndrome,10,Robert Williams III,4066211,POR,C,UT,DAY_TO_DAY,False,,23,19.48,16.9,26.92,23.92,25.42,25.0,3
+Towns Syndrome,10,Keaton Wagler,5254165,LAC,PG,BE,OUT,True,,28,17.0,13.85,26.61,,26.61,25.0,3
+Towns Syndrome,10,Kenrich Williams,3133626,OKC,SF,BE,ACTIVE,False,,29,19.79,22.42,14.17,13.95,14.06,25.0,3
+Towns Syndrome,10,Brandon Williams,4397040,GSW,PG,BE,ACTIVE,False,,22,17.18,16.42,0.0,23.91,23.91,25.0,3
 The Freak and The Felons,11,Giannis Antetokounmpo,3032977,MIA,PF,F,ACTIVE,False,,27,54.33,53.67,57.55,49.36,53.45,53.64,3
-The Freak and The Felons,11,Trae Young,4277905,WAS,PG,G,ACTIVE,False,,29,36.31,38.33,44.35,34.4,39.38,38.48,4
-The Freak and The Felons,11,Pascal Siakam,3149673,IND,PF,F,ACTIVE,False,,28,36.04,34.08,41.11,39.03,40.07,34.99,3
+The Freak and The Felons,11,Trae Young,4277905,WAS,PG,G,ACTIVE,False,,30,36.23,38.33,44.35,34.4,39.38,38.48,3
+The Freak and The Felons,11,Pascal Siakam,3149673,IND,PF,F,ACTIVE,False,,28,36.04,33.92,41.11,39.03,40.07,34.85,3
 The Freak and The Felons,11,Damian Lillard,6606,POR,PG,IR,OUT,True,,18,31.06,39.0,38.62,,38.62,38.92,3
-The Freak and The Felons,11,Ja Morant,4279888,POR,PG,UT,DAY_TO_DAY,False,,14,31.71,31.2,37.47,34.4,35.94,32.45,3
+The Freak and The Felons,11,Ja Morant,4279888,POR,PG,BE,DAY_TO_DAY,False,,14,31.71,31.2,37.47,34.4,35.94,32.45,3
 The Freak and The Felons,11,Zach LaVine,3064440,SAC,SG,F,ACTIVE,False,,21,32.1,32.17,32.02,28.13,30.08,31.77,2
 The Freak and The Felons,11,Jonathan Kuminga,4433247,MIN,PF,UT,ACTIVE,False,,29,26.17,24.69,26.25,21.67,23.96,25.0,3
-The Freak and The Felons,11,Daniss Jenkins,5107199,DET,PG,G,ACTIVE,False,,28,28.71,28.54,0.0,19.74,19.74,27.21,4
-The Freak and The Felons,11,Brice Sensabaugh,5105839,UTA,SF,BE,ACTIVE,False,,30,21.4,25.85,20.6,22.76,21.68,25.25,3
-The Freak and The Felons,11,Ryan Rollins,4591725,MIL,SG,BE,ACTIVE,False,,29,26.86,31.21,31.86,36.53,34.2,31.65,2
+The Freak and The Felons,11,Daniss Jenkins,5107199,DET,PG,G,ACTIVE,False,,29,29.21,30.15,0.0,19.74,19.74,28.62,3
+The Freak and The Felons,11,Brice Sensabaugh,5105839,UTA,SF,BE,ACTIVE,False,,30,21.4,26.42,20.6,22.76,21.68,25.74,3
+The Freak and The Felons,11,Ryan Rollins,4591725,MIL,SG,UT,ACTIVE,False,,29,26.86,31.21,31.86,36.53,34.2,31.65,2
 The Freak and The Felons,11,Tyrese Maxey,4431678,PHL,PG,G,ACTIVE,False,,28,41.0,35.42,45.13,52.16,48.64,37.42,3
-The Freak and The Felons,11,Keyonte George,4433627,UTA,PG,UT,ACTIVE,False,,29,34.69,34.31,36.76,39.07,37.91,34.84,3
-The Freak and The Felons,11,Neemias Queta,4397424,BOS,C,BE,DAY_TO_DAY,False,,26,25.62,27.55,27.19,29.68,28.44,27.69,2
-The Freak and The Felons,11,Aaron Gordon,3064290,LAC,PF,BE,ACTIVE,False,,24,21.92,22.0,31.44,29.22,30.33,25.0,3
-The Freak and The Felons,11,Paul Reed,4278562,DET,C,C,ACTIVE,False,,22,28.27,26.14,20.4,21.0,20.7,25.13,4
-My Sweet Glorious King,12,Cooper Flagg,5041939,DAL,SF,F,ACTIVE,False,,26,54.65,63.82,45.36,39.69,42.52,60.39,3
+The Freak and The Felons,11,Keyonte George,4433627,UTA,PG,UT,ACTIVE,False,,29,34.69,34.42,36.76,39.07,37.91,34.93,3
+The Freak and The Felons,11,Neemias Queta,4397424,BOS,C,BE,DAY_TO_DAY,False,,26,25.62,28.3,27.19,29.68,28.44,28.32,2
+The Freak and The Felons,11,Aaron Gordon,3064290,LAC,PF,BE,ACTIVE,False,,24,21.92,19.56,31.44,29.22,30.33,25.0,3
+The Freak and The Felons,11,Paul Reed,4278562,DET,C,C,ACTIVE,False,,23,28.48,26.86,20.4,21.0,20.7,25.76,3
+My Sweet Glorious King,12,Cooper Flagg,5041939,DAL,SF,F,ACTIVE,False,,27,54.78,66.0,45.36,39.69,42.52,62.33,2
 My Sweet Glorious King,12,Donovan Mitchell,3908809,CLE,SG,G,ACTIVE,False,,29,42.9,44.62,46.48,46.9,46.69,44.92,2
-My Sweet Glorious King,12,Bam Adebayo,4066261,MIA,C,C,ACTIVE,False,,29,41.38,42.5,39.63,39.23,39.43,42.05,3
-My Sweet Glorious King,12,LeBron James,1966,PHL,SF,F,ACTIVE,False,,23,40.13,42.8,42.48,42.92,42.7,42.78,3
-My Sweet Glorious King,12,Trey Murphy III,4397688,BKN,SF,IR,DAY_TO_DAY,False,,20,32.1,33.5,36.75,40.5,38.62,34.52,3
-My Sweet Glorious King,12,Kel'el Ware,5105623,MIL,C,BE,ACTIVE,False,,31,27.19,35.57,36.71,28.71,32.71,35.17,2
-My Sweet Glorious King,12,Payton Pritchard,4066354,BOS,PG,BE,ACTIVE,False,,26,25.54,26.4,31.56,33.48,32.52,27.39,2
+My Sweet Glorious King,12,Bam Adebayo,4066261,MIA,C,F,ACTIVE,False,,29,41.38,39.38,39.63,39.23,39.43,39.39,3
+My Sweet Glorious King,12,LeBron James,1966,PHL,SF,IR,OUT,True,,23,40.13,42.8,42.48,42.92,42.7,42.78,3
+My Sweet Glorious King,12,Trey Murphy III,4397688,BKN,SF,G,ACTIVE,False,,20,32.1,33.5,36.75,40.5,38.62,34.52,3
+My Sweet Glorious King,12,Kel'el Ware,5105623,MIL,C,C,ACTIVE,False,,31,27.19,35.57,36.71,28.71,32.71,35.17,2
+My Sweet Glorious King,12,Payton Pritchard,4066354,BOS,PG,UT,ACTIVE,False,,26,25.54,27.0,31.56,33.48,32.52,27.89,2
 My Sweet Glorious King,12,Jaden McDaniels,4431671,MIN,SF,F,ACTIVE,False,,29,38.24,39.92,29.73,30.75,30.24,38.5,3
-My Sweet Glorious King,12,Jalen Green,4437244,NOP,SG,BE,ACTIVE,False,,28,24.07,27.08,27.57,26.84,27.2,27.1,2
-My Sweet Glorious King,12,Ace Bailey,4873138,UTA,SF,UT,ACTIVE,False,,30,28.97,31.85,26.75,24.89,25.82,30.99,3
-My Sweet Glorious King,12,Andrew Nembhard,4395712,IND,PG,UT,ACTIVE,False,,25,29.08,26.46,28.18,34.05,31.11,27.24,3
-My Sweet Glorious King,12,Wendell Carter Jr.,4277847,ORL,C,UT,ACTIVE,False,,27,28.11,26.75,23.04,26.64,24.84,26.45,3
-My Sweet Glorious King,12,Landry Shamet,3914044,NYK,SG,IR,DAY_TO_DAY,False,,27,20.89,24.0,15.03,16.59,15.81,25.0,3
-My Sweet Glorious King,12,Isaac Okoro,4432822,CHI,SF,BE,ACTIVE,False,,29,17.31,19.21,15.25,18.7,16.98,25.0,2
-My Sweet Glorious King,12,Ja'Kobe Walter,4684272,TOR,SG,G,ACTIVE,False,,28,22.75,21.25,17.58,16.93,17.25,25.0,3
+My Sweet Glorious King,12,Jalen Green,4437244,NOP,SG,UT,ACTIVE,False,,28,24.07,27.08,27.57,26.84,27.2,27.1,2
+My Sweet Glorious King,12,Ace Bailey,4873138,UTA,SF,UT,ACTIVE,False,,30,28.97,31.58,26.75,24.89,25.82,30.76,3
+My Sweet Glorious King,12,Andrew Nembhard,4395712,IND,PG,G,ACTIVE,False,,25,29.08,27.17,28.18,34.05,31.11,27.83,3
+My Sweet Glorious King,12,Wendell Carter Jr.,4277847,ORL,C,BE,ACTIVE,False,,27,28.11,26.64,23.04,26.64,24.84,26.36,3
+My Sweet Glorious King,12,Landry Shamet,3914044,NYK,SG,IR,OUT,True,,27,20.89,23.3,15.03,16.59,15.81,25.0,3
+My Sweet Glorious King,12,Isaac Okoro,4432822,CHI,SF,BE,ACTIVE,False,,29,17.31,19.23,15.25,18.7,16.98,25.0,2
+My Sweet Glorious King,12,Ja'Kobe Walter,4684272,TOR,SG,BE,ACTIVE,False,,29,22.34,20.46,17.58,16.93,17.25,25.0,2
 My Sweet Glorious King,12,Brook Lopez,3448,LAC,C,BE,ACTIVE,False,,28,26.07,21.77,26.21,20.33,23.27,25.0,3
