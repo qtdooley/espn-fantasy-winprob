@@ -22,8 +22,8 @@ from pathlib import Path
 
 import pandas as pd
 
-PLAYER_HEADERS = ["league", "team_id", "team", "player_id", "player", "opp", "date", "day", "tip",
-                  "proj", "inj", "status", "actual", "override"]
+PLAYER_HEADERS = ["league", "team_id", "team", "matchup", "quinn_matchup", "player_id", "player",
+                  "opp", "date", "day", "tip", "proj", "inj", "status", "actual", "override"]
 USER_COLS = ["status", "actual", "override"]
 NUMERIC = {"proj", "actual", "override"}
 MATCHUP_HEADERS = ["league", "league_name", "matchup_period", "home_team", "away_team",
@@ -52,7 +52,8 @@ def _key(d):
 def _sort_key(row):
     d = dict(zip(PLAYER_HEADERS, row))
     proj = d["proj"] if isinstance(d["proj"], float) else 0.0
-    return (d["league"], d["team"], d["date"], -proj, d["player"])
+    # your own matchup first, then by matchup, team, date, projection
+    return (d["league"], d["quinn_matchup"] != "Yes", d["matchup"], d["team"], d["date"], -proj, d["player"])
 
 
 def merge_players(existing_values, fresh_by_league):
@@ -151,6 +152,8 @@ def _style_players(sh, ws):
                             "cell": {"userEnteredFormat": {"backgroundColor":
                                      {"red": 1.0, "green": 0.97, "blue": 0.8}}},
                             "fields": "userEnteredFormat.backgroundColor"}},
+            {"setBasicFilter": {"filter": {"range": {"sheetId": ws.id, "startRowIndex": 0,
+                                                     "startColumnIndex": 0, "endColumnIndex": n}}}},
             {"setDataValidation": {
                 "range": {"sheetId": ws.id, "startRowIndex": 1, "endRowIndex": 5000,
                           "startColumnIndex": col, "endColumnIndex": col + 1},
@@ -189,4 +192,10 @@ def push(data_dir, leagues, sheet_id, creds_json):
     ws_m = _get_ws(sh, "Matchups", MATCHUP_HEADERS)
     rows_m = merge_matchups(ws_m.get_all_values(), fresh_m)
     _write(ws_m, MATCHUP_HEADERS, rows_m)
+    try:
+        sh.batch_update({"requests": [{"setBasicFilter": {"filter": {"range": {
+            "sheetId": ws_m.id, "startRowIndex": 0, "startColumnIndex": 0,
+            "endColumnIndex": len(MATCHUP_HEADERS)}}}}]})
+    except Exception as e:
+        print(f"Matchups filter skipped ({e})")
     return f"Sheet synced: {len(rows_p)} player-game rows, {len(rows_m)} matchups"
