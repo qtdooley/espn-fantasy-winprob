@@ -187,6 +187,21 @@ def main(league_id=None, out_dir=None, espn_s2=None, swid=None, label=None):
     # ---------- Streaming digest: drop/add suggestions for your team (shown in the email) ----------
     streaming.run(league, OUT, swid or SWID, YEAR, remaining_periods, now, MAX_PER_DAY)
 
+    # ---------- Upcoming games + projections for the Google Sheet (see sheets_sync.py) ----------
+    sheet_rows = []
+    for team in league.teams:
+        for p, mp in zip(team.roster, model_players[team.team_id]):
+            for k, g in mp["schedule"].items():
+                if k in remaining_periods and g["date"] > now:
+                    a = availability(mp["injury_status"], g["date"], mp["expected_return"])
+                    sheet_rows.append({
+                        "team_id": team.team_id, "team": team.team_name,
+                        "player_id": p.playerId, "player": p.name, "opp": g["team"],
+                        "date": g["date"].date().isoformat(), "day": g["date"].strftime("%a"),
+                        "tip": g["date"].strftime("%-I:%M %p"),
+                        "proj": round(mp["fppg"] * a, 1), "inj": mp["injury_status"] or "ACTIVE"})
+    pd.DataFrame(sheet_rows).to_csv(OUT / "sheet_players.csv", index=False)
+
     # ---------- Yesterday's points, credited to whoever rostered the player that day ----------
     yday = cur_period - 1
     pts_rows = []

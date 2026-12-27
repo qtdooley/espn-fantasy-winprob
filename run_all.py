@@ -24,6 +24,7 @@ from pathlib import Path
 
 import pull
 from report import build_site, send_league_emails
+import sheets_sync
 
 ROOT = Path(__file__).resolve().parent
 DATA = Path(os.environ.get("ESPN_OUT_DIR") or ROOT / "data")
@@ -101,6 +102,16 @@ def main():
     pairs = [(L["slug"], L.get("name", "")) for L in ok]
     if pairs and os.environ.get("ENABLE_SITE", "").lower() == "true":
         print("Site:", build_site(pairs, DATA, SITE))
+
+    # Google Sheet sync (needs GOOGLE_SHEET_ID and GOOGLE_SERVICE_ACCOUNT_JSON)
+    sheet_id = os.environ.get("GOOGLE_SHEET_ID", "").strip()
+    if sheet_id and ok:
+        try:
+            print(sheets_sync.push(DATA, ok, sheet_id, os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON", "")))
+        except Exception:
+            failed.append({"slug": "sheets"})
+            print("\n*** Google Sheet sync failed ***")
+            traceback.print_exc()
 
     site_url = os.environ.get("SITE_URL", "")
     if not site_url and os.environ.get("ENABLE_SITE", "").lower() == "true" and os.environ.get("GITHUB_REPOSITORY"):
