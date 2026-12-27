@@ -68,6 +68,8 @@ jobs:
           STREAM_MIN_GAIN: ${{ vars.STREAM_MIN_GAIN }}
           STREAM_MAX: ${{ vars.STREAM_MAX }}
           STREAM_FA_POOL: ${{ vars.STREAM_FA_POOL }}
+          GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python run_all.py
 
       - name: Commit data
