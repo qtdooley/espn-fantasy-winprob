@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 
 
 def fresh(league="main", proj=30.0, pid=1, date="2026-12-09"):
-    return {"league": league, "team_id": 1, "team": "Mine", "player_id": pid, "player": f"P{pid}",
+    return {"league": league, "team_id": 1, "team": "Mine", "matchup": "Mine vs Other", "quinn_matchup": "Yes", "player_id": pid, "player": f"P{pid}",
             "opp": "LAL", "date": date, "day": "Wed", "tip": "7:30 PM", "proj": proj, "inj": "ACTIVE"}
 
 
@@ -27,11 +27,11 @@ def test_user_edits_survive_resync():
     sheet = sheet_from(first)
     # user fills status/actual/override in the sheet (values come back as strings)
     for row in sheet[1:]:
-        if row[S.PLAYER_HEADERS.index("player_id")] == 1 or str(row[3]) == "1":
+        if str(row[S.PLAYER_HEADERS.index("player_id")]) == "1":
             row[S.PLAYER_HEADERS.index("status")] = "Final"
             row[S.PLAYER_HEADERS.index("actual")] = "41.5"
     again = S.merge_players(sheet, {"main": [fresh(pid=1, proj=31.0), fresh(pid=2, proj=26.0)]})
-    d = {str(r[3]): dict(zip(S.PLAYER_HEADERS, r)) for r in again}
+    d = {str(r[S.PLAYER_HEADERS.index("player_id")]): dict(zip(S.PLAYER_HEADERS, r)) for r in again}
     assert d["1"]["status"] == "Final" and d["1"]["actual"] == 41.5 and d["1"]["proj"] == 31.0  # kept + refreshed
     assert d["2"]["status"] == "" and d["2"]["actual"] == ""
 
@@ -40,9 +40,9 @@ def test_other_leagues_untouched_and_stale_rows_dropped():
     sheet = sheet_from(S.merge_players([], {"main": [fresh(pid=1)], "league2": [fresh("league2", pid=9)]}))
     # only 'main' refreshed, and player 1's game is gone (already tipped off)
     out = S.merge_players(sheet, {"main": [fresh(pid=2)]})
-    leagues = {(r[0], r[3]) for r in out}
-    assert ("league2", "9") in leagues or ("league2", 9) in leagues
-    assert not any(r[0] == "main" and str(r[3]) == "1" for r in out)
+    pi = S.PLAYER_HEADERS.index("player_id")
+    assert any(r[0] == "league2" and str(r[pi]) == "9" for r in out)
+    assert not any(r[0] == "main" and str(r[pi]) == "1" for r in out)
 
 
 def test_matchups_replace_only_refreshed_leagues():
@@ -117,3 +117,10 @@ def test_actual_dnp_and_override_rules():
             + f"console.log(JSON.stringify(teamTotals({json.dumps(rows)}, 10)));")
     t = json.loads(subprocess.run(["node", "-e", prog], capture_output=True, text=True, check=True).stdout)
     assert t["total"] == 55 + 35 + 10 and t["proj"] == 45 and t["open"] == 2 and t["actualized"] == 1
+
+
+def test_my_matchup_sorts_first():
+    mine = fresh(pid=1)
+    other = {**fresh(pid=2), "team": "Aardvarks", "matchup": "Aardvarks vs Zebras", "quinn_matchup": "No"}
+    rows = S.merge_players([], {"main": [other, mine]})
+    assert rows[0][S.PLAYER_HEADERS.index("quinn_matchup")] == "Yes"
