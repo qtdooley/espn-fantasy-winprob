@@ -236,16 +236,18 @@ def main(league_id=None, out_dir=None, espn_s2=None, swid=None, label=None):
                  ["run_date", "matchup_period", "home_team"])
 
     # ---------- Upcoming games + projections for the Google Sheet (see sheets_sync.py) ----------
-    opp_of = {}
+    opp_of, matchup_label = {}, {}
     for r in wp_rows:
         opp_of[r["home_team"]], opp_of[r["away_team"]] = r["away_team"], r["home_team"]
+        # one label per matchup (home vs away), shared by both teams' rows
+        matchup_label[r["home_team"]] = matchup_label[r["away_team"]] = f"{r['home_team']} vs {r['away_team']}"
     mine_team = streaming.find_my_team(league, swid or SWID)
     # both teams in your matchup count as "Quinn's matchup"
     mine_names = ({mine_team.team_name, opp_of.get(mine_team.team_name)} - {None}) if mine_team else set()
     sheet_rows = []
     for team in league.teams:
         opp = opp_of.get(team.team_name)
-        label_m = f"{team.team_name} vs {opp}" if opp else f"{team.team_name} (bye)"
+        label_m = matchup_label.get(team.team_name, f"{team.team_name} (bye)")
         mine = "" if mine_team is None else ("Yes" if team.team_name in mine_names else "No")
         for p, mp in zip(team.roster, model_players[team.team_id]):
             for k, g in mp["schedule"].items():
