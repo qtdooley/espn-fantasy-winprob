@@ -3,9 +3,8 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4396993,Tyrese Haliburton,MIN,2027-01-02,Sat,4:00 PM,0.0,OUT
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,6442,Kyrie Irving,HOU,2027-01-01,Fri,5:30 PM,0.0,OUT
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,6442,Kyrie Irving,ATL,2027-01-02,Sat,4:30 PM,0.0,OUT
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4395628,Zion Williamson,DET,2026-12-30,Wed,4:00 PM,39.3,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4395628,Zion Williamson,LAL,2026-12-31,Thu,5:00 PM,39.3,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4395628,Zion Williamson,MIA,2027-01-02,Sat,4:00 PM,39.3,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4395628,Zion Williamson,LAL,2026-12-31,Thu,5:00 PM,35.5,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4395628,Zion Williamson,MIA,2027-01-02,Sat,4:00 PM,35.5,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4903027,Cedric Coward,ORL,2027-01-03,Sun,3:00 PM,33.9,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4432165,Jalen Suggs,IND,2026-12-31,Thu,12:00 PM,32.1,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4432165,Jalen Suggs,DET,2027-01-01,Fri,4:30 PM,32.1,ACTIVE
@@ -13,17 +12,13 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5174983,Aday Mara,MIA,2026-12-31,Thu,5:00 PM,36.2,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5174983,Aday Mara,UTA,2027-01-02,Sat,5:00 PM,36.2,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5174983,Aday Mara,SAC,2027-01-03,Sun,5:00 PM,36.2,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4869780,Derik Queen,DET,2026-12-30,Wed,4:00 PM,25.0,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4869780,Derik Queen,LAL,2026-12-31,Thu,5:00 PM,25.0,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4869780,Derik Queen,MIA,2027-01-02,Sat,4:00 PM,25.0,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4711294,Matas Buzelis,BOS,2026-12-30,Wed,5:00 PM,30.1,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4711294,Matas Buzelis,LAL,2027-01-02,Sat,5:00 PM,30.1,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,5203685,Khaman Maluach,PHL,2026-12-30,Wed,6:00 PM,25.0,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4869780,Derik Queen,LAL,2026-12-31,Thu,5:00 PM,26.1,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4869780,Derik Queen,MIA,2027-01-02,Sat,4:00 PM,26.1,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4711294,Matas Buzelis,LAL,2027-01-02,Sat,5:00 PM,29.7,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5203685,Khaman Maluach,NYK,2026-12-31,Thu,6:00 PM,25.0,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5203685,Khaman Maluach,SAC,2027-01-02,Sat,6:00 PM,25.0,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433621,Jalen Duren,NOP,2026-12-30,Wed,4:00 PM,0.0,OUT
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433621,Jalen Duren,ORL,2027-01-01,Fri,4:30 PM,0.0,OUT
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433621,Jalen Duren,DEN,2027-01-03,Sun,2:00 PM,0.0,OUT
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433621,Jalen Duren,ORL,2027-01-01,Fri,4:30 PM,32.5,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433621,Jalen Duren,DEN,2027-01-03,Sun,2:00 PM,32.5,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4065733,Ty Jerome,ORL,2027-01-03,Sun,3:00 PM,0.0,OUT
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433247,Jonathan Kuminga,DEN,2026-12-31,Thu,1:00 PM,0.0,OUT
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,4433247,Jonathan Kuminga,IND,2027-01-02,Sat,4:00 PM,0.0,OUT
@@ -31,62 +26,51 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,3064440,Zach LaVine,BKN,2026-12-31,Thu,3:00 PM,30.1,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,3064440,Zach LaVine,PHO,2027-01-02,Sat,6:00 PM,30.1,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,3064440,Zach LaVine,OKC,2027-01-03,Sun,5:00 PM,30.1,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4277905,Trae Young,TOR,2026-12-30,Wed,4:30 PM,38.8,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4277905,Trae Young,SAS,2027-01-01,Fri,2:00 PM,38.8,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4277905,Trae Young,LAC,2027-01-03,Sun,4:00 PM,38.8,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4997536,Gui Santos,HOU,2026-12-30,Wed,7:00 PM,25.0,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,4997536,Gui Santos,BKN,2027-01-02,Sat,5:30 PM,25.0,ACTIVE
-1,Tyrese's,Flashy like Primo vs Tyrese's,No,5061589,Yves Missi,DET,2026-12-30,Wed,4:00 PM,25.0,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4277905,Trae Young,SAS,2027-01-01,Fri,2:00 PM,37.2,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,4277905,Trae Young,LAC,2027-01-03,Sun,4:00 PM,37.2,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5061589,Yves Missi,LAL,2026-12-31,Thu,5:00 PM,25.0,ACTIVE
 1,Tyrese's,Flashy like Primo vs Tyrese's,No,5061589,Yves Missi,MIA,2027-01-02,Sat,4:00 PM,25.0,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,3934672,Jalen Brunson,UTA,2026-12-30,Wed,6:00 PM,38.1,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,3934672,Jalen Brunson,PHO,2026-12-31,Thu,6:00 PM,38.1,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,3934672,Jalen Brunson,DEN,2027-01-02,Sat,2:00 PM,38.1,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,2991350,Alex Caruso,MIA,2026-12-31,Thu,5:00 PM,25.0,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,2991350,Alex Caruso,UTA,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
+1,Tyrese's,Flashy like Primo vs Tyrese's,No,2991350,Alex Caruso,SAC,2027-01-03,Sun,5:00 PM,25.0,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,3934672,Jalen Brunson,PHO,2026-12-31,Thu,6:00 PM,36.9,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,3934672,Jalen Brunson,DEN,2027-01-02,Sat,2:00 PM,36.9,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,4066320,Desmond Bane,IND,2026-12-31,Thu,12:00 PM,34.4,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,4066320,Desmond Bane,DET,2027-01-01,Fri,4:30 PM,34.4,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,4066320,Desmond Bane,MEM,2027-01-03,Sun,3:00 PM,34.4,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,3917376,Jaylen Brown,PHO,2026-12-30,Wed,6:00 PM,26.5,DAY_TO_DAY
-2,Yong,Yong vs Anything Is Possible,No,3917376,Jaylen Brown,MIL,2027-01-01,Fri,5:00 PM,26.5,DAY_TO_DAY
+2,Yong,Yong vs Anything Is Possible,No,3917376,Jaylen Brown,MIL,2027-01-01,Fri,5:00 PM,32.1,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,5061575,Kon Knueppel,SAS,2026-12-31,Thu,10:00 AM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,5061575,Kon Knueppel,CLE,2027-01-02,Sat,10:00 AM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,5061575,Kon Knueppel,MIL,2027-01-03,Sun,2:30 PM,0.0,OUT
-2,Yong,Yong vs Anything Is Possible,No,2595516,Norman Powell,BOS,2026-12-30,Wed,5:00 PM,27.8,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,2595516,Norman Powell,LAL,2027-01-02,Sat,5:00 PM,27.8,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,4709138,Brandin Podziemski,HOU,2026-12-30,Wed,7:00 PM,34.7,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,4709138,Brandin Podziemski,BKN,2027-01-02,Sat,5:30 PM,34.7,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,5175737,Yaxel Lendeborg,HOU,2026-12-30,Wed,7:00 PM,34.1,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,2595516,Norman Powell,LAL,2027-01-02,Sat,5:00 PM,27.6,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,4709138,Brandin Podziemski,BKN,2027-01-02,Sat,5:30 PM,35.2,DAY_TO_DAY
 2,Yong,Yong vs Anything Is Possible,No,5175737,Yaxel Lendeborg,BKN,2027-01-02,Sat,5:30 PM,34.1,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,5174563,Kyshawn George,TOR,2026-12-30,Wed,4:30 PM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,5174563,Kyshawn George,SAS,2027-01-01,Fri,2:00 PM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,5174563,Kyshawn George,LAC,2027-01-03,Sun,4:00 PM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,4712849,Anthony Black,IND,2026-12-31,Thu,12:00 PM,29.9,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,4712849,Anthony Black,DET,2027-01-01,Fri,4:30 PM,29.9,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,4712849,Anthony Black,MEM,2027-01-03,Sun,3:00 PM,29.9,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,4397189,Jalen Smith,BOS,2026-12-30,Wed,5:00 PM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,4397189,Jalen Smith,LAL,2027-01-02,Sat,5:00 PM,0.0,OUT
 2,Yong,Yong vs Anything Is Possible,No,3133603,Kelly Oubre Jr.,ORL,2026-12-31,Thu,12:00 PM,28.1,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,3133603,Kelly Oubre Jr.,MIN,2027-01-02,Sat,4:00 PM,28.1,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,4433192,Tari Eason,GSW,2026-12-30,Wed,7:00 PM,30.1,DAY_TO_DAY
-2,Yong,Yong vs Anything Is Possible,No,4433192,Tari Eason,DAL,2027-01-01,Fri,5:30 PM,30.1,DAY_TO_DAY
-2,Yong,Yong vs Anything Is Possible,No,4433192,Tari Eason,CLE,2027-01-03,Sun,4:00 PM,30.1,DAY_TO_DAY
-2,Yong,Yong vs Anything Is Possible,No,4066372,Kevin Huerter,NOP,2026-12-30,Wed,4:00 PM,25.0,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,4066372,Kevin Huerter,ORL,2027-01-01,Fri,4:30 PM,25.0,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,4066372,Kevin Huerter,DEN,2027-01-03,Sun,2:00 PM,25.0,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,4433192,Tari Eason,DAL,2027-01-01,Fri,5:30 PM,31.9,DAY_TO_DAY
+2,Yong,Yong vs Anything Is Possible,No,4433192,Tari Eason,CLE,2027-01-03,Sun,4:00 PM,31.9,DAY_TO_DAY
 2,Yong,Yong vs Anything Is Possible,No,2991139,Kris Dunn,MIN,2026-12-31,Thu,1:00 PM,25.0,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,2991139,Kris Dunn,NYK,2027-01-02,Sat,2:00 PM,25.0,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,2991139,Kris Dunn,DET,2027-01-03,Sun,2:00 PM,25.0,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,5105623,Kel'el Ware,ATL,2026-12-31,Thu,12:00 PM,35.1,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,5105623,Kel'el Ware,PHL,2027-01-01,Fri,5:00 PM,35.1,ACTIVE
-2,Yong,Yong vs Anything Is Possible,No,5105623,Kel'el Ware,CHA,2027-01-03,Sun,2:30 PM,35.1,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,5105623,Kel'el Ware,ATL,2026-12-31,Thu,12:00 PM,33.3,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,5105623,Kel'el Ware,PHL,2027-01-01,Fri,5:00 PM,33.3,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,5105623,Kel'el Ware,CHA,2027-01-03,Sun,2:30 PM,33.3,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,3908809,Donovan Mitchell,LAC,2026-12-31,Thu,12:00 PM,43.6,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,3908809,Donovan Mitchell,CHA,2027-01-02,Sat,10:00 AM,43.6,ACTIVE
 2,Yong,Yong vs Anything Is Possible,No,3908809,Donovan Mitchell,HOU,2027-01-03,Sun,4:00 PM,43.6,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4432166,Cade Cunningham,NOP,2026-12-30,Wed,4:00 PM,0.0,OUT
+2,Yong,Yong vs Anything Is Possible,No,4593125,Santi Aldama,HOU,2027-01-01,Fri,5:30 PM,25.0,ACTIVE
+2,Yong,Yong vs Anything Is Possible,No,4593125,Santi Aldama,ATL,2027-01-02,Sat,4:30 PM,25.0,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4432166,Cade Cunningham,ORL,2027-01-01,Fri,4:30 PM,0.0,OUT
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4432166,Cade Cunningham,DEN,2027-01-03,Sun,2:00 PM,0.0,OUT
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3155942,Domantas Sabonis,BKN,2026-12-31,Thu,3:00 PM,30.2,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3155942,Domantas Sabonis,PHO,2027-01-02,Sat,6:00 PM,30.2,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3155942,Domantas Sabonis,OKC,2027-01-03,Sun,5:00 PM,30.2,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,3155942,Domantas Sabonis,BKN,2026-12-31,Thu,3:00 PM,31.2,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,3155942,Domantas Sabonis,PHO,2027-01-02,Sat,6:00 PM,31.2,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,3155942,Domantas Sabonis,OKC,2027-01-03,Sun,5:00 PM,31.2,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,3992,James Harden,LAC,2026-12-31,Thu,12:00 PM,41.5,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,3992,James Harden,CHA,2027-01-02,Sat,10:00 AM,41.5,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,3992,James Harden,HOU,2027-01-03,Sun,4:00 PM,41.5,ACTIVE
@@ -95,140 +79,119 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4432573,Paolo Banchero,MEM,2027-01-03,Sun,3:00 PM,0.0,OUT
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4869342,Dyson Daniels,MIL,2026-12-31,Thu,12:00 PM,40.5,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4869342,Dyson Daniels,DAL,2027-01-02,Sat,4:30 PM,40.5,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3147657,Mikal Bridges,UTA,2026-12-30,Wed,6:00 PM,35.3,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3147657,Mikal Bridges,PHO,2026-12-31,Thu,6:00 PM,35.3,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3147657,Mikal Bridges,DEN,2027-01-02,Sat,2:00 PM,35.3,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5160992,Alex Sarr,TOR,2026-12-30,Wed,4:30 PM,30.2,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5160992,Alex Sarr,SAS,2027-01-01,Fri,2:00 PM,30.2,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5160992,Alex Sarr,LAC,2027-01-03,Sun,4:00 PM,30.2,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5142718,AJ Dybantsa,TOR,2026-12-30,Wed,4:30 PM,30.5,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5142718,AJ Dybantsa,SAS,2027-01-01,Fri,2:00 PM,30.5,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5142718,AJ Dybantsa,LAC,2027-01-03,Sun,4:00 PM,30.5,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,3908845,John Collins,NOP,2026-12-30,Wed,4:00 PM,0.0,OUT
+3,Anything Is Possible,Yong vs Anything Is Possible,No,3147657,Mikal Bridges,PHO,2026-12-31,Thu,6:00 PM,34.0,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,3147657,Mikal Bridges,DEN,2027-01-02,Sat,2:00 PM,34.0,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,5160992,Alex Sarr,SAS,2027-01-01,Fri,2:00 PM,31.7,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,5160992,Alex Sarr,LAC,2027-01-03,Sun,4:00 PM,31.7,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,5142718,AJ Dybantsa,SAS,2027-01-01,Fri,2:00 PM,30.0,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,5142718,AJ Dybantsa,LAC,2027-01-03,Sun,4:00 PM,30.0,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,3908845,John Collins,ORL,2027-01-01,Fri,4:30 PM,0.0,OUT
 3,Anything Is Possible,Yong vs Anything Is Possible,No,3908845,John Collins,DEN,2027-01-03,Sun,2:00 PM,0.0,OUT
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4432639,Jabari Smith Jr.,GSW,2026-12-30,Wed,7:00 PM,26.7,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4432639,Jabari Smith Jr.,DAL,2027-01-01,Fri,5:30 PM,26.7,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4432639,Jabari Smith Jr.,CLE,2027-01-03,Sun,4:00 PM,26.7,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4395630,Devin Vassell,CHA,2026-12-31,Thu,10:00 AM,31.4,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4395630,Devin Vassell,WAS,2027-01-01,Fri,2:00 PM,31.4,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4395630,Devin Vassell,MIN,2027-01-03,Sun,4:00 PM,31.4,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5144091,Jeremiah Fears,DET,2026-12-30,Wed,4:00 PM,27.0,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5144091,Jeremiah Fears,LAL,2026-12-31,Thu,5:00 PM,27.0,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,5144091,Jeremiah Fears,MIA,2027-01-02,Sat,4:00 PM,27.0,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4432639,Jabari Smith Jr.,DAL,2027-01-01,Fri,5:30 PM,27.9,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4432639,Jabari Smith Jr.,CLE,2027-01-03,Sun,4:00 PM,27.9,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4395630,Devin Vassell,CHA,2026-12-31,Thu,10:00 AM,28.4,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4395630,Devin Vassell,WAS,2027-01-01,Fri,2:00 PM,28.4,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4395630,Devin Vassell,MIN,2027-01-03,Sun,4:00 PM,28.4,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,5144091,Jeremiah Fears,LAL,2026-12-31,Thu,5:00 PM,26.6,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,5144091,Jeremiah Fears,MIA,2027-01-02,Sat,4:00 PM,26.6,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4592479,Julian Champagnie,CHA,2026-12-31,Thu,10:00 AM,25.0,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4592479,Julian Champagnie,WAS,2027-01-01,Fri,2:00 PM,25.0,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4592479,Julian Champagnie,MIN,2027-01-03,Sun,4:00 PM,25.0,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4397077,Jaxson Hayes,NYK,2026-12-30,Wed,6:00 PM,26.0,DAY_TO_DAY
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4397077,Jaxson Hayes,BOS,2027-01-01,Fri,6:30 PM,26.0,DAY_TO_DAY
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4397077,Jaxson Hayes,OKC,2027-01-02,Sat,5:00 PM,26.0,DAY_TO_DAY
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4397014,Quentin Grimes,NOP,2026-12-31,Thu,5:00 PM,25.0,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4397014,Quentin Grimes,CHI,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4397014,Quentin Grimes,TOR,2027-01-03,Sun,4:00 PM,25.0,ACTIVE
-3,Anything Is Possible,Yong vs Anything Is Possible,No,4397886,Charles Bassey,HOU,2026-12-30,Wed,7:00 PM,25.0,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4397014,Quentin Grimes,NOP,2026-12-31,Thu,5:00 PM,25.7,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4397014,Quentin Grimes,CHI,2027-01-02,Sat,5:00 PM,25.7,ACTIVE
+3,Anything Is Possible,Yong vs Anything Is Possible,No,4397014,Quentin Grimes,TOR,2027-01-03,Sun,4:00 PM,25.7,ACTIVE
 3,Anything Is Possible,Yong vs Anything Is Possible,No,4397886,Charles Bassey,BKN,2027-01-02,Sat,5:30 PM,25.0,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4701230,Jalen Johnson,MIL,2026-12-31,Thu,12:00 PM,0.0,OUT
 4,Don't Ask,Don't Ask vs The Galumphs,No,4701230,Jalen Johnson,DAL,2027-01-02,Sat,4:30 PM,0.0,OUT
-4,Don't Ask,Don't Ask vs The Galumphs,No,4871145,Josh Giddey,BOS,2026-12-30,Wed,5:00 PM,33.5,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,4871145,Josh Giddey,LAL,2027-01-02,Sat,5:00 PM,33.5,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,4871145,Josh Giddey,LAL,2027-01-02,Sat,5:00 PM,32.7,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4432158,Evan Mobley,LAC,2026-12-31,Thu,12:00 PM,33.9,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4432158,Evan Mobley,CHA,2027-01-02,Sat,10:00 AM,33.9,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4432158,Evan Mobley,HOU,2027-01-03,Sun,4:00 PM,33.9,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4396907,Darius Garland,CLE,2026-12-31,Thu,12:00 PM,0.0,OUT
 4,Don't Ask,Don't Ask vs The Galumphs,No,4396907,Darius Garland,TOR,2027-01-01,Fri,4:30 PM,0.0,OUT
 4,Don't Ask,Don't Ask vs The Galumphs,No,4396907,Darius Garland,WAS,2027-01-03,Sun,4:00 PM,0.0,OUT
-4,Don't Ask,Don't Ask vs The Galumphs,No,4433136,Walker Kessler,NOP,2026-12-31,Thu,5:00 PM,37.6,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,4433136,Walker Kessler,CHI,2027-01-02,Sat,5:00 PM,37.6,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,4433136,Walker Kessler,TOR,2027-01-03,Sun,4:00 PM,37.6,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,4433136,Walker Kessler,NOP,2026-12-31,Thu,5:00 PM,37.9,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,4433136,Walker Kessler,CHI,2027-01-02,Sat,5:00 PM,37.9,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,4433136,Walker Kessler,TOR,2027-01-03,Sun,4:00 PM,37.9,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,3032976,Rudy Gobert,DEN,2026-12-31,Thu,1:00 PM,32.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,3032976,Rudy Gobert,IND,2027-01-02,Sat,4:00 PM,32.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,3032976,Rudy Gobert,SAS,2027-01-03,Sun,4:00 PM,32.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,5037871,Dylan Harper,CHA,2026-12-31,Thu,10:00 AM,34.0,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,5037871,Dylan Harper,WAS,2027-01-01,Fri,2:00 PM,34.0,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,5037871,Dylan Harper,MIN,2027-01-03,Sun,4:00 PM,34.0,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,3934719,OG Anunoby,UTA,2026-12-30,Wed,6:00 PM,30.5,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,3934719,OG Anunoby,PHO,2026-12-31,Thu,6:00 PM,30.5,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,3934719,OG Anunoby,DEN,2027-01-02,Sat,2:00 PM,30.5,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,3934719,OG Anunoby,PHO,2026-12-31,Thu,6:00 PM,31.9,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,3934719,OG Anunoby,DEN,2027-01-02,Sat,2:00 PM,31.9,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4397002,Ayo Dosunmu,DEN,2026-12-31,Thu,1:00 PM,29.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4397002,Ayo Dosunmu,IND,2027-01-02,Sat,4:00 PM,29.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4397002,Ayo Dosunmu,SAS,2027-01-03,Sun,4:00 PM,29.1,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,4278049,Daniel Gafford,HOU,2027-01-01,Fri,5:30 PM,31.4,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,4278049,Daniel Gafford,ATL,2027-01-02,Sat,4:30 PM,31.4,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,4278049,Daniel Gafford,HOU,2027-01-01,Fri,5:30 PM,33.4,ACTIVE
+4,Don't Ask,Don't Ask vs The Galumphs,No,4278049,Daniel Gafford,ATL,2027-01-02,Sat,4:30 PM,33.4,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,3913176,Brandon Ingram,CLE,2026-12-31,Thu,12:00 PM,29.7,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,3913176,Brandon Ingram,TOR,2027-01-01,Fri,4:30 PM,29.7,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,3913176,Brandon Ingram,WAS,2027-01-03,Sun,4:00 PM,29.7,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4278053,Davion Mitchell,OKC,2026-12-31,Thu,5:00 PM,30.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4278053,Davion Mitchell,NOP,2027-01-02,Sat,4:00 PM,30.1,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,3102530,Jusuf Nurkic,NYK,2026-12-30,Wed,6:00 PM,0.0,OUT
 4,Don't Ask,Don't Ask vs The Galumphs,No,3102530,Jusuf Nurkic,BOS,2027-01-01,Fri,6:30 PM,0.0,OUT
 4,Don't Ask,Don't Ask vs The Galumphs,No,3102530,Jusuf Nurkic,OKC,2027-01-02,Sat,5:00 PM,0.0,OUT
 4,Don't Ask,Don't Ask vs The Galumphs,No,6440,Tobias Harris,CHA,2026-12-31,Thu,10:00 AM,26.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,6440,Tobias Harris,WAS,2027-01-01,Fri,2:00 PM,26.1,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,6440,Tobias Harris,MIN,2027-01-03,Sun,4:00 PM,26.1,ACTIVE
-4,Don't Ask,Don't Ask vs The Galumphs,No,4278067,Nic Claxton,BOS,2026-12-30,Wed,5:00 PM,25.0,DAY_TO_DAY
-4,Don't Ask,Don't Ask vs The Galumphs,No,4278067,Nic Claxton,LAL,2027-01-02,Sat,5:00 PM,25.0,DAY_TO_DAY
+4,Don't Ask,Don't Ask vs The Galumphs,No,4278067,Nic Claxton,LAL,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4065778,Max Strus,CLE,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4065778,Max Strus,TOR,2027-01-01,Fri,4:30 PM,25.0,ACTIVE
 4,Don't Ask,Don't Ask vs The Galumphs,No,4065778,Max Strus,WAS,2027-01-03,Sun,4:00 PM,25.0,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3112335,Nikola Jokic,MIN,2026-12-31,Thu,1:00 PM,53.4,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3112335,Nikola Jokic,NYK,2027-01-02,Sat,2:00 PM,53.4,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3112335,Nikola Jokic,DET,2027-01-03,Sun,2:00 PM,53.4,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4871144,Alperen Sengun,GSW,2026-12-30,Wed,7:00 PM,49.8,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4871144,Alperen Sengun,DAL,2027-01-01,Fri,5:30 PM,49.8,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4871144,Alperen Sengun,CLE,2027-01-03,Sun,4:00 PM,49.8,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3112335,Nikola Jokic,MIN,2026-12-31,Thu,1:00 PM,52.8,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3112335,Nikola Jokic,NYK,2027-01-02,Sat,2:00 PM,52.8,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3112335,Nikola Jokic,DET,2027-01-03,Sun,2:00 PM,52.8,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4871144,Alperen Sengun,DAL,2027-01-01,Fri,5:30 PM,47.7,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4871144,Alperen Sengun,CLE,2027-01-03,Sun,4:00 PM,47.7,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4683021,Deni Avdija,BOS,2027-01-02,Sat,7:00 PM,38.7,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278039,Nickeil Alexander-Walker,MIL,2026-12-31,Thu,12:00 PM,30.6,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278039,Nickeil Alexander-Walker,DAL,2027-01-02,Sat,4:30 PM,30.6,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278104,Michael Porter Jr.,DET,2026-12-30,Wed,4:00 PM,33.4,DAY_TO_DAY
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278104,Michael Porter Jr.,LAL,2026-12-31,Thu,5:00 PM,33.4,DAY_TO_DAY
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278104,Michael Porter Jr.,MIA,2027-01-02,Sat,4:00 PM,33.4,DAY_TO_DAY
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278104,Michael Porter Jr.,LAL,2026-12-31,Thu,5:00 PM,32.4,DAY_TO_DAY
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278104,Michael Porter Jr.,MIA,2027-01-02,Sat,4:00 PM,32.4,DAY_TO_DAY
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4066259,De'Aaron Fox,CHA,2026-12-31,Thu,10:00 AM,0.0,OUT
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4066259,De'Aaron Fox,WAS,2027-01-01,Fri,2:00 PM,0.0,OUT
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4066259,De'Aaron Fox,MIN,2027-01-03,Sun,4:00 PM,0.0,OUT
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,5105565,Donovan Clingan,BOS,2027-01-02,Sat,7:00 PM,34.7,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395625,RJ Barrett,WAS,2026-12-30,Wed,4:30 PM,26.9,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395625,RJ Barrett,LAC,2027-01-01,Fri,4:30 PM,26.9,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395625,RJ Barrett,LAL,2027-01-03,Sun,4:00 PM,26.9,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395625,RJ Barrett,LAC,2027-01-01,Fri,4:30 PM,28.7,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395625,RJ Barrett,LAL,2027-01-03,Sun,4:00 PM,28.7,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4431736,Toumani Camara,BOS,2027-01-02,Sat,7:00 PM,31.0,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4065732,De'Andre Hunter,BKN,2026-12-31,Thu,3:00 PM,25.0,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4065732,De'Andre Hunter,PHO,2027-01-02,Sat,6:00 PM,25.0,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4065732,De'Andre Hunter,OKC,2027-01-03,Sun,5:00 PM,25.0,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395626,Tre Jones,BOS,2026-12-30,Wed,5:00 PM,27.4,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395626,Tre Jones,LAL,2027-01-02,Sat,5:00 PM,27.4,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3157465,Duncan Robinson,NOP,2026-12-30,Wed,4:00 PM,25.0,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4065732,De'Andre Hunter,BKN,2026-12-31,Thu,3:00 PM,25.0,DAY_TO_DAY
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4065732,De'Andre Hunter,PHO,2027-01-02,Sat,6:00 PM,25.0,DAY_TO_DAY
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4065732,De'Andre Hunter,OKC,2027-01-03,Sun,5:00 PM,25.0,DAY_TO_DAY
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4395626,Tre Jones,LAL,2027-01-02,Sat,5:00 PM,27.0,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3157465,Duncan Robinson,ORL,2027-01-01,Fri,4:30 PM,25.0,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,3157465,Duncan Robinson,DEN,2027-01-03,Sun,2:00 PM,25.0,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4066757,Sam Merrill,LAC,2026-12-31,Thu,12:00 PM,26.3,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4066757,Sam Merrill,CHA,2027-01-02,Sat,10:00 AM,26.3,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4066757,Sam Merrill,HOU,2027-01-03,Sun,4:00 PM,26.3,ACTIVE
-5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4432822,Isaac Okoro,BOS,2026-12-30,Wed,5:00 PM,25.0,ACTIVE
 5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4432822,Isaac Okoro,LAL,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433134,Scottie Barnes,WAS,2026-12-30,Wed,4:30 PM,0.0,OUT
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278355,Obi Toppin,ORL,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
+5,you know what to do with that,Towns Syndrome vs you know what to do with that,No,4278355,Obi Toppin,MIN,2027-01-02,Sat,4:00 PM,25.0,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433134,Scottie Barnes,LAC,2027-01-01,Fri,4:30 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433134,Scottie Barnes,LAL,2027-01-03,Sun,4:00 PM,0.0,OUT
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4684740,Amen Thompson,GSW,2026-12-30,Wed,7:00 PM,33.3,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4684740,Amen Thompson,DAL,2027-01-01,Fri,5:30 PM,33.3,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4684740,Amen Thompson,CLE,2027-01-03,Sun,4:00 PM,33.3,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3078576,Derrick White,CHI,2026-12-30,Wed,5:00 PM,37.5,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3078576,Derrick White,UTA,2027-01-01,Fri,6:30 PM,37.5,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3078576,Derrick White,POR,2027-01-02,Sat,7:00 PM,37.5,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3064514,Julius Randle,SAC,2026-12-31,Thu,3:00 PM,35.4,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3064514,Julius Randle,GSW,2027-01-02,Sat,5:30 PM,35.4,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4684740,Amen Thompson,DAL,2027-01-01,Fri,5:30 PM,33.1,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4684740,Amen Thompson,CLE,2027-01-03,Sun,4:00 PM,33.1,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3078576,Derrick White,UTA,2027-01-01,Fri,6:30 PM,36.1,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3078576,Derrick White,POR,2027-01-02,Sat,7:00 PM,36.1,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3064514,Julius Randle,SAC,2026-12-31,Thu,3:00 PM,35.6,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3064514,Julius Randle,GSW,2027-01-02,Sat,5:30 PM,35.6,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4566434,Franz Wagner,IND,2026-12-31,Thu,12:00 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4566434,Franz Wagner,DET,2027-01-01,Fri,4:30 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4566434,Franz Wagner,MEM,2027-01-03,Sun,3:00 PM,0.0,OUT
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3062679,Josh Hart,UTA,2026-12-30,Wed,6:00 PM,29.5,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3062679,Josh Hart,PHO,2026-12-31,Thu,6:00 PM,29.5,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3062679,Josh Hart,DEN,2027-01-02,Sat,2:00 PM,29.5,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,5041955,Darryn Peterson,NYK,2026-12-30,Wed,6:00 PM,0.0,OUT
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3062679,Josh Hart,PHO,2026-12-31,Thu,6:00 PM,30.6,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3062679,Josh Hart,DEN,2027-01-02,Sat,2:00 PM,30.6,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,5041955,Darryn Peterson,BOS,2027-01-01,Fri,6:30 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,5041955,Darryn Peterson,OKC,2027-01-02,Sat,5:00 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3133628,Myles Turner,ATL,2026-12-31,Thu,12:00 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3133628,Myles Turner,PHL,2027-01-01,Fri,5:00 PM,0.0,OUT
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,3133628,Myles Turner,CHA,2027-01-03,Sun,2:30 PM,0.0,OUT
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433249,Moussa Diabate,SAS,2026-12-31,Thu,10:00 AM,28.3,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433249,Moussa Diabate,CLE,2027-01-02,Sat,10:00 AM,28.3,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433249,Moussa Diabate,MIL,2027-01-03,Sun,2:30 PM,28.3,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433249,Moussa Diabate,SAS,2026-12-31,Thu,10:00 AM,27.8,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433249,Moussa Diabate,CLE,2027-01-02,Sat,10:00 AM,27.8,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4433249,Moussa Diabate,MIL,2027-01-03,Sun,2:30 PM,27.8,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4431767,Christian Braun,MIN,2026-12-31,Thu,1:00 PM,25.0,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4431767,Christian Braun,NYK,2027-01-02,Sat,2:00 PM,25.0,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4431767,Christian Braun,DET,2027-01-03,Sun,2:00 PM,25.0,ACTIVE
@@ -245,169 +208,142 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4997526,Ousmane Dieng,CHA,2027-01-03,Sun,2:30 PM,25.0,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,5175643,Egor Demin,SAC,2026-12-31,Thu,3:00 PM,25.0,ACTIVE
 6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,5175643,Egor Demin,GSW,2027-01-02,Sat,5:30 PM,25.0,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4278585,Collin Gillespie,PHL,2026-12-30,Wed,6:00 PM,27.4,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4278585,Collin Gillespie,NYK,2026-12-31,Thu,6:00 PM,27.4,ACTIVE
-6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4278585,Collin Gillespie,SAC,2027-01-02,Sat,6:00 PM,27.4,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4278585,Collin Gillespie,NYK,2026-12-31,Thu,6:00 PM,27.7,ACTIVE
+6,KotaroLivesAlone,KotaroLivesAlone vs The Freak and The Felons,No,4278585,Collin Gillespie,SAC,2027-01-02,Sat,6:00 PM,27.7,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,5104157,Victor Wembanyama,CHA,2026-12-31,Thu,10:00 AM,63.1,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,5104157,Victor Wembanyama,WAS,2027-01-01,Fri,2:00 PM,63.1,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,5104157,Victor Wembanyama,MIN,2027-01-03,Sun,4:00 PM,63.1,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3202,Kevin Durant,GSW,2026-12-30,Wed,7:00 PM,35.8,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3202,Kevin Durant,DAL,2027-01-01,Fri,5:30 PM,35.8,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3202,Kevin Durant,CLE,2027-01-03,Sun,4:00 PM,35.8,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4066457,Austin Reaves,NOP,2026-12-31,Thu,5:00 PM,40.7,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4066457,Austin Reaves,CHI,2027-01-02,Sat,5:00 PM,40.7,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4066457,Austin Reaves,TOR,2027-01-03,Sun,4:00 PM,40.7,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3907497,Dejounte Murray,PHL,2026-12-30,Wed,6:00 PM,25.0,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,3202,Kevin Durant,DAL,2027-01-01,Fri,5:30 PM,36.9,DAY_TO_DAY
+7,The Galumphs,Don't Ask vs The Galumphs,No,3202,Kevin Durant,CLE,2027-01-03,Sun,4:00 PM,36.9,DAY_TO_DAY
+7,The Galumphs,Don't Ask vs The Galumphs,No,4066457,Austin Reaves,NOP,2026-12-31,Thu,5:00 PM,42.2,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4066457,Austin Reaves,CHI,2027-01-02,Sat,5:00 PM,42.2,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4066457,Austin Reaves,TOR,2027-01-03,Sun,4:00 PM,42.2,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,3907497,Dejounte Murray,NYK,2026-12-31,Thu,6:00 PM,25.0,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,3907497,Dejounte Murray,SAC,2027-01-02,Sat,6:00 PM,25.0,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,4433255,Chet Holmgren,MIA,2026-12-31,Thu,5:00 PM,0.0,OUT
 7,The Galumphs,Don't Ask vs The Galumphs,No,4433255,Chet Holmgren,UTA,2027-01-02,Sat,5:00 PM,0.0,OUT
 7,The Galumphs,Don't Ask vs The Galumphs,No,4433255,Chet Holmgren,SAC,2027-01-03,Sun,5:00 PM,0.0,OUT
-7,The Galumphs,Don't Ask vs The Galumphs,No,4277961,Jaren Jackson Jr.,NYK,2026-12-30,Wed,6:00 PM,26.6,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4277961,Jaren Jackson Jr.,BOS,2027-01-01,Fri,6:30 PM,26.6,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4277961,Jaren Jackson Jr.,OKC,2027-01-02,Sat,5:00 PM,26.6,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4251,Paul George,CHI,2026-12-30,Wed,5:00 PM,32.5,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4251,Paul George,UTA,2027-01-01,Fri,6:30 PM,32.5,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4251,Paul George,POR,2027-01-02,Sat,7:00 PM,32.5,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4395724,Immanuel Quickley,WAS,2026-12-30,Wed,4:30 PM,34.6,DAY_TO_DAY
+7,The Galumphs,Don't Ask vs The Galumphs,No,4277961,Jaren Jackson Jr.,BOS,2027-01-01,Fri,6:30 PM,25.6,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4277961,Jaren Jackson Jr.,OKC,2027-01-02,Sat,5:00 PM,25.6,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4251,Paul George,UTA,2027-01-01,Fri,6:30 PM,33.6,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4251,Paul George,POR,2027-01-02,Sat,7:00 PM,33.6,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,4395724,Immanuel Quickley,LAC,2027-01-01,Fri,4:30 PM,34.6,DAY_TO_DAY
 7,The Galumphs,Don't Ask vs The Galumphs,No,4395724,Immanuel Quickley,LAL,2027-01-03,Sun,4:00 PM,34.6,DAY_TO_DAY
 7,The Galumphs,Don't Ask vs The Galumphs,No,4600663,Zach Edey,ORL,2027-01-03,Sun,3:00 PM,25.0,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4432194,Day'Ron Sharpe,SAC,2026-12-31,Thu,3:00 PM,29.8,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,4432194,Day'Ron Sharpe,GSW,2027-01-02,Sat,5:30 PM,29.8,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3135045,Grayson Allen,SAS,2026-12-31,Thu,10:00 AM,27.0,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3135045,Grayson Allen,CLE,2027-01-02,Sat,10:00 AM,27.0,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,3135045,Grayson Allen,MIL,2027-01-03,Sun,2:30 PM,27.0,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4432194,Day'Ron Sharpe,SAC,2026-12-31,Thu,3:00 PM,29.7,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,4432194,Day'Ron Sharpe,GSW,2027-01-02,Sat,5:30 PM,29.7,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,3135045,Grayson Allen,SAS,2026-12-31,Thu,10:00 AM,27.8,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,3135045,Grayson Allen,CLE,2027-01-02,Sat,10:00 AM,27.8,ACTIVE
+7,The Galumphs,Don't Ask vs The Galumphs,No,3135045,Grayson Allen,MIL,2027-01-03,Sun,2:30 PM,27.8,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,3995,Jrue Holiday,BOS,2027-01-02,Sat,7:00 PM,29.7,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,4433083,Cam Spencer,ORL,2027-01-03,Sun,3:00 PM,37.5,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,4592691,Jake LaRavia,NOP,2026-12-31,Thu,5:00 PM,25.0,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,4592691,Jake LaRavia,CHI,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,4592691,Jake LaRavia,TOR,2027-01-03,Sun,4:00 PM,25.0,ACTIVE
-7,The Galumphs,Don't Ask vs The Galumphs,No,2990984,Buddy Hield,BOS,2026-12-30,Wed,5:00 PM,25.0,ACTIVE
 7,The Galumphs,Don't Ask vs The Galumphs,No,2990984,Buddy Hield,LAL,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3945274,Luka Doncic,NOP,2026-12-31,Thu,5:00 PM,58.1,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3945274,Luka Doncic,CHI,2027-01-02,Sat,5:00 PM,58.1,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3945274,Luka Doncic,TOR,2027-01-03,Sun,4:00 PM,58.1,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3136193,Devin Booker,PHL,2026-12-30,Wed,6:00 PM,40.3,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3136193,Devin Booker,NYK,2026-12-31,Thu,6:00 PM,40.3,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3136193,Devin Booker,SAC,2027-01-02,Sat,6:00 PM,40.3,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,6583,Anthony Davis,HOU,2026-12-30,Wed,7:00 PM,0.0,OUT
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,6583,Anthony Davis,BKN,2027-01-02,Sat,5:30 PM,0.0,OUT
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4396971,Naz Reid,SAS,2026-12-31,Thu,10:00 AM,33.6,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4396971,Naz Reid,CLE,2027-01-02,Sat,10:00 AM,33.6,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4396971,Naz Reid,MIL,2027-01-03,Sun,2:30 PM,33.6,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395725,Tyler Herro,ATL,2026-12-31,Thu,12:00 PM,27.7,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395725,Tyler Herro,PHL,2027-01-01,Fri,5:00 PM,27.7,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395725,Tyler Herro,CHA,2027-01-03,Sun,2:30 PM,27.7,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5095151,Caleb Wilson,BOS,2026-12-30,Wed,5:00 PM,25.0,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3945274,Luka Doncic,NOP,2026-12-31,Thu,5:00 PM,61.1,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3945274,Luka Doncic,CHI,2027-01-02,Sat,5:00 PM,61.1,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3945274,Luka Doncic,TOR,2027-01-03,Sun,4:00 PM,61.1,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3136193,Devin Booker,NYK,2026-12-31,Thu,6:00 PM,40.5,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3136193,Devin Booker,SAC,2027-01-02,Sat,6:00 PM,40.5,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,6583,Anthony Davis,BKN,2027-01-02,Sat,5:30 PM,50.5,DAY_TO_DAY
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4396971,Naz Reid,SAS,2026-12-31,Thu,10:00 AM,33.7,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4396971,Naz Reid,CLE,2027-01-02,Sat,10:00 AM,33.7,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4396971,Naz Reid,MIL,2027-01-03,Sun,2:30 PM,33.7,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395725,Tyler Herro,ATL,2026-12-31,Thu,12:00 PM,26.6,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395725,Tyler Herro,PHL,2027-01-01,Fri,5:00 PM,26.6,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395725,Tyler Herro,CHA,2027-01-03,Sun,2:30 PM,26.6,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5095151,Caleb Wilson,LAL,2027-01-02,Sat,5:00 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4017837,Ivica Zubac,ORL,2026-12-31,Thu,12:00 PM,28.2,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4017837,Ivica Zubac,MIN,2027-01-02,Sat,4:00 PM,28.2,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,2490149,CJ McCollum,MIL,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,2490149,CJ McCollum,DAL,2027-01-02,Sat,4:30 PM,25.0,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5142620,Darius Acuff Jr.,BKN,2026-12-31,Thu,3:00 PM,39.2,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5142620,Darius Acuff Jr.,PHO,2027-01-02,Sat,6:00 PM,39.2,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5142620,Darius Acuff Jr.,OKC,2027-01-03,Sun,5:00 PM,39.2,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5142620,Darius Acuff Jr.,BKN,2026-12-31,Thu,3:00 PM,37.9,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5142620,Darius Acuff Jr.,PHO,2027-01-02,Sat,6:00 PM,37.9,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,5142620,Darius Acuff Jr.,OKC,2027-01-03,Sun,5:00 PM,37.9,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4576087,Peyton Watson,LAC,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4576087,Peyton Watson,CHA,2027-01-02,Sat,10:00 AM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4576087,Peyton Watson,HOU,2027-01-03,Sun,4:00 PM,25.0,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,6430,Jimmy Butler III,HOU,2026-12-30,Wed,7:00 PM,0.0,OUT
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,6430,Jimmy Butler III,BKN,2027-01-02,Sat,5:30 PM,0.0,OUT
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4683778,Jared McCain,MIA,2026-12-31,Thu,5:00 PM,30.4,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4683778,Jared McCain,UTA,2027-01-02,Sat,5:00 PM,30.4,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4683778,Jared McCain,SAC,2027-01-03,Sun,5:00 PM,30.4,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4397136,Saddiq Bey,DET,2026-12-30,Wed,4:00 PM,0.0,OUT
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4397136,Saddiq Bey,LAL,2026-12-31,Thu,5:00 PM,0.0,OUT
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4397136,Saddiq Bey,MIA,2027-01-02,Sat,4:00 PM,0.0,OUT
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395702,Isaiah Joe,NOP,2026-12-30,Wed,4:00 PM,28.8,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395702,Isaiah Joe,ORL,2027-01-01,Fri,4:30 PM,28.8,ACTIVE
-8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395702,Isaiah Joe,DEN,2027-01-03,Sun,2:00 PM,28.8,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4683778,Jared McCain,MIA,2026-12-31,Thu,5:00 PM,30.6,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4683778,Jared McCain,UTA,2027-01-02,Sat,5:00 PM,30.6,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4683778,Jared McCain,SAC,2027-01-03,Sun,5:00 PM,30.6,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4397136,Saddiq Bey,LAL,2026-12-31,Thu,5:00 PM,27.5,DAY_TO_DAY
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4397136,Saddiq Bey,MIA,2027-01-02,Sat,4:00 PM,27.5,DAY_TO_DAY
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395702,Isaiah Joe,ORL,2027-01-01,Fri,4:30 PM,27.3,ACTIVE
+8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4395702,Isaiah Joe,DEN,2027-01-03,Sun,2:00 PM,27.3,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4702382,Tristan da Silva,IND,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4702382,Tristan da Silva,DET,2027-01-01,Fri,4:30 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,4702382,Tristan da Silva,MEM,2027-01-03,Sun,3:00 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3064290,Aaron Gordon,CLE,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3064290,Aaron Gordon,TOR,2027-01-01,Fri,4:30 PM,25.0,ACTIVE
 8,Flashy like Primo,Flashy like Primo vs Tyrese's,No,3064290,Aaron Gordon,WAS,2027-01-03,Sun,4:00 PM,25.0,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4065648,Jayson Tatum,CHI,2026-12-30,Wed,5:00 PM,48.8,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4065648,Jayson Tatum,UTA,2027-01-01,Fri,6:30 PM,48.8,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4065648,Jayson Tatum,POR,2027-01-02,Sat,7:00 PM,48.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4065648,Jayson Tatum,UTA,2027-01-01,Fri,6:30 PM,48.9,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4065648,Jayson Tatum,POR,2027-01-02,Sat,7:00 PM,48.9,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936299,Jamal Murray,MIN,2026-12-31,Thu,1:00 PM,50.5,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936299,Jamal Murray,NYK,2027-01-02,Sat,2:00 PM,50.5,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936299,Jamal Murray,DET,2027-01-03,Sun,2:00 PM,50.5,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3975,Stephen Curry,HOU,2026-12-30,Wed,7:00 PM,0.0,OUT
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3975,Stephen Curry,BKN,2027-01-02,Sat,5:30 PM,0.0,OUT
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4433287,Brandon Miller,SAS,2026-12-31,Thu,10:00 AM,33.5,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4433287,Brandon Miller,CLE,2027-01-02,Sat,10:00 AM,33.5,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4433287,Brandon Miller,MIL,2027-01-03,Sun,2:30 PM,33.5,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3059318,Joel Embiid,PHO,2026-12-30,Wed,6:00 PM,39.4,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3059318,Joel Embiid,MIL,2027-01-01,Fri,5:00 PM,39.4,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3975,Stephen Curry,BKN,2027-01-02,Sat,5:30 PM,46.2,DAY_TO_DAY
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4433287,Brandon Miller,SAS,2026-12-31,Thu,10:00 AM,32.9,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4433287,Brandon Miller,CLE,2027-01-02,Sat,10:00 AM,32.9,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4433287,Brandon Miller,MIL,2027-01-03,Sun,2:30 PM,32.9,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3059318,Joel Embiid,MIL,2027-01-01,Fri,5:00 PM,39.4,DAY_TO_DAY
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4395651,Coby White,SAS,2026-12-31,Thu,10:00 AM,0.0,OUT
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4395651,Coby White,CLE,2027-01-02,Sat,10:00 AM,0.0,OUT
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4395651,Coby White,MIL,2027-01-03,Sun,2:30 PM,0.0,OUT
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,2991230,Fred VanVleet,GSW,2026-12-30,Wed,7:00 PM,29.0,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,2991230,Fred VanVleet,DAL,2027-01-01,Fri,5:30 PM,29.0,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,2991230,Fred VanVleet,CLE,2027-01-03,Sun,4:00 PM,29.0,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4222252,Isaiah Hartenstein,MIA,2026-12-31,Thu,5:00 PM,32.4,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4222252,Isaiah Hartenstein,UTA,2027-01-02,Sat,5:00 PM,32.4,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4222252,Isaiah Hartenstein,SAC,2027-01-03,Sun,5:00 PM,32.4,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5082206,Brayden Burries,ATL,2026-12-31,Thu,12:00 PM,28.8,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5082206,Brayden Burries,PHL,2027-01-01,Fri,5:00 PM,28.8,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5082206,Brayden Burries,CHA,2027-01-03,Sun,2:30 PM,28.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,2991230,Fred VanVleet,DAL,2027-01-01,Fri,5:30 PM,28.4,DAY_TO_DAY
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,2991230,Fred VanVleet,CLE,2027-01-03,Sun,4:00 PM,28.4,DAY_TO_DAY
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4222252,Isaiah Hartenstein,MIA,2026-12-31,Thu,5:00 PM,32.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4222252,Isaiah Hartenstein,UTA,2027-01-02,Sat,5:00 PM,32.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4222252,Isaiah Hartenstein,SAC,2027-01-03,Sun,5:00 PM,32.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5082206,Brayden Burries,ATL,2026-12-31,Thu,12:00 PM,29.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5082206,Brayden Burries,PHL,2027-01-01,Fri,5:00 PM,29.8,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5082206,Brayden Burries,CHA,2027-01-03,Sun,2:30 PM,29.8,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5149077,Kingston Flemings,MIL,2026-12-31,Thu,12:00 PM,28.3,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5149077,Kingston Flemings,DAL,2027-01-02,Sat,4:30 PM,28.3,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5093267,Collin Murray-Boyles,WAS,2026-12-30,Wed,4:30 PM,40.2,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5093267,Collin Murray-Boyles,LAC,2027-01-01,Fri,4:30 PM,40.2,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5093267,Collin Murray-Boyles,LAL,2027-01-03,Sun,4:00 PM,40.2,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5093267,Collin Murray-Boyles,LAC,2027-01-01,Fri,4:30 PM,39.3,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,5093267,Collin Murray-Boyles,LAL,2027-01-03,Sun,4:00 PM,39.3,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4576060,Ryan Kalkbrenner,SAS,2026-12-31,Thu,10:00 AM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4576060,Ryan Kalkbrenner,CLE,2027-01-02,Sat,10:00 AM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4576060,Ryan Kalkbrenner,MIL,2027-01-03,Sun,2:30 PM,25.0,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936099,Derrick Jones Jr.,MIN,2026-12-31,Thu,1:00 PM,25.0,DAY_TO_DAY
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936099,Derrick Jones Jr.,NYK,2027-01-02,Sat,2:00 PM,25.0,DAY_TO_DAY
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936099,Derrick Jones Jr.,DET,2027-01-03,Sun,2:00 PM,25.0,DAY_TO_DAY
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4278402,Jordan Goodwin,PHL,2026-12-30,Wed,6:00 PM,25.0,ACTIVE
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936099,Derrick Jones Jr.,MIN,2026-12-31,Thu,1:00 PM,0.0,OUT
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936099,Derrick Jones Jr.,NYK,2027-01-02,Sat,2:00 PM,0.0,OUT
+9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,3936099,Derrick Jones Jr.,DET,2027-01-03,Sun,2:00 PM,0.0,OUT
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4278402,Jordan Goodwin,NYK,2026-12-31,Thu,6:00 PM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4278402,Jordan Goodwin,SAC,2027-01-02,Sat,6:00 PM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4431679,Precious Achiuwa,BKN,2026-12-31,Thu,3:00 PM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4431679,Precious Achiuwa,PHO,2027-01-02,Sat,6:00 PM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4431679,Precious Achiuwa,OKC,2027-01-03,Sun,5:00 PM,25.0,ACTIVE
-9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4351852,Mitchell Robinson,CHI,2026-12-30,Wed,5:00 PM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4351852,Mitchell Robinson,UTA,2027-01-01,Fri,6:30 PM,25.0,ACTIVE
 9,MVPKNEE,My Sweet Glorious King vs MVPKNEE,Yes,4351852,Mitchell Robinson,POR,2027-01-02,Sat,7:00 PM,25.0,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4278073,Shai Gilgeous-Alexander,MIA,2026-12-31,Thu,5:00 PM,52.8,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4278073,Shai Gilgeous-Alexander,UTA,2027-01-02,Sat,5:00 PM,52.8,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4278073,Shai Gilgeous-Alexander,SAC,2027-01-03,Sun,5:00 PM,52.8,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4278073,Shai Gilgeous-Alexander,MIA,2026-12-31,Thu,5:00 PM,53.1,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4278073,Shai Gilgeous-Alexander,UTA,2027-01-02,Sat,5:00 PM,53.1,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4278073,Shai Gilgeous-Alexander,SAC,2027-01-03,Sun,5:00 PM,53.1,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4432816,LaMelo Ball,DEN,2026-12-31,Thu,1:00 PM,41.3,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4432816,LaMelo Ball,IND,2027-01-02,Sat,4:00 PM,41.3,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4432816,LaMelo Ball,SAS,2027-01-03,Sun,4:00 PM,41.3,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3136195,Karl-Anthony Towns,UTA,2026-12-30,Wed,6:00 PM,44.8,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3136195,Karl-Anthony Towns,PHO,2026-12-31,Thu,6:00 PM,44.8,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3136195,Karl-Anthony Towns,DEN,2027-01-02,Sat,2:00 PM,44.8,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066336,Lauri Markkanen,NYK,2026-12-30,Wed,6:00 PM,34.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066336,Lauri Markkanen,BOS,2027-01-01,Fri,6:30 PM,34.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066336,Lauri Markkanen,OKC,2027-01-02,Sat,5:00 PM,34.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4845367,Stephon Castle,CHA,2026-12-31,Thu,10:00 AM,38.7,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4845367,Stephon Castle,WAS,2027-01-01,Fri,2:00 PM,38.7,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4845367,Stephon Castle,MIN,2027-01-03,Sun,4:00 PM,38.7,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3136195,Karl-Anthony Towns,PHO,2026-12-31,Thu,6:00 PM,45.8,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3136195,Karl-Anthony Towns,DEN,2027-01-02,Sat,2:00 PM,45.8,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066336,Lauri Markkanen,BOS,2027-01-01,Fri,6:30 PM,34.5,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066336,Lauri Markkanen,OKC,2027-01-02,Sat,5:00 PM,34.5,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4845367,Stephon Castle,CHA,2026-12-31,Thu,10:00 AM,37.2,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4845367,Stephon Castle,WAS,2027-01-01,Fri,2:00 PM,37.2,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4845367,Stephon Castle,MIN,2027-01-03,Sun,4:00 PM,37.2,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5041935,Cameron Boozer,ORL,2027-01-03,Sun,3:00 PM,25.0,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5124612,VJ Edgecombe,PHO,2026-12-30,Wed,6:00 PM,33.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5124612,VJ Edgecombe,MIL,2027-01-01,Fri,5:00 PM,33.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3155526,Dillon Brooks,PHL,2026-12-30,Wed,6:00 PM,0.0,OUT
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5124612,VJ Edgecombe,MIL,2027-01-01,Fri,5:00 PM,32.2,DAY_TO_DAY
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3155526,Dillon Brooks,NYK,2026-12-31,Thu,6:00 PM,0.0,OUT
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3155526,Dillon Brooks,SAC,2027-01-02,Sat,6:00 PM,0.0,OUT
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3134908,Jakob Poeltl,WAS,2026-12-30,Wed,4:30 PM,29.3,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3134908,Jakob Poeltl,LAC,2027-01-01,Fri,4:30 PM,29.3,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3134908,Jakob Poeltl,LAL,2027-01-03,Sun,4:00 PM,29.3,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3134908,Jakob Poeltl,LAC,2027-01-01,Fri,4:30 PM,30.0,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,3134908,Jakob Poeltl,LAL,2027-01-03,Sun,4:00 PM,30.0,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,6475,Klay Thompson,OKC,2026-12-31,Thu,5:00 PM,25.0,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,6475,Klay Thompson,NOP,2027-01-02,Sat,4:00 PM,25.0,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066383,Miles Bridges,PHL,2026-12-30,Wed,6:00 PM,31.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066383,Miles Bridges,NYK,2026-12-31,Thu,6:00 PM,31.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066383,Miles Bridges,SAC,2027-01-02,Sat,6:00 PM,31.1,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5101761,Mikel Brown Jr.,SAC,2026-12-31,Thu,3:00 PM,28.7,ACTIVE
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5101761,Mikel Brown Jr.,GSW,2027-01-02,Sat,5:30 PM,28.7,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066383,Miles Bridges,NYK,2026-12-31,Thu,6:00 PM,33.2,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4066383,Miles Bridges,SAC,2027-01-02,Sat,6:00 PM,33.2,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5101761,Mikel Brown Jr.,SAC,2026-12-31,Thu,3:00 PM,29.6,ACTIVE
+10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,5101761,Mikel Brown Jr.,GSW,2027-01-02,Sat,5:30 PM,29.6,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4592492,Bones Hyland,DEN,2026-12-31,Thu,1:00 PM,0.0,OUT
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4592492,Bones Hyland,IND,2027-01-02,Sat,4:00 PM,0.0,OUT
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4592492,Bones Hyland,SAS,2027-01-03,Sun,4:00 PM,0.0,OUT
-10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4397040,Brandon Williams,HOU,2026-12-30,Wed,7:00 PM,25.0,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,4397040,Brandon Williams,BKN,2027-01-02,Sat,5:30 PM,25.0,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,6478,Nikola Vucevic,IND,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
 10,Towns Syndrome,Towns Syndrome vs you know what to do with that,No,6478,Nikola Vucevic,DET,2027-01-01,Fri,4:30 PM,25.0,ACTIVE
@@ -421,56 +357,46 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3149673,Pascal Siakam,MIN,2027-01-02,Sat,4:00 PM,37.6,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,6606,Damian Lillard,BOS,2027-01-02,Sat,7:00 PM,42.1,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4279888,Ja Morant,BOS,2027-01-02,Sat,7:00 PM,32.6,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,5107199,Daniss Jenkins,NOP,2026-12-30,Wed,4:00 PM,28.8,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,5107199,Daniss Jenkins,ORL,2027-01-01,Fri,4:30 PM,28.8,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,5107199,Daniss Jenkins,DEN,2027-01-03,Sun,2:00 PM,28.8,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4591725,Ryan Rollins,ATL,2026-12-31,Thu,12:00 PM,31.7,DAY_TO_DAY
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4591725,Ryan Rollins,PHL,2027-01-01,Fri,5:00 PM,31.7,DAY_TO_DAY
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4591725,Ryan Rollins,CHA,2027-01-03,Sun,2:30 PM,31.7,DAY_TO_DAY
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4431678,Tyrese Maxey,PHO,2026-12-30,Wed,6:00 PM,44.1,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4431678,Tyrese Maxey,MIL,2027-01-01,Fri,5:00 PM,44.1,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4433627,Keyonte George,NYK,2026-12-30,Wed,6:00 PM,35.0,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4433627,Keyonte George,BOS,2027-01-01,Fri,6:30 PM,35.0,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4433627,Keyonte George,OKC,2027-01-02,Sat,5:00 PM,35.0,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4397424,Neemias Queta,CHI,2026-12-30,Wed,5:00 PM,29.3,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4397424,Neemias Queta,UTA,2027-01-01,Fri,6:30 PM,29.3,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4397424,Neemias Queta,POR,2027-01-02,Sat,7:00 PM,29.3,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4278562,Paul Reed,NOP,2026-12-30,Wed,4:00 PM,26.2,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4278562,Paul Reed,ORL,2027-01-01,Fri,4:30 PM,26.2,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4278562,Paul Reed,DEN,2027-01-03,Sun,2:00 PM,26.2,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,5107199,Daniss Jenkins,ORL,2027-01-01,Fri,4:30 PM,30.4,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,5107199,Daniss Jenkins,DEN,2027-01-03,Sun,2:00 PM,30.4,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4591725,Ryan Rollins,ATL,2026-12-31,Thu,12:00 PM,0.0,OUT
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4591725,Ryan Rollins,PHL,2027-01-01,Fri,5:00 PM,0.0,OUT
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4591725,Ryan Rollins,CHA,2027-01-03,Sun,2:30 PM,0.0,OUT
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4431678,Tyrese Maxey,MIL,2027-01-01,Fri,5:00 PM,45.3,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4433627,Keyonte George,BOS,2027-01-01,Fri,6:30 PM,35.1,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4433627,Keyonte George,OKC,2027-01-02,Sat,5:00 PM,35.1,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4397424,Neemias Queta,UTA,2027-01-01,Fri,6:30 PM,30.5,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4397424,Neemias Queta,POR,2027-01-02,Sat,7:00 PM,30.5,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4278562,Paul Reed,ORL,2027-01-01,Fri,4:30 PM,26.1,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4278562,Paul Reed,DEN,2027-01-03,Sun,2:00 PM,26.1,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3934673,Donte DiVincenzo,DEN,2026-12-31,Thu,1:00 PM,26.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3934673,Donte DiVincenzo,IND,2027-01-02,Sat,4:00 PM,26.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3934673,Donte DiVincenzo,SAS,2027-01-03,Sun,4:00 PM,26.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4396909,Aaron Nesmith,ORL,2026-12-31,Thu,12:00 PM,29.8,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4396909,Aaron Nesmith,MIN,2027-01-02,Sat,4:00 PM,29.8,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4684742,Ausar Thompson,NOP,2026-12-30,Wed,4:00 PM,38.3,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4684742,Ausar Thompson,ORL,2027-01-01,Fri,4:30 PM,38.3,ACTIVE
-11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4684742,Ausar Thompson,DEN,2027-01-03,Sun,2:00 PM,38.3,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4684742,Ausar Thompson,ORL,2027-01-01,Fri,4:30 PM,38.8,ACTIVE
+11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4684742,Ausar Thompson,DEN,2027-01-03,Sun,2:00 PM,38.8,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4431680,Onyeka Okongwu,MIL,2026-12-31,Thu,12:00 PM,37.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,4431680,Onyeka Okongwu,DAL,2027-01-02,Sat,4:30 PM,37.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3032979,Dennis Schroder,SAS,2026-12-31,Thu,10:00 AM,25.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3032979,Dennis Schroder,CLE,2027-01-02,Sat,10:00 AM,25.0,ACTIVE
 11,The Freak and The Felons,KotaroLivesAlone vs The Freak and The Felons,No,3032979,Dennis Schroder,MIL,2027-01-03,Sun,2:30 PM,25.0,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5041939,Cooper Flagg,HOU,2027-01-01,Fri,5:30 PM,65.5,DAY_TO_DAY
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5041939,Cooper Flagg,ATL,2027-01-02,Sat,4:30 PM,65.5,DAY_TO_DAY
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5041939,Cooper Flagg,HOU,2027-01-01,Fri,5:30 PM,67.1,DAY_TO_DAY
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5041939,Cooper Flagg,ATL,2027-01-02,Sat,4:30 PM,67.1,DAY_TO_DAY
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066261,Bam Adebayo,OKC,2026-12-31,Thu,5:00 PM,37.5,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066261,Bam Adebayo,NOP,2027-01-02,Sat,4:00 PM,37.5,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,1966,LeBron James,PHO,2026-12-30,Wed,6:00 PM,42.7,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,1966,LeBron James,MIL,2027-01-01,Fri,5:00 PM,42.7,ACTIVE
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,1966,LeBron James,MIL,2027-01-01,Fri,5:00 PM,42.7,DAY_TO_DAY
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4397688,Trey Murphy III,SAC,2026-12-31,Thu,3:00 PM,30.1,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4397688,Trey Murphy III,GSW,2027-01-02,Sat,5:30 PM,30.1,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066354,Payton Pritchard,CHI,2026-12-30,Wed,5:00 PM,31.2,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066354,Payton Pritchard,UTA,2027-01-01,Fri,6:30 PM,31.2,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066354,Payton Pritchard,POR,2027-01-02,Sat,7:00 PM,31.2,ACTIVE
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066354,Payton Pritchard,UTA,2027-01-01,Fri,6:30 PM,33.2,ACTIVE
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066354,Payton Pritchard,POR,2027-01-02,Sat,7:00 PM,33.2,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4431671,Jaden McDaniels,DEN,2026-12-31,Thu,1:00 PM,34.0,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4431671,Jaden McDaniels,IND,2027-01-02,Sat,4:00 PM,34.0,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4431671,Jaden McDaniels,SAS,2027-01-03,Sun,4:00 PM,34.0,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4437244,Jalen Green,DET,2026-12-30,Wed,4:00 PM,25.2,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4437244,Jalen Green,LAL,2026-12-31,Thu,5:00 PM,25.2,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4437244,Jalen Green,MIA,2027-01-02,Sat,4:00 PM,25.2,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4873138,Ace Bailey,NYK,2026-12-30,Wed,6:00 PM,32.3,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4873138,Ace Bailey,BOS,2027-01-01,Fri,6:30 PM,32.3,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4873138,Ace Bailey,OKC,2027-01-02,Sat,5:00 PM,32.3,ACTIVE
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4873138,Ace Bailey,BOS,2027-01-01,Fri,6:30 PM,31.7,ACTIVE
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4873138,Ace Bailey,OKC,2027-01-02,Sat,5:00 PM,31.7,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4395712,Andrew Nembhard,ORL,2026-12-31,Thu,12:00 PM,26.2,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4395712,Andrew Nembhard,MIN,2027-01-02,Sat,4:00 PM,26.2,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4277847,Wendell Carter Jr.,IND,2026-12-31,Thu,12:00 PM,25.0,ACTIVE
@@ -479,15 +405,14 @@ team_id,team,matchup,quinn_matchup,player_id,player,opp,date,day,tip,proj,inj
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,3448,Brook Lopez,CLE,2026-12-31,Thu,12:00 PM,25.4,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,3448,Brook Lopez,TOR,2027-01-01,Fri,4:30 PM,25.4,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,3448,Brook Lopez,WAS,2027-01-03,Sun,4:00 PM,25.4,ACTIVE
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,6450,Kawhi Leonard,WAS,2026-12-30,Wed,4:30 PM,0.0,OUT
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,6450,Kawhi Leonard,LAC,2027-01-01,Fri,4:30 PM,0.0,OUT
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,6450,Kawhi Leonard,LAL,2027-01-03,Sun,4:00 PM,0.0,OUT
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5144126,Will Riley,TOR,2026-12-30,Wed,4:30 PM,0.0,OUT
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5144126,Will Riley,SAS,2027-01-01,Fri,2:00 PM,0.0,OUT
-12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5144126,Will Riley,LAC,2027-01-03,Sun,4:00 PM,0.0,OUT
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5144126,Will Riley,SAS,2027-01-01,Fri,2:00 PM,25.0,DAY_TO_DAY
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,5144126,Will Riley,LAC,2027-01-03,Sun,4:00 PM,25.0,DAY_TO_DAY
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4594268,Anthony Edwards,DEN,2026-12-31,Thu,1:00 PM,0.0,OUT
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4594268,Anthony Edwards,IND,2027-01-02,Sat,4:00 PM,0.0,OUT
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4594268,Anthony Edwards,SAS,2027-01-03,Sun,4:00 PM,0.0,OUT
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066328,Jarrett Allen,LAC,2026-12-31,Thu,12:00 PM,31.7,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066328,Jarrett Allen,CHA,2027-01-02,Sat,10:00 AM,31.7,ACTIVE
 12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4066328,Jarrett Allen,HOU,2027-01-03,Sun,4:00 PM,31.7,ACTIVE
+12,My Sweet Glorious King,My Sweet Glorious King vs MVPKNEE,Yes,4870562,Dominick Barlow,MIL,2027-01-01,Fri,5:00 PM,25.0,ACTIVE
